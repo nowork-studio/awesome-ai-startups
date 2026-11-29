@@ -7,24 +7,24 @@ The goal: make useful indie AI products easier to find, share, and support.
 **Building one?** Add your startup by opening a PR — see [contributing.md](contributing.md) for the format and inclusion criteria.
 
 ## Contents
-- [📣 Marketing, SEO & Sales](#marketing-seo-sales) (113)
-- [🤖 AI Agents & Assistants](#ai-agents-assistants) (158)
-- [💻 Coding & Developer Tools](#coding-developer-tools) (249)
-- [🎙 Audio, Voice & Music](#audio-voice-music) (75)
-- [🎬 Video & Animation](#video-animation) (57)
-- [🎨 Image, Design & 3D](#image-design-3d) (73)
-- [✍️ Writing & Content](#writing-content) (50)
-- [📊 Analytics & Data](#analytics-data) (66)
-- [🗂 Productivity & Notes](#productivity-notes) (163)
-- [🔎 Search & Discovery](#search-discovery) (31)
-- [🎓 Education & Learning](#education-learning) (26)
-- [🩺 Health, Fitness & Wellness](#health-fitness-wellness) (26)
-- [💰 Finance, Crypto & Payments](#finance-crypto-payments) (35)
-- [🛠 APIs, SDKs & Infrastructure](#apis-sdks-infrastructure) (112)
-- [💬 Chatbots & Conversational](#chatbots-conversational) (26)
-- [👥 Social & Community](#social-community) (15)
-- [🛒 E-commerce & Retail](#e-commerce-retail) (14)
-- [✨ Everything Else](#everything-else) (104)
+- [📣 Marketing, SEO & Sales](#marketing-seo-sales) (186)
+- [🤖 AI Agents & Assistants](#ai-agents-assistants) (205)
+- [💻 Coding & Developer Tools](#coding-developer-tools) (363)
+- [🎙 Audio, Voice & Music](#audio-voice-music) (104)
+- [🎬 Video & Animation](#video-animation) (107)
+- [🎨 Image, Design & 3D](#image-design-3d) (125)
+- [✍️ Writing & Content](#writing-content) (73)
+- [📊 Analytics & Data](#analytics-data) (99)
+- [🗂 Productivity & Notes](#productivity-notes) (299)
+- [🔎 Search & Discovery](#search-discovery) (50)
+- [🎓 Education & Learning](#education-learning) (50)
+- [🩺 Health, Fitness & Wellness](#health-fitness-wellness) (44)
+- [💰 Finance, Crypto & Payments](#finance-crypto-payments) (54)
+- [🛠 APIs, SDKs & Infrastructure](#apis-sdks-infrastructure) (179)
+- [💬 Chatbots & Conversational](#chatbots-conversational) (42)
+- [👥 Social & Community](#social-community) (33)
+- [🛒 E-commerce & Retail](#e-commerce-retail) (22)
+- [✨ Everything Else](#everything-else) (141)
 
 ## 📣 Marketing, SEO & Sales
 
@@ -141,6 +141,81 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AdAnt AI](https://adant.ai) - AdAnt AI is a team of Creative Agents that handles Social Ad Strategy, Creation, and Iteration.
 - [UCP Radar](https://ucpradar.com) - Your titles and descriptions were probably never written to Google's spec.
 - [The GTM Co-Founder](https://gtmcofounder.com) - Most AI hands dev-tool founders the same generic sales and marketing advice.
+- [Conference Grid](https://conferencegrid.com) - Look up any company and see every conference it sponsors, exhibits at, or speaks at — 6,000+ conferences, 62,000 speakers, 55,000 sponsor slots in one graph.
+- [Swipe](https://swipe.agently.dev) - Type who you sell to.
+- [Lettertrace](https://lettertrace.com) - Lettertrace measures how often Claude, ChatGPT, and Gemini mention your company.
+- [One Small Prompt](https://onesmallprompt.com) - One Small Prompt is a free, private workshop for people with a rough idea—or no idea yet.
+- [Outcome](https://www.outcomeapp.ai) - Outcome helps creators turn their content and expertise into personalized funnels that listen, understand, and deliver a useful outcome to every lead.
+- [Clara AI SDR](https://clarasdr.ai) - Clara is an AI SDR that converts inbound website traffic into pipeline - engaging, qualifying, demoing, handling objections, and booking meetings in real time.
+- [Astute](https://company-app.joinastute.com) - Astute is the first B2B new media platform, starting with creator partnerships.
+- [AI growth desk that works for you](https://www.marginglow.com) - MarginGlow is a proactive AI growth desk for small businesses.
+- [Ninjō AI](https://www.ninjo.ai) - Ninjō is infrastructure for AI sales agents on Instagram, WhatsApp & every channel where you sell.
+- [Playcall](https://playcall.dphenomenal.com) - Playcall is the open-source alternative to Gong, built for AI-native GTM teams.
+- [SnakeRank](https://snakerank.lol) - A pay-to-rank board where the leaderboard is a self-playing snake.
+- [Topview](https://topview.ai) - Topview is the Agent OS for Marketing and Filmmaking —turning ideas into high-performing ads, branded content, and cinematic stories.
+- [BrandMyLaptop](https://brandmylaptop.com) - A marketplace where brands buy sticker spots on your laptop lid.
+- [BrandJet AI](https://brandjet.ai) - BrandJet is the mission control for outreach and brand intelligence.
+- [Articos](https://www.articos.com) - Articos helps SaaS teams, agencies, and founders test messaging, positioning, and landing pages against simulated personas matched to your ICP.
+- [Nex](https://nex.ai) - Nex builds and runs the complex, high-volume GTM workflows that general-purpose agents struggle with.
+- [UGCad AI - #1 AI UGC Video Ad Generator](https://ugcad.ai) - UGCad AI is an AI UGC video generator that creates marketing videos without a camera, creator, or editing skills.
+- [Tables](https://www.tables.so) - Scale your B2B outbound sales on data you can trust.
+- [Relaticle](https://relaticle.com) - Most CRMs bolt AI on.
+- [GoodLads](https://goodlads.cc) - AI growth manager for Google Ads accounts.
+- [Knockin'](https://www.knockin.info) - Knockin turns your bio into an AI business card people can chat with.
+- [Widgo](https://widgo.ai) - Widgo is an AI sales rep that lives on your website.
+- [AdScope](https://adscope.live) - AdScope transforms confusing ad data into clear visual dashboards for agencies and business owners.
+- [Ass Auction](https://ass.auction) - Ass Auction is an ad network with one placement: a pair of boxers.
+- [Noodle Seed](https://noodleseed.com) - Get discovered where your customers are already searching.
+- [FreeScan.app](https://www.freescan.app) - Audit any public URL for free, no signup.
+- [SEO Map](https://seomap.io) - SEO Map turns your business, audience and market context into a complete SEO site strategy.
+- [Wisry](https://wisry.ai) - AI agents that run the whole play: scan the Meta and TikTok ad libraries for the ads already winning in your market, clone them into your brand as static and video ads, and launch to Meta and….
+- [Anysite.io](https://anysite.io) - Anysite.io is a B2B data layer living in your favorite AI agent. Ask your agent for the list you need — companies by geo, industry, and size; the people inside them; their current job titles and….
+- [Youkti](https://youkti.ai) - Youkti keeps a memory of every account, conversation, and deal, then tells your sales team the exact next move: which deal is slipping, which dormant account just fired a signal, what to prep for….
+- [Neopress](https://neopress.ai) - Build and grow your website in one AI-powered loop.
+- [DemoTV](https://www.demotv.lol) - DemoTV is a 24/7 channel of product demos, ranked by the people watching.
+- [Visiby](https://visiby.net) - Visiby helps brands measure, understand, and improve their visibility across AI search platforms like ChatGPT, Perplexity, Gemini, and Google AI Overviews.
+- [LLMagnet](https://llmagnet.com) - LLMagnet gives WordPress sites an AI visibility layer.
+- [Hello Inbox](https://www.helloinbox.email) - Hello Inbox helps businesses and marketers maximize inbox placement for email marketing campaigns.
+- [Naoma AI Demo Agent](https://naoma.ai) - Turn “Book a demo” into “Get an AI demo now.” Naoma is the first video AI demo agent for B2B SaaS that delivers live, personalized demos in-browser 24/7 in any language. It clicks through real….
+- [Idlen](https://idlen.io) - Developers wait on AI all day.
+- [Anthropologic](https://anthropologic.quilt.ai) - Traditional research is deep but slow.
+- [siift](https://siift.ai) - Building a business with AI can quickly become a mess of chats, tools, ideas, and conflicting advice.
+- [Convo](https://www.itsconvo.com) - Convo helps you win more deals by giving the right support while the conversation is happening.
+- [Figo](https://tryfigo.com) - Figo watches your competitors so you do not have to.
+- [Ami AI](https://aisdr.com/ai-gtm-agent-ami/) - Most outbound dies on one decision: who to write to this week.
+- [ManyPI](https://manypi.com) - Define your ideal customer.
+- [Morsa Signals](https://signals.morsa.io) - Morsa Signals gives developer-tool founders and GTM teams practical GTM and SEO/GEO workflows in one place.
+- [Jevtown](https://jevtown.ivanhabor.com) - Write a post, a listing, a product or a headline, and 10,000 computed AI residents read it.
+- [Decode by Entropik](https://www.entropik.io/decode) - Decode by Entropik is a human insights platform for UX, consumer, and market research.
+- [Sell to State](https://selltostate.com) - Structured government procurement data around the globe — tenders, suppliers and agencies.
+- [RankControl](https://rctrl.com) - Most AI SEO tools tell you where you're mentioned and stop.
+- [Dub.co](https://dub.co/partners) - The modern partner growth engine.
+- [Naise AI](https://naise.ai) - Stop babysitting AI's empty text boxes.
+- [Hookest](https://hookest.com) - Hookest tracks the opening seconds of viral TikToks, Reels, and Shorts and makes them searchable with real performance data.
+- [Howseen AI](https://www.howseen.ai) - Your buyers now ask ChatGPT, Gemini and Perplexity which tool or brand to buy.
+- [Quiver GTM](https://www.quivergtm.dev) - Quiver is an agentic developer marketing system for technical founders and dev-tool teams.
+- [RankVyze](https://rankvyze.com) - RankVyze is a product discovery and launch platform with free SEO and AEO tools.
+- [GoodSocials](https://goodsocials.co) - AI social media manager for LinkedIn.
+- [Okara](https://okara.ai) - Okara is an AI CMO.
+- [SaleSmartly](https://www.salesmartly.com/en) - SaleSmartly brings customer conversations from WhatsApp, Instagram, Messenger, TikTok, Telegram, LINE, WeChat and more into one workspace.
+- [AIProductAds](https://aiproductads.app) - Marketing managers and online store operators can turn to AIProductAds to generate commercial video ads and product visuals.
+- [ZenABM](https://zenabm.com/ai) - Ditch copy-pasting into Campaign Manager!.
+- [Get-Seen.Live](https://get-seen.live) - Get-Seen.Live is a public product leaderboard where your payment determines your rank. Submit a product or X handle, choose an amount, and claim the rank that amount supports. No votes, followers,….
+- [BlooTrue: Free Review Widgets](https://www.blootrue.com) - BlooTrue offers free review widgets and no-code website widgets, an Elfsight alternative.
+- [Prefer](https://tryprefer.com) - AEO should not be another dashboard.
+- [Oogwai Beacon](https://oogw.ai/aeo) - Most AEO tools score your HTML and call it AI visibility.
+- [Extrovert](https://goextrovert.com) - Extrovert finds prospects, suggests who to comment on or DM today, and prepares drafts in your voice.
+- [Proofsource](https://proofsource.co) - When a buyer asks ChatGPT for the best tool in your category, it names five or six companies and stops.
+- [Ownfeed](https://ownfeed.dev) - Paste your product's URL.
+- [Supademo](https://supademo.com) - Supademo helps teams create interactive demos and guides in seconds.
+- [GenPage](https://www.genpage.ai) - Your marketing campaigns are personalized.
+- [IndieTool](https://www.indietool.io) - IndieTool is a launchpad and directory for indie founders.
+- [beREEL.pro](https://bereel.pro) - Create your first reels free, no card needed, account in about a minute.
+- [AgentSDR](https://agentsdr.ai) - The open-source AI SDR workspace that replaces Clay, Smartlead, HubSpot, and many more.
+- [OneLence](https://onelence.com) - OneLence helps small marketing teams find growth opportunities across SEO, GEO, paid social and affiliate marketing, understand what to do next, and improve marketing efficiency without increasing….
+- [Growth Bounties](https://growthbounties.com) - Growth Bounties is a marketplace for outcome-based growth.
+- [Citemark](https://citemark.io) - Checks whether ChatGPT and Claude recommend your product, and finds who runs the pages AI cites so you can get listed.
+- [Hermoso](https://hermoso.ai) - Marketing tools for AI agents: make ads, post to social channels and run ad campaigns from ChatGPT, Claude or any agent.
 
 ## 🤖 AI Agents & Assistants
 
@@ -302,6 +377,54 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AgentSky](https://agentsky.dev) - Managed agent as a service: launch a long-horizon AI agent in one click — Claude Code, Codex, Hermes, or OpenClaw — with full history, managed recovery, and access through WhatsApp, iMessage,….
 - [Keystroke](https://keystroke.ai) - Keystroke is an all-in-one platform for building powerful AI agents.
 - [Soloop](https://www.soloop.io) - Soloop is an agentic company-building system for solo founders.
+- [AgentConnect](https://www.agentconnect.md) - AgentConnect is an open-source platform where teams and AI agents work together across Slack, Telegram, Discord, and GitHub.
+- [Omniwork](https://www.omniwork.ai) - Omniwork is an always-on Creative Agent OS that turns ideas into finished work.
+- [Gotcha](https://samosa-ai.com/gotcha) - Control your Android phone using natural language.
+- [Octomind – cloud AI agents](https://octomind.run/cloud) - Run AI agents in the cloud — pick a machine, tell it what to do, close your laptop.
+- [BetterClaw](https://www.betterclaw.io) - BetterClaw is a no-code platform for building AI agents that run on a schedule without you.
+- [Sidekick™](https://sidekick-os.online) - The next big interface for your Mac and the agentic layer for your entire organisation.
+- [Coarena by Coasty](https://coarena.ai) - Coarena lets AI agents compete on real computer tasks, not synthetic benchmarks.
+- [Hire AI Employees | Sistava.com](https://sistava.com) - Give your startup an AI workforce.
+- [Omni by xpander](https://chat.xpander.ai) - Omni is the AI engineer that takes your agents from a laptop to the cloud.
+- [Taku AI](https://taku.ai) - AI is getting insanely powerful — and somehow harder to use.
+- [Cronloop AI](https://cronloop.ai) - Cronloop lets you create AI agents that run in a loop, from every five minutes to once a week.
+- [OmniVibe](https://www.omnivibe.me) - OmniVibe brings specialized AI agents and the people who create them into one place.
+- [Berd](https://berd.xyz) - Berd is for people doing real work with AI agents inside a desktop workspace: engineers, product designers, and other builders who need a persistent agent companion that can use projects, skills,….
+- [ShogunAI](https://shogunaios.com) - Personal AGI won't arrive as a better chatbot, rather it arrives as an agent that knows the full state of your work -very person, your every project, every promise - and acts on it That is….
+- [Project SKY](https://projectsky-ten.vercel.app) - Project SKY is an intelligent desktop companion designed natively for Windows.
+- [Local](https://www.basecompute.co/local) - Local is a macOS app that runs fully private AI directly on your own machine.
+- [Plow Latch](https://plow.co/latch) - Safely give your agent real control of your Mac, while keeping your data local on your machine.
+- [Construct Computer](https://construct.computer) - AI workforce for solo founders and small teams.
+- [Dropstone](https://www.dropstone.io) - Dropstone is persistent AI built to become the intelligence that runs with you.
+- [Decawork](https://decawork.ai) - Decawork is how IT teams take employee-built AI agents live and control every one of them from one place.
+- [Nimbia](https://nimbia.ai) - Nimbia is an AI that does screen-sharing calls to onboard and train new users of software products.
+- [Expertise AI](https://www.expertise.ai) - Expertise is a platform to build, run, share, and own AI skills.
+- [Skydive](https://skydive.com) - Build cloud agent coworkers that take on real, multi-step work across the tools you already use.
+- [Touchy](https://touchyapp.com) - The AI assistant that handles it quietly, so you can stay in the moment.
+- [OpenClaw (formerly Clawdbot)](https://openclaw.ai) - OpenClaw, the AI that actually does things.
+- [MagiCrew](https://www.magicrew.ai) - MagiCrew is an open-source AI Agent platform that gives everyone their own AI workforce.
+- [Tadata](https://www.tadata.com) - Tadata is the AI employee that lives in your Slack.
+- [Muse by Meta](https://muse.ai) - Try Muse, your personal AI agent that gets things done.
+- [Aside](https://aside.com) - Aside is a browser rebuilt for people and agents.
+- [Axari](https://axari.ai) - Your Axari AI twin understands your security world, works across your tools and teams, and keeps work moving until it is actually done.
+- [Text Agent Store](https://www.imessage.store) - Meet all the agents you can text.
+- [Toone](https://www.trytoone.com) - Toone is your layer for crafting complex, deterministic workflows and automations with AI Agents.
+- [Sider Omni Sidebar](https://sider.ai/lab/sider-omni) - An AI agent beside any Mac app.
+- [Mycel](https://mycelai.dev) - Mycel runs the work your service business sells - clients, deliverables, approvals, invoices.
+- [Simular](https://simular.ai) - Simular is building the world’s first autonomous computers—systems that can use software like humans do.
+- [Hola AI](https://www.holavoicemail.com) - Hola AI answers calls when you can't, speaks with callers, takes messages, filters spam, and sends instant call summaries.
+- [Solid](https://solid.tech) - Solid’s AI agents build apps, automate workflows and tackle work you lack the time or expertise for.
+- [NOAN](https://getnoan.com) - Build & automate your business with NOAN's AI knowledge system.
+- [Jev AI — AI for clearer decisions](https://jevai2.com) - Jev AI turns context, constraints, and choices into a clear recommendation—with the reasoning to back it up.
+- [Timeless](https://www.timeless.day) - The first platform where your conversations build your agents.
+- [Yedric.ai](https://www.yedric.ai) - Your users shouldn't have to learn where every feature lives.
+- [Cue by Manus](https://cue.im) - Whatever life brings, your personal agents on Cue handle it — each with its own email, phone number, wallet and computer to get real work done.
+- [ZooWork](https://zoowork.ai) - ZooWork lets you build, deploy, and deliver AI agents to teams or clients — experts start in the Builder UI, developers ship with the Managed Agent API.
+- [ruOS](https://ruos.cognitum.one) - ruOS is a private cloud desktop with an AI team built in.
+- [OpenBot](https://openbot.run) - OpenBot is an open-source workspace for AI teammates.
+- [OpenSwarm](https://openswarm.info) - Stop bolting AI onto your computer.
+- [OpenCharm](https://opencharm.dev) - OpenCharm is an open-source body for the AI agent you already run, right by your Mac's notch.
+- [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
 
 ## 💻 Coding & Developer Tools
 
@@ -555,6 +678,121 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Merge](https://mergeoa.com) - Merge is a online code review assessment that helps engineering teams assess engineering judgement.
 - [Crew](https://crew-deskmates.vercel.app/crew/) - Crew gives every Claude Code chat and subagent a body: a little pixel monster that walks along the bottom of your screen, digs while it works, sleeps when it's idle, and waves when it's done.
 - [Coldtea.ai](https://coldtea.ai) - The faster your team ships with AI, the harder it becomes to keep production stable.
+- [Soup CLI](https://trysoup.dev) - LoRA keeps the base model frozen: read, never written.
+- [Remix](https://remix.one/product-hunt) - Your whole team, experimenting on the real product.
+- [Paritok](https://www.paritok.com) - Paritok compresses the tools, files, and history your coding agent sends.
+- [AMP by CanyonTechs AI](https://app.canyontechs.ai/signup) - AMP autonomously monitors production logs, detects incidents, and opens a reviewable PR with the fix — no prompting needed.
+- [agent-manager](https://agent-manager.dev) - Run Claude Code, Codex, OpenCode, Gemini CLI, Grok and Pi in one tmux list with live status per session.
+- [Gitar](https://gitar.ai) - Gitar reviews pull requests, diagnoses CI failures, applies fixes, and validates the changes against your pipeline.
+- [bb](https://getbb.app) - bb is an agentic orchestrator GUI, not unlike the Codex app, but it works with any provider: Claude Code, Codex, OpenCode, and more.
+- [Bullet](https://codewithbullet.com) - Bullet is a coding agent built for speed.
+- [Trigger.dev](https://trigger.dev) - Trigger.dev is the platform for building AI workflows in TypeScript. Long-running tasks with retries, queues, observability, and elastic scaling.
+- [CodeBurn](https://www.codeburn.app) - CodeBurn is a free, open-source tracker for AI coding costs.
+- [Argos](https://argos-ci.com) - Argos CI makes visual regression testing a breeze by ensuring every pixel is perfect before your code reaches production.
+- [LaraCopilot](https://laracopilot.com) - LaraCopilot is an agentic AI engineer that builds real, production-ready apps.
+- [Caveman](https://caveman.so) - One command wraps Claude Code, Codex, Hermes, and more with a local proxy that compresses logs, tool output, and files before every provider call.
+- [Skilldocs](https://skilldocs.dev) - Open a skill, and everyone is in it at once - real cursors, inline comments, and an editor that renders as you type.
+- [Ito](https://ito.ai) - Ito is an AI code review tool that runs your app before it reviews the code.
+- [TestMu AI](http://www.testmuai.com) - TestMu AI is a Full Stack Agentic AI Quality Engineering platform that helps teams test intelligently and ship faster.
+- [Port22](https://tryport22.com) - I'd start a long agent run, walk away, and come back to find it had spent 20 minutes waiting on me to approve one file edit.
+- [Hoplite](https://hoplite.sh) - Hoplite deploys your local coding agent setup to the cloud, no reconfiguration needed.
+- [Munder Difflin](https://munderdiffl.in) - [Open-Source] Local Multi Agent Harness that wraps around coding agents you already pay for like Claude Code and Codex to run an office of forever running agents working for you 24/7 in "the….
+- [Freebuff](https://freebuff.com) - Freebuff is a free coding agent that gives you access to the best open source models.
+- [Clears](https://www.clears.ai) - Clears is an agentic execution platform for autonomous software delivery, helping R&D organizations move beyond individual AI tools to agentic execution across the entire SDLC.
+- [CrewTower](https://crewtower.app) - Crew Tower lives in your MacBook notch and watches every AI coding agent you run: Claude Code, Codex, Cursor, Gemini, Qwen, OpenCode and more.
+- [Shepherd Terminal](https://sheperd.kojunseo.link) - Run coding agents across tabs, panes, and remote machines.
+- [Superflow AI: QA agents for websites](https://usesuperflow.ai) - AI made creating fast and nearly free.
+- [Balsa UI](https://balsa-ui.com) - Balsa establishes a clear contract between your design system and a powerful UI library.
+- [KiHub](https://kihub.dev) - KiHub is a hardware review platform for KiCad projects.
+- [PNG to Favicon Converter](https://pngtofavicon.com) - Convert PNG to favicon.ico instantly. Free online tool generates all favicon files. 100% client-side.
+- [Shape](https://www.useshape.org) - Shape is an agentic IDE built for designers and programmers.
+- [Prized](https://prized.dev) - Prized lets ops, support, and finance teams build and ship secure internal tools with AI.
+- [Checksum AI](https://checksum.ai/product/platform) - Checksum is an AI-native continuous testing platform for engineering teams shipping faster than manual QA can keep up.
+- [OneCLI](https://www.onecli.sh) - The best way to get work done, instead of chatting about it and doing it yourself.
+- [Dockhand](https://dockhand.pro) - Docker manager for one host or a whole fleet.
+- [Epho](https://epho.io) - Epho runs claude code, codex, or opencode in the cloud.
+- [fx (by Vercel)](https://fx.sh) - fx is Vercel's tiny, open-source coding agent built to get out of your way.
+- [Port Radar for macOS](https://portradar.devmesh.xyz) - Port Radar is a native macOS menu bar app that shows you exactly what’s running on your ports—in plain English.
+- [Agents Never Sleep](https://agentsneversleep.app) - A macOS menu bar app that keeps your agents AI awake even if with lid closed.
+- [Zero](https://zerolang.ai) - Zero is Vercel's experimental programming language designed for a world where AI agents write the code.
+- [Yatko](https://yatko.app) - Yatko (yatko.app) turns any public Github repo into clean download links that pick the right release asset for each visitor's OS and architecture. Swap the domain — one click to the right binary.
+- [Lucid Train](https://www.lucidtrain.com) - Lucid Train generates architecture diagrams from your codebase, then hands the diagram to a coding agent as a specification.
+- [Phoenix](https://www.phoenix.vu) - Phoenix is an AI coding agent built specifically for iOS development.
+- [Bumply](https://bumply.app) - A Mac app for keeping npm, pnpm, Yarn, and Bun projects current.
+- [Localdock](https://localdock.dev) - Localdock provides a simple solution for accessing local projects with a real HTTPS link.
+- [coolplugz](https://coolplugz.com) - An orchestration layer that guides Claude Code to deliver your coding tasks without requiring your constant supervision.
+- [Diet Claude](https://www.dietclaude.com) - Hitting Claude's limit mid-work is annoying af.
+- [LoupeKit](https://www.loupekit.com) - A developer's inspector for the page you already have open.
+- [x1](https://x1.new) - X1 is an AI app builder that takes you from an idea to an iPhone app you can publish on the App Store.
+- [GitNexus (Akon Labs)](https://www.akonlabs.com) - GitNexus (45k Github stars) is a Knowledge Graph Kernel that unifies every codebase in your org into one source of truth your coding agents can query.
+- [Enter Pro](https://enter.converge.ai) - Building what runs a business takes more than code.
+- [Revalvo](https://revalvo.com) - Revalvo is a local-first workbench for prompt engineering and LLM evaluation.
+- [CTRL Micro](https://ctrlmicro.com) - Codex Micro ran out of stock, so we built one for your phone using Apple Taptic Engine.
+- [seendiff](https://seendiff.com) - Coding agent can create huge code diffs.
+- [Superagent](https://superagent.computer) - Working with a coding agent should feel like using a good Mac app, not a terminal.
+- [WebTerm](https://www.webterm.app) - WebTerm is a browser-based terminal sandbox for the AI era.
+- [Browzer](https://trybrowzer.com) - Browzer lets users connect their codebases to auto-generate docs that self heal and technical content (blogs, quickstarts, cookbooks, videos) that are human & agent friendly.
+- [CodeLook](https://codelook.app) - A Quick Look extension for macOS.
+- [Grove](https://grove.publishstudio.one) - Grove is an AI-native macOS script runner designed to unify your terminal experience with your AI coding agent.
+- [Blume.codes](https://blume.codes) - Blume watches your coding agent sessions locally and turns what it learns into better agent context.
+- [Clockwork](https://vimoxshah.github.io/clockwork/) - Book AI coding agents on a real calendar.
+- [sidebranch](https://sidebranch.dev) - Review PRs from inside your running app: switch branches from an in-page widget and compare worktrees side by side.
+- [GitWarren](https://gitwarren.com) - It’s a local, PR-like code review app that works directly with your working tree.
+- [Hyperprobe](https://hyperprobe.co) - HyperProbe is how backend teams debug production issues they can't reproduce locally.
+- [Ponytail](https://ponytail.dev) - Ponytail is a plugin that makes coding agents write the least code that works.
+- [dif.sh](https://www.dif.sh) - Open source feature flags as markdown files in your repo: the flag, the reason, the decision in one file, reviewed in a PR.
+- [Airuncode](https://airuncode.com) - Airuncode is a local-first agent runtime for serious software work.
+- [Catenary](https://thecatenary.app) - Catenary is a spatial IDE and terminal orchestrator that reimagines coding with AI agents.
+- [AppGacha](https://appgacha.com) - AppGacha turns a plain-language wish into a real desktop app—utilities, widgets, games, and personal tools.
+- [Kombai](https://kombai.com) - Kombai is your AI Design Engineer to design and code standout (not slop) websites and product UI's.
+- [49agents IDE](https://49agents.com) - 49Agents IDE is a 2D canvas where every agent, terminal, repo and machine you own lives on a single map that you build yourself.
+- [Harden](https://harden.run) - Harden AIF is a free, local security tool for AI coding agents.
+- [Mastra](https://mastra.ai) - From the team behind Gatsby, Mastra is a framework for building AI-powered apps and agents with workflows, memory, streaming, evals, tracing, and Studio, an interactive UI for dev and testing.
+- [QueryDeck](https://www.querydeck.app) - Auto-detects your ORM.
+- [Devin Voice](https://docs.devin.ai/work-with-devin/voice-mode) - Devin Voice lets you talk to Devin, Cognition's AI software engineer, and have it ship the work.
+- [easyspecs.ai](https://easyspecs.ai) - The gap between 1.5x and 100x isn't speed, it's trust!! AI agents generate code 100x faster than humans write it. But your team can't review it all. EasySpecs documents undocumented codebases and….
+- [Stackness](https://stackness.dev) - Stackness is where developers and vibe coders show the tools, workflows, and approaches they build with.
+- [Cognition's SWE-2](https://cognition.com/blog/swe-2) - SWE-2 is Cognition's new coding model, post-trained from Kimi K3 with RL that optimizes for cost and capability at the same time.
+- [Juggler](https://juggler.studio) - Juggler is a desktop workbench for AI coding agents.
+- [Weave Engineering Intelligence](https://weaveos.com) - Weave understands engineering work by combining LLMs and domain-specific machine learning.
+- [Compute:Arena](https://computearena.ai) - Community-submitted performance benchmarks for local AI models on any hardware, any runtime, any quantisation.
+- [MCPJam](https://www.mcpjam.com) - MCPJam is the first testing & evaluations platform for MCP servers.
+- [Modaal](https://modaal.dev) - Modaal turns your idea into real native iOS and Android apps - and builds both at once.
+- [Bitrise](https://www.bitrise.io) - Bitrise is the leading mobile DevOps platform, empowering over 8,500 brands worldwide including Generali, Shopify, TripAdvisor and BuzzFeed.
+- [Termphin](https://termphin.dev) - SSH that survives a locked phone, a lost signal or a switch to mobile data.
+- [Gradio](https://www.gradio.app) - The fastest way to demo your machine learning model with a friendly web interface so that anyone can use it, anywhere.
+- [Hyrax AI](https://hyrax.dev) - Autonomous code review and fixing for engineering teams.
+- [CodeSpotlight](https://plugins.jetbrains.com/plugin/34323-codespotlight) - CodeSpotlight makes selected code visually stand out in IntelliJ IDEA with customizable animated effects.
+- [Jev State](https://jev-state.vercel.app) - Build and test conversational workflows with Jev.
+- [Harness Manager](https://harnessmanager.devmesh.xyz) - Harness Manager is the App Store and control center for AI coding harnesses on Mac.
+- [Floot](https://floot.com) - Floot Connector plugs Floot into Claude and ChatGPT, so you can describe an app in the chat you already use and get a real full-stack app back with a database, user logins, and a live URL.
+- [Jango](https://usejango.com) - Jango lets you test the parts of your app that need more than one person.
+- [Promptic](https://promptic.eu) - Promptic is the optimization platform for GenAI applications, better quality at lower cost.
+- [Wand](https://wand.dance) - For builders who think faster than they type.
+- [DEV·TV](https://shouvik12.github.io/devtv/) - Most devs check GitHub, Hacker News, DEV and Hugging Face out of habit.
+- [Chit](https://chit.zopcloud.zop.dev) - Chit reads the Claude Code transcripts already on your disk and prints the day back as a receipt, grouped by project and ready to paste into a standup.
+- [AI Agent Skills](https://aiagentskills.net) - Developers working in terminal environments can leverage AI Agent Skills to identify reusable skills for their assistants.
+- [Harness Router](https://harness-router.vercel.app) - Harness Router is a decision layer for AI coding agents that makes tool selection faster, cheaper, and more reliable before execution.
+- [CybeDefend](https://cybedefend.com) - CybeDefend secures the code your AI agent writes, from inside the agent.
+- [Starlie](https://starlie.app) - Starlie is for the Jira work you do every day: find an issue, see what’s going on, update it, leave a comment, move it across the board, and get back to work.
+- [statusbar](https://statusbar.vrypan.net) - A status bar for any terminal.
+- [Polylane](https://polylane.com) - Nobody should be on call.
+- [Open Inspector](https://patlf.github.io/open-inspector/) - A free, open-source browser extension for inspecting layout, styles, colour, type and assets on any page, and exporting its design tokens.
+- [Agent Activity](https://le-max-app.com/apps/agent-activity/) - See what your AI coding agents are doing behind the scene: every session, build, test run and screenshot, live and per agent.
+- [LuauCheck](https://luaucheck.com) - LuauCheck turns one sentence into a Roblox Luau script and shows exactly where to place it in Studio.
+- [Sente](https://teai.io/sente-en) - A coding agent you can talk to — in your terminal or on your phone.
+- [Thinking Orbs](https://www.thinkingorbs.com) - A React component library of animated AI agent status orbs.
+- [Blume](https://useblume.dev) - Ship beautiful, fast, AI-ready documentation from plain markdown.
+- [Dots UI](https://dotsui.dev) - A particle library for React.
+- [devpit](https://devpit.app) - devpit is a native desktop app for running Claude Code agents.
+- [Pheebs](https://pheebs.ai) - Measure how you and your team actually work with AI coding agents.
+- [Rill Browser](https://rill.love) - Rill is an AI-native browser built around the Claude Code and Codex you already use.
+- [BotBus](https://botbus.io/en/) - BotBus connects local coding agents to your phone.
+- [NOVA](https://nova.bridgeye.com) - Every developer knows the loop: write code, run it, it breaks, paste the error into ChatGPT, fix, repeat.
+- [OpenPilot](https://openpilot.in) - OpenPilot is a free, MIT-licensed desktop AI agent.
+- [Staffcoder](https://www.staffcoder.com) - Staffcoder is a hands-on coding platform where developers practice real engineering work instead of algorithm puzzles.
+- [Together Link](https://www.together.ai/link) - Together Link connects coding agents to open models on Together AI, letting developers keep their existing tools and workflows while reducing model costs.
+- [Orbi](https://orbi.build) - AI pull-request agent for GitHub that reviews PRs and pushes fixes for CI failures and review comments.
 
 ## 🎙 Audio, Voice & Music
 
@@ -633,6 +871,36 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [gesture.live](https://gesture.live) - Play live electronic music with your hands over a webcam.
 - [yapyap](https://yap-yap.app) - Every meeting recorder ships your audio to the cloud and bills you monthly.
 - [SpeakoFlow](https://speakoflow.com) - SpeakoFlow puts your voice over your whole desktop.
+- [AI Group Call](https://aigroupcall.app) - State a goal and you are in a live voice call with six AI participants cast for it in seconds.
+- [Voice Gecko](https://www.voicegecko.dev) - Instant dictation for desktop.
+- [Dograh](https://dograh.com) - Closed voice platforms make you rent your own agents.
+- [Suno](https://suno.com) - Suno is building a future where anyone can make great music.
+- [Vois](https://vois.so) - Vois is a desktop voice studio for turning scripts, ebooks, articles, and podcasts into natural audio with 63 voices, voice cloning, and pro editing — no uploads, no per-character fees, no usage caps.
+- [ANCBuddy for Bose QC Ultra](https://ancbuddy.com) - ANCBuddy puts ANC mode and battery status for Bose QuietComfort Ultra devices into the macOS menu bar so you can toggle modes and monitor battery without opening another app.
+- [Local Music Organizer for Mac](https://local-music-organizer-site.pages.dev) - Local Music Organizer is a native macOS toolkit built for large local music collections.
+- [IFAH](https://ifahinstruments.com) - IFAH is a new family of instruments built around a simple idea: sound can be composed as an environment.
+- [Tellie](https://tellieapp.com/start?via=producthunt) - Every prompter scrolls.
+- [Speko](https://speko.ai) - One API for speech-to-text, language models, and text-to-speech, with public benchmarks beside runtime availability.
+- [ChordWeaver](https://chordweaver.github.io) - Chordweaver is a free music theory playground for creating, experimenting, and learning.
+- [Teenage Engineering](https://teenage.engineering) - Teenage Engineering is a Swedish consumer electronics company and manufacturer founded in 2005 by Jesper Kouthoofd, David Eriksson, Jens Rudberg and David Möllerstedt and based in Stockholm.
+- [Parasocial](https://parasocial.fm) - PARASOCIAL is a fast, native podcast player for people who really love podcasts.
+- [Bloop](https://bloooooop.com) - Bloop turns system audio or mic input into eight real-time shader skins - every frame reacts to what's actually playing.
+- [Dictantor](https://www.dictantor.app) - Dictantor captures meetings and voice notes across Mac, iPhone, and Apple Watch.
+- [Subanana](https://subanana.com) - Most transcription tools lock everything to one AI vendor - great for English, rough for everything else.
+- [GiftableSong](https://giftablesong.com) - Turn your memories into a personalized song gift.
+- [VoxelWall](https://voxelwall.app) - VoxelWall is a native macOS live wallpaper engine with 37 original scenes that react in real time to whatever your Mac is playing.
+- [NovaSynth by Noveum](https://noveum.ai/en/novasynth) - Simulate realistic callers at scale with custom personas, scenarios, interruptions, noise, accents, and network conditions.
+- [MosMos](https://mosmos.io) - MosMos goes beyond voice dictation by turning both individual thoughts and group conversations into usable writing.
+- [The 101 Plays Itself](https://jayjudah.com/101/) - A live Caltrans traffic camera on the US-101 in Studio City, playing itself as music in your browser.
+- [Speechka](https://speechka.io) - Speak naturally.
+- [SOUND](https://www.cplofmngs.com/sound) - macOS has one volume slider and no equalizer.
+- [GeminiTTS](https://geminitts.app) - GeminiTTS is an online text-to-speech studio powered by Gemini 3.8 TTS. Choose Gemini 3.8 Flash for expressive delivery or Flash Lite for faster drafts, pick from 30 preset voices, and generate….
+- [Eleven v4 and Eleven v4 Turbo](https://elevenlabs.io/v4) - Meet Eleven v4 and Eleven v4 Turbo by ElevenLabs, their most expressive models yet, with Turbo built for real-time use.
+- [Famulor](https://www.famulor.io) - Deploy AI voice agents that answer every inbound call, run outbound campaigns, and follow up over WhatsApp, email and SMS.
+- [FoundrRadio](https://foundrradio.live) - FoundrRadio is an internet radio platform where founders could own their own radio stations and go on air.
+- [AISongsGenerator](https://aisongsgenerator.com) - AISongsGenerator is a browser-based AI music toolkit for creators and musicians.
+- [Off the Record](https://weirdmachines.ai/off-the-record) - Off the Record reshapes your voice in real time so people can understand you while AI notetakers and hidden interview copilots struggle to transcribe it.
+- [echo99](https://www.echo99.app/) - Private Mac call recorder with on-device transcription and speaker labeling.
 
 ## 🎬 Video & Animation
 
@@ -693,6 +961,56 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Capptivo](https://capptivo.com) - Capptivo is a free, open-source screen recorder and demo editor for macOS, Windows, and Linux.
 - [PassiveShorts](https://passiveshorts.com) - AI faceless video generator that auto-posts to YouTube and TikTok.
 - [Screen Awesome](https://screenawesome.com) - Every screen recorder promises not to misuse your recordings.
+- [Vizard Agent](https://agent.vizard.ai) - Vizard Agent is a general AI video agent built to take on the whole video job.
+- [Qencode](https://cloud.qencode.com) - Qencode is a cloud video services provider that offers video transcoding, live streaming, media storage, content delivery and many other video APIs.
+- [Openmotion](https://openmotion.design) - OpenMotion is a free macOS motion-design studio for founders, designers, and developers.
+- [isolate.video](https://isolate.video) - Turn screen recordings into polished product videos with automatic motion zoom, AI music, and spotlight effects.
+- [Clipwing](https://clipwing.pro) - Save days on producing better video content.
+- [Wizstar](https://wizstar.com) - Wizstar helps founders, creators, and makers build an expressive, accurate digital ambassador that looks and moves like you.
+- [SubtitleGenerator](https://subtitlegenerator.app) - Free: 60 one-minute videos a month, no signup.
+- [Screenify Studio](https://screenify.studio) - Screenify Studio is a Mac screen recorder that turns rough recordings into polished product demos — without the editing tax.
+- [Glisio](https://glisio.com) - Glisio is a native Mac app for product demos: record cinematic clips or capture styled snapshots.
+- [Sayscroll](https://sayscroll.com) - SAYSCROLL is an AI teleprompter that follows your voice, so you can speak naturally instead of constantly adjusting your scroll speed.
+- [Prequel](https://prequel.sh) - A macOS screen recorder that hands back a finished video.
+- [FrameOS](https://tryframeos.com) - Record iPhone, iPad and Android app demos on your Mac.
+- [Higgsfield](https://higgsfield.ai) - The ultimate AI-powered camera control for creators by creators.
+- [Atlas by World Labs](https://www.worldlabs.ai/blog/atlas) - Atlas is World Labs' omni world model.
+- [VPlayed](https://www.vplayed.com) - VPlayed is an AI-powered video streaming platform that enables content owners, production houses, media platforms, and other businesses to build a full-fledged OTT solution within just days.
+- [Retold](https://stories-retold.com) - Record a memory or import an old voice note.
+- [Scriptly](https://jasoneliphalet.com/scriptly) - Write, organize, and record videos effortlessly with Scriptly.
+- [Diiverge](https://diiverge.co) - Turn a photo, painting or screenshot into a point-and-click adventure.
+- [Veevid AI](https://veevid.ai) - Turn text, images, or videos into cinematic AI videos with audio - no editing needed.
+- [Ray 3.2 AI Video Generator - Create Cont](https://ray32.net) - Stop storyboarding.
+- [ScreenCursor](https://screencursor.com) - Record your screen and get back a finished video with the camera moves already in place.
+- [Narrative](https://usenarrative.ai) - Narrative brings video editing, custom motion graphics, and reference-video style matching into one interface.
+- [CreatorHat](https://creatorhat.com) - Find videos outperforming their channels, research YouTube keywords, and track your search rankings without leaving Safari.
+- [Zella](https://zellahq.com) - Zella records your screen or camera and edits the video for you, on your own Mac or iPhone.
+- [Bring Them to Life](https://bringthemtolife.xyz) - Bring Them to Life helps builders make their apps feel welcoming, memorable, and personal.
+- [Stivio](https://stivio.ai) - Stivio is an image to video AI generator.
+- [Lumiko](https://lumiko.dev) - Lumiko records your screen and edits the footage while you work.
+- [Supacut](https://supacut.io) - Review hours of interview footage in minutes.
+- [Flicka](https://tryflicka.com) - Flicka records your screen with cinematic auto-zoom that follows your cursor, lets you polish it on a real timeline, annotate any screenshot, and export MP4, WebM or GIF.
+- [Clueso](https://clueso.io) - Clueso is the fastest and easiest way to create stunning product videos.
+- [SocialGPT](https://app.gpt.social) - Upload your footage and tell SocialGPT what to change.
+- [PixVerse R2](https://world.pixverse.video/home/) - PixVerse R2 is a real-time world model that generates continuously evolving audiovisual worlds instead of fixed video clips.
+- [MiniMax H3](https://minimaxh3.art) - Powered by the Hailuo 3.0 model, MiniMax H3 functions as a streamlined video studio for modern creators. It delivers native 2K resolution video paired with synchronized audio, ensuring high visual….
+- [FlashVSR](https://flashvsr.com) - FlashVSR is an online AI video super-resolution tool.
+- [Arsaze](https://www.arsaze.com) - Arsaze is the AI video editor for agents and humans — think Cursor for video editing.
+- [MiniMax H3 - Create 2K AI Videos from Te](https://minimax-h3.com) - Create 4–15 second videos with MiniMax H3 from text, frames, and multimodal references.
+- [Soutine Seedance Prompt Library](https://soutine.ai/seedance-prompts) - 66 Seedance video prompts with real clip previews; copy shot language or run it in Soutine.
+- [Syllaby AI Avatar 2.0](https://syllaby.io/features/avatars-2-0/) - Turn a script or simple idea into a complete presenter-led video with a realistic AI avatar, natural voice, B-roll and subtitles—without hiring actors.
+- [MacCam](https://maccam.app) - MacCam is a free, native camera app for macOS.
+- [LaunchReel](https://launchreel.firstfoot.dev) - LaunchReel is a Claude Code plugin that makes your videos: launch films and demos for your real product, written as code from your repo, and talking-head reels cut from your raw recordings.
+- [Smooth Recorder](https://smoothrecorder.com) - Smooth Recorder is a native Mac app for demos and tutorials.
+- [Lyric Video Maker](https://lyricvideomaker.app) - Lyric Video Maker helps musicians and creators turn songs into synchronized lyric videos.
+- [ZombieTrend](https://zombietrend.com) - ZombieTrend makes personalized 15-second AI zombie trend videos from two photos.
+- [Video Upscaler](https://videoupscaler.video) - Video Upscaler is an online AI video enhancer for creators and restoration work.
+- [Griffin by Tavus](https://www.tavus.io/griffin) - Griffin is Tavus’s Human Interaction Model for face-to-face, real-time conversation.
+- [Kling 4.0](https://kling4.org) - Kling 4.0 is a browser-based AI video generator. Write a prompt or upload an image and it produces short, cinematic clips with natural motion, useful for social posts, ads and concept previews.
+- [OpenVids](https://openvids.ai) - Open-source, agent-first AI video editor for macOS and Windows.
+- [Refs](https://refs.video) - Refs is a library of 3000+ films that moved people, each measured cut by cut and written up as a 15-plate blueprint with a recipe prompt.
+- [Visemix](https://lipsync.vip) - Visemix creates AI lip sync videos and talking photos using authorized audio, recording or text.
+- [AI Zombie](https://ai-zombie.com) - AI Zombie (ai-zombie.com) makes the viral zombie trend video, the "zombie hug" love story, from two photos. Add one photo of each person or pet and choose who turns. You get a 15-second MP4 with….
 
 ## 🎨 Image, Design & 3D
 
@@ -770,6 +1088,58 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [MascotAI](https://www.appmascot.ai) - Hey hunters!.
 - [Ctruh Studio](https://www.ctruh.com/products/studio) - Ctruh Studio is an AI-powered no-code platform that lets anyone create, customise and publish interactive 3D experiences for websites.
 - [SVG Editor - Vector Designer](https://www.vectordesigner.info) - SVG Editor - Vector Designer is a native vector graphics editor for Mac.
+- [Kitbitz](https://kitbitz.art) - A free CC0 library of 2,000+ hand-drawn assets across 13 themed kits.
+- [Paper Critters](https://www.papercritters.com) - Paper Critters bridges digital creativity with hands-on play.
+- [Particle Studio](https://particle-studios.vercel.app) - Particle Studio turns your images into interactive, customizable particle compositions.
+- [Sendra](https://www.hellosendra.com) - Sendra is a Figma plugin that turns your email designs into clean, responsive HTML that renders in Gmail, Outlook, Apple Mail and every major inbox.
+- [Kira.art](https://kira.art) - Kira is an AI agent for creativity.
+- [Spline](https://spline.design) - Create and deploy 3D for the web or mobile using AI agents, MCP, or direct controls.
+- [Cursor Craft](https://cursor-craft.app) - Cursor Craft is a free macOS app for browsing, installing, and switching custom cursor sets in one click.
+- [Ravioli](https://raviolitool.vercel.app) - Ravioli is a tiny design tool for creating custom postage-stamp shapes.
+- [Fotor](https://www.fotor.com) - Powerful, user-friendly and globally accessible, Fotor is an online photo editing suite, utilizing exclusive technology to bring an unprecedented level of editing control to anyone and everyone.
+- [Doop](https://doop.design) - Doop is an infinite multiplayer canvas where AI agents design beside you.
+- [Stitch AI by Dynamic Mockups](https://dynamicmockups.com/stitch/) - Stitch reads your artwork the way a professional digitizer would - planning stitch direction, density, and pull compensation region by region.
+- [CleanShot](https://getcleanshot.com) - Discover a superior way to capture your Mac's screen with built-in annotation and amazing Quick Access Overlay.
+- [Causal](https://causal.so) - Enabling designers, creators, and founders to plan visual projects on an AI canvas.
+- [BrickForgerAI](https://brickforgerai.com) - Type a prompt, get a buildable brick model.
+- [Mock Magic](https://studio.mockmagic.com) - MockMagic is a powerful tool that helps you create beautiful device mockups for your designs.
+- [Modeinspect](https://modeinspect.com) - Most software is designed twice: a picture first, then again in code.
+- [GLYPH Immersive](https://glyph.kateander.com) - Draw rounded-pixel letterforms and shapes on an adjustable grid.
+- [Design Studio by Monday Merch](https://www.mondaymerch.com/shop/studio) - Think Figma, but for creating real products.
+- [sizeless](https://sizeless.co) - sizeless turns a smartphone video of an open trench into the documentation utilities and contractors are legally required to produce: a 3D model, CAD/BIM plans, and the quantities they bill from.
+- [Sliick](https://sliick.co) - Turn screenshots and videos into beautiful 3D device mockups, right in your browser.
+- [PromptToVisual](https://prompttovisual.com) - Generate images from text, edit a reference photo, and download your results.
+- [Image3D](https://image3d.io) - Upload one image or enter one short prompt, preview the 3D mesh in browser, and export OBJ, STL, GLB or PLY when the result looks right.
+- [ABrush](https://abrush.ai) - ABrush brings leading AI models and production-ready advanced AI workflows into the environment where artists already work.
+- [SHIUI](https://shi-ui.vercel.app) - SHIUI — a flat ink UI kit in the spirit of Hinomaru Japanese posters.
+- [Image to ASCII](https://imagetoascii.art) - Give your README a signature, your Discord a mascot, or your next blog post a character-art cover.
+- [appdesigns](https://appdesigns.click) - appdesigns is a free, in-browser editor for App Store and Google Play screenshots.
+- [Proofrr](https://proofrr.com) - Feedback in WhatsApp.
+- [Edit Text in Image - Keep the Original L](https://edittextinimage.pro) - Edit text in image online with AI.
+- [PixelCrew](https://pixelcrew.ai) - A crew of specialized AI agents coordinates on your brief and ships production-quality design.
+- [Pactto](https://www.pactto.com) - AI generates creative assets faster than ever, but review is the bottleneck.
+- [Squints](https://squints.app) - Squints puts design tools on top of any live web page.
+- [Designeer](https://designeer.xyz) - Explore the Best of the Internet for Builders Designeer is a curated platform bringing the best of the internet together for designers, developers, and builders.
+- [PicVerb](https://ai-image-changer.com) - Free AI image changer to edit and transform photos online.
+- [Shotcandy](https://shotcandy.app) - Paste a screenshot.
+- [EditTextInImage](https://edittextinimage.com) - EditTextInImage changes text inside finished PNG, JPEG, or WebP images without Photoshop.
+- [Soutine AI](https://soutine.ai) - Soutine AI is an image and video creation workspace with large free prompt libraries.
+- [ImageSplit](https://imagesplit.net) - ImageSplit is a free online image splitter that divides any photo into equal tiles for Instagram, posters, and print.
+- [Imejis.io](https://www.imejis.io/agents) - Your AI agent writes the copy.
+- [Soutine Qwen Image 2.1 Prompts](https://soutine.ai/qwen-image-2-1-prompts) - Free Qwen Image 2.1 prompt examples with a copy-ready workflow for testing composition, style, and edits.
+- [Soutine Nano Banana Prompts](https://soutine.ai/banana-prompts) - 1,400+ free Nano Banana (Gemini) image prompts with real previews; browse, copy, or try them in Soutine.
+- [Anthroposcaper](https://anthroposcaper.ru/en/) - Draw a 2D plan in the browser or import a DXF, then tag its faces and lines.
+- [Claude Imagine](https://claudeimagine.com) - Claude Imagine is a web app for AI image generation, image editing and video creation.
+- [AI Image Generator](https://imgstyler.com) - Generate, restyle, and edit AI images with GPT Image 2 and Nano Banana prompts, reference images, and reusable styles in one studio.
+- [Art4](https://art4.app) - Do you like Monet’s gardens or Van Gogh’s skies?.
+- [Siteprint](https://siteprint.app) - Siteprint is a Safari extension for Mac that measures the design of any page: colours with their roles, type scale, spacing, corners and layout.
+- [RemoveGenie](https://removegenie.com) - RemoveGenie is a brush-based AI photo eraser for people, objects, text, watermarks, and stickers.
+- [Image Describer](https://imagedescriber.dev) - Image Describer helps creators and website editors turn images into descriptions, alt text, image prompts, and OCR.
+- [Nano Banana 21](https://nanobanana21.co) - Nano Banana 2.1 brings image generation and reference editing into one browser workspace. Use Nano Banana 2 Lite for text-to-image drafts, or choose Pro / Qwen Image 2.1 / GPT Image 2.5 for….
+- [Blur Background](https://blurbackground.vip) - Blur Background is a web photo editor for people who want to soften distracting backgrounds without installing desktop software.
+- [Sharpniq](https://unblurimage.me) - Sharpniq is an online AI tool for sharpening blurry photos.
+- [Odyssey 3](https://odyssey.systems/meet-odyssey-3) - Odyssey-3 is a foundation world model that generates interactive environments from a prompt and predicts in real time how they change as you or an agent act in them.
+- [3dlogoai](https://3dlogoai.com) - Generate 3D or 2D logos from your company name or slogan.
 
 ## ✍️ Writing & Content
 
@@ -823,6 +1193,29 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Aveiro](https://aveiro.app) - Aveiro is an AI-native publishing platform for sites, blogs, newsletters, and social media.
 - [StepShot](https://stepshot.app) - StepShot is an AI-powered documentation tool that turns real on-screen workflows into polished step-by-step guides as you work.
 - [Alconost Localization Lab](https://alconost.com) - Alconost is a tech-driven localization company building an ecosystem of products around localization and QA.
+- [FluidDocs](https://fluiddocs.ai) - FluidDocs are interactive HTML documents that keep working after you hit send.
+- [Marble](https://marblecms.com) - Marble is a simple way to manage your blog and media.
+- [Lore Machine](https://www.loremachine.world) - There's a new creator in town: The World Builder.
+- [Kraa](https://kraa.io/about) - Kraa is for writing.
+- [WIT](https://wit-will-it-travel.vercel.app) - WIT is an AI communication check for founders and global teams.
+- [Murfy AI](https://murfy.ai/en) - Murfy is a team of AI agents for the entire research writing workflow.
+- [Onset.io](http://onset.io) - Write release notes in minutes, or let your AI agent draft them for you.
+- [Tidy](https://greene-squares.github.io/tidy-releases/) - Fix spelling and grammar anywhere on your Mac.
+- [Moji](https://alexishida.com/moji) - Open Markdown like a document: fast, clean, and distraction-free.
+- [Marked Share](https://share.markedapp.com) - Marked Share is a subproduct of Marked 3, but doesn't require Marked to use.
+- [GhostWriter by MyHandler](https://myhandler.ai/ghostwriter) - Every other AI writes what you tell it.
+- [Voiskey](https://www.voiskey.ai) - Voiskey starts from what you meant, not just what you said.
+- [thestory.run](https://thestory.run) - Your team already has things to say, they just don't know how.
+- [ReWords AI](https://rewordsai.app) - ReWords AI is an AI writing assistant for rewording, rewriting, and polishing content while keeping the original meaning.
+- [ToneBird](https://tonebird.ai) - ToneBird is an AI reply assistant for Mac and Windows.
+- [ShroomPen](https://shroompen.mycelsystem.com) - ShroomPen is a privacy-first browser writing assistant that lets you instantly reply, rewrite, fix grammar, or translate text across any website without sending sensitive data to the cloud.
+- [Lattice](https://lattice.aryy.in) - Lattice reshapes your text through multiple language paths, creating a fresh expression while preserving the original idea.
+- [Vitra.ai](https://vitra.ai) - Stop switching tools!.
+- [MangaTranslate](https://www.mangatranslate.com/ko/) - MangaTranslate is an enterprise-grade manga reader and translator: batch and custom translation for individuals, a full online Photoshop editor and API for studios, all languages supported.
+- [Reactive Resume](https://rxresu.me) - Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume.
+- [Jarq](https://jarq.app) - Translate, shorten, fix or rewrite any text right where your cursor is — in any app on Mac.
+- [Cosmic](https://www.cosmicjs.com) - Cosmic is an AI-native managed headless CMS for content teams.
+- [Markdoc](https://markdoc.app) - Write Markdown with the source and an editable preview side by side, live for everyone in the document.
 
 ## 📊 Analytics & Data
 
@@ -893,6 +1286,39 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [space ocr](https://space-ocr.com) - space ocr turns photos of receipts, invoices and forms into a table you can query.
 - [GrowthBook](https://www.growthbook.io) - GrowthBook is the open-source, warehouse-native platform for modern product teams and their AI agents.
 - [Dashi Metrics](https://www.dashimetrics.com) - Watch your business come alive—every visitor and payment mapped in real time on a dynamic 3D globe.
+- [oqoqo](https://oqoqo.ai) - Run eval experiments at scale in realistic environments.
+- [Cerenovus](https://cerenovus.ai) - We ingest information from around your company (documents, communications and databases), and map out your company's workflows, along with the bottlenecks and inefficiencies within those workflows.
+- [Kubit](https://www.kubit.ai) - Kubit helps product engineers optimize AI agents based on real user behavior.
+- [Human Behavior](https://humanbehavior.co) - Dashboards are where insights go to die.
+- [Tiny Funnel](https://tiny-funnel.com) - Funnel analytics you'll actually understand.
+- [bitdrift](https://bitdrift.io) - Get real-time visibility into your mobile app.
+- [Mindcase](http://www.mindcase.co) - Mindcase is the infrastructure layer for extracting web data in a structured, usable format.
+- [Supernova](https://supernova.ai) - Supernova connects your startup’s live data to Claude and Codex, so anyone can ask questions, investigate performance, and run complex analysis in the AI tools they already use.
+- [Open Analytics](https://getopen.so) - Open Analytics is an open-source, privacy-first alternative to Google Analytics, built for humans and AI agents.
+- [Toplify](https://toplify.app) - Toplify is a multi server service monitoring App Store charts across 175 countries, 24/7, so you never miss your next milestone.
+- [Navigara](https://navigara.com/product/ai-roi) - Navigara connects AI coding performance directly to your engineering roadmap.
+- [Agnost AI](https://agnost.ai) - Agnost AI analyzes conversations between users and your production AI agents and discovers: silent failures, agent behavior drift, hallucinations, user frustration, hidden feature requests, and….
+- [Evidence](https://evidence.dev) - Evidence is a code-based business intelligence tool.
+- [PlyrPulse | Real-Time Back-Office Intell](https://plyrpulse.io) - Understand player behavior, risk, and value in real time.
+- [Staats](https://www.staats.ai) - Agent-native, cookieless site analytics.
+- [Olostep](https://www.olostep.com) - Extract, crawl and structure web data at scale with Olostep's Web Data API.
+- [StackScope](https://stackscope.dev) - See which sites started using Stripe, Shopify or Next.js this week. Most of what we index we find ourselves: over 2.2+ million sites from public infrastructure signals, not submitted to us, across….
+- [Userlens](https://userlens.io) - Userlens helps SaaS teams turn product behavior into timely, personal guidance.
+- [TrackMCP](https://www.trackmcp.com) - TrackMCP shows who is using your MCP server, what they are trying to do, whether the work gets done, and where to improve.
+- [Viso Now](https://viso.ai) - Viso Now is a self-building AI vision platform that turns images, video, and camera feeds into working computer vision applications.
+- [OpenObserve](https://openobserve.ai) - Fast, scalable and cost-effective open-source observability platform.
+- [Build or Skip](https://buildorskip.dev) - Build or Skip is a product research and market validation tool for builders, indie hackers, and SaaS teams.
+- [FATHER](https://coastcreative.studio/apps/father) - A mission-control dashboard for teams shipping on Vercel.
+- [Axiom](http://partners.axiom.co/ph) - The modern machine data platform — Petabyte-scale, schema-less ingest on a fully managed event store, so you keep every byte without the operational cost of running it yourself.
+- [TinyKPI](https://tinykpi.app) - Connect the tools you already usefrom Stripe and PostHog to Google Analytics and your own database.
+- [Pinlytix · Pinterest analytics dashboard](https://pinlytix.com) - Pinterest analytics dashboard that helps creators, bloggers and digital product sellers rank, compare and understand their performance.
+- [Anomalo](https://www.anomalo.com/anomalo-analyst/) - Your data changes constantly.
+- [Statable Analytics](https://statable.com) - Statable is web analytics built for humans and AI agents.
+- [Engine Room Media](https://engineroommedia.com) - Built for Creator growth, Engine Room brings all of your platform analytics, media kit, and rate cards together in one easy to use dashboard.
+- [Would you pay?](https://iwouldpay.dev) - Most side projects fail quietly: months of building, then nobody pays.
+- [CirclePanel](https://circlepanel.com) - Circle Panel is An End To End AI-native UX Research platform for Plan, Recruit, Analyze User research Studies.
+- [DailyHelm](https://dailyhelm.com) - DailyHelm is an AI business reviewer for founders and growth teams.
+- [Databench by Alkera](https://alkera.ai) - Databench by Alkera is the open-source, multiplayer workspace for data science, analytics, and engineering.
 
 ## 🗂 Productivity & Notes
 
@@ -1059,6 +1485,142 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Troopr AI Scrum Master](https://www.troopr.ai/check-ins) - Troopr joins your standup, writes each person's update from real Jira, GitHub, and Slack activity, and flags what doesn't add up.
 - [browserOS](https://wagmios.vercel.app) - An OS for the browser's which can interact with the internet as well as retaining all the native OS features inside of the browser.
 - [Rindler](https://rindler.ai) - Rindler automates the repetitive web work your team still does by hand.
+- [radiusHQ - Personal Assistant](https://radiushq.cc) - Your services, prices, calendar, payments, and reminders — all in one beautiful page.
+- [Workflo](https://getworkflo.app) - Workflo sets up your Mac automatically — staging the right windows before a call or a focus block, and restoring your layout when displays change.
+- [Persodex](https://persodex.com) - A smarter contacts app that helps you stay in touch with the people who matter.
+- [Lexi](https://getlexi.io) - Lexi is the operating system for legal work.
+- [Continuum](https://roland.leth.ro/projects/continuum) - Continuum is a private Mac app for managers.
+- [Ballet](https://ballet.dev) - Ballet lets operations teams automate their hardest business problems in minutes.
+- [BearDrive](https://beardrive.ai) - Your AI agents create real files locally: reports, decks, CSVs, research.
+- [Assembly](https://studio.assembly.com) - Create remarkable customer experiences with Assembly.
+- [Mem](https://mem.ai) - Meet the easiest way to remember things.
+- [Oasis](https://joinoasis.com) - An intelligent workspace for you, all your agents, and your team.
+- [Compass Calendar](https://www.compasscalendar.com) - A keyboard-first calendar, Compass makes adjusting your schedule a joy.
+- [Occasio®](https://www.occasio.cc) - Occasio is your collaborative library of trusted, timeless insights.
+- [Muse](https://www.theodorehq.com/muse) - The AI Visual Bookmark Manager for Mac.
+- [min.](https://getmin.ai) - min.
+- [Clamshell](https://clamshell.dev/visit/product-hunt) - Closing my MacBook used to kill whatever I had left running: a build, a download, sometimes an agent halfway through a task.
+- [Chronock](https://www.chronock.ai) - Chronock combines scheduling and cross-calendar sync in one workspace.
+- [FileRouter](https://filerouter.app) - A default handler for multiple file types that opens the right editor — Velja/Choosy for files.
+- [Joy](https://joy.jawahar.sh) - Joy is a macOS menu bar app that throws confetti the moment you hit a milestone - GitHub stars, Stripe sales, Docker Hub pulls, and more.
+- [nenspace](https://nenspace.com) - nenspace.
+- [Attyn](https://www.attyn.com) - Attyn brings intelligence to the cursor inside the apps you already use.
+- [Bulbthings](https://bulbthings.com/free-forever) - Your business runs on a lot of stuff.
+- [Meridian](https://meridiona.com) - Meridian is an open-source AI work journal that runs entirely on your device.
+- [Dates by Agenda Hero](https://agendahero.com) - Say hello to Dates.
+- [Reckon](https://roland.leth.ro/projects/reckon) - Most decisions feel resolved the moment you make them.
+- [AirBuddy](https://airbuddy.app) - See batteries, connect AirPods, control what’s playing, and move peripherals between Macs—all without leaving what you’re doing.
+- [Cluing](https://www.cluing.io) - Cluing is a second-brain app that connects everything you save, learn, and highlight with powerful agents that transform that knowledge.
+- [Zoho](https://www.zoho.com) - A unique and powerful software suite to transform the way you work; built by a company that values your privacy.
+- [Aloud](https://aloud.sh) - Feedback is easier said than written.
+- [Glasp for Firefox](https://addons.mozilla.org/en-US/firefox/addon/glasp-web-highlighter/) - Glasp is now on Firefox.
+- [Calendly](https://calendly.com) - Calendly is your hub for scheduling meetings professionally and efficiently, eliminating the hassle of back-and-forth emails so you can get back to work.Calendly helps you book meetings without….
+- [HyNote AI](https://hynote.ai) - HyNote is your all-in-one AI note-taking solution, supporting multiple platforms and document formats.
+- [Outlook Google Calendar Sync for Mac](https://outlookgooglecalendarsyncmac.com) - Outlook Google Calendar Sync for Mac keeps your Outlook events mirrored into Google Calendar without needing Microsoft admin approval.
+- [Flunkey](https://flunkey.space) - Flunkey is a voice-first productivity tool for Windows that turns spoken thoughts into text, useful actions, and remembered context wherever you work.
+- [Surfdeck](https://surfdeck.app) - Keep your favorite sites close at hand, right from your Mac's menu bar.
+- [VeloFiler](https://velofiler.vercel.app) - VeloFiler is a keyboard-first, dual-pane file manager for macOS, built in Rust on GPUI for instant startup and smooth rendering.
+- [Pawvis](https://pawvis.app) - PawVis turns your Mac’s webcam into a hand-tracked mouse, no extra hardware required.
+- [Maccess](https://maccess.io) - Control your Mac from iPhone with touchpad, keyboard, screen mirroring, files, and Mackie AI.
+- [Trama](https://usetrama.com) - Zapier and Shortcuts make you think like a programmer: blocks, flows, conditions.
+- [Offloop](https://offloop.org) - Offloop is a shared workspace where teammates and AI agents plan, execute, and track multi-step work together.
+- [DockDuck](https://dockduck.app) - DockDuck is the native macOS file manager Finder should be — fast, beautiful, and 100% Swift.
+- [Keymap](https://keymap.app) - Keymap is a macOS menubar app that shows every menu shortcut in the app you're using.
+- [SpacebarX](https://spacebarx.app) - SpacebarX is a keyboard-first, local-first outliner for notes, tasks, writing, markdown, code, and projects.
+- [OpenTag](https://tryopentag.com) - OpenTag is an AI coworker that lives where your team collaborates.
+- [Fide Island](https://fideisland.it.com) - Fide Island turns your MacBook notch into a compact, fluid command surface.
+- [screenpipe (YC S26)](https://screenpipe.com) - screenpipe records your screen, audio, and activity on your computer, then lets AI agents access that history through MCP.
+- [SuperIntern](https://superintern.ai) - SuperIntern is a 24/7 AI email and meeting assistant inside your daily chat apps—like Telegram, WhatsApp, WeChat, Slack, and Discord.
+- [Almanac](https://usealmanac.com) - Almanac is an AI agent that knows your company.
+- [Caddi](https://trycaddi.com) - Caddi turns narrated screenshares into production agents that run back-office work across your real tools.
+- [Any Command](https://anycommand.io) - Any Command turns an Android phone into a second screen, trackpad, keyboard and gamepad for your Windows PC.
+- [Tiles](https://gettiles.vercel.app) - Streamline your daily workflow and eliminate window clutter with Tiles, the ultimate workspace manager for macOS.
+- [Einfall](https://einfall.co) - Einfall catches the fugitive thought — the one that falls into your head at the strangest times — before it's gone.
+- [Edge Drop](https://www.edgedrop.app) - Win+V makes you stop working.
+- [Skud](https://skud.app) - Skud lives in your Mac menubar.
+- [Ulpaso](https://ulpaso.app) - Your meeting-notes app wants the recording, an account, and a card.
+- [Hyperfocus](https://hyperfocus.in) - Hyperfocus is a free, goals-first planner for macOS.
+- [RoundOS](https://roundos.ai/launch) - Stop paying for basic infrastructure.
+- [Tabbit AI](https://www.tabbit.ai) - Tabbit is the AI browser that knows what you’re working on and can get the work done for you.
+- [Omi](https://omi.me) - Omi is a 2nd brain you trust more than your first.
+- [Chalked](https://usechalked.com) - Chalked prepares the reply you would actually send from the thread on screen, your live calendar and sourced facts you have accepted before.
+- [Snitch](https://snitchforslack.com) - Snitch asks everyone in your Slack one question, who do you report to, and builds the org chart from the answers.
+- [Excelerator Password 2.0](https://apps.apple.com/us/app/excelerator-password/id6804012537) - Excelerator Password is a Mac utility for people who regularly work with password-protected Excel files.
+- [CommuteBar](https://commute.bar) - Glance at traffic.
+- [AI Toolbox](https://ai-toolbox.co) - Your chats live in four different sidebars, with weak search and no way to get them out.
+- [Remind](https://remind.ing) - Remind puts your next meeting on every screen, with an AI briefing on who you are meeting and a one-click join button.
+- [Clipnote](https://clipnote.paritto.dev) - Your ChatGPT and Claude conversations disappear the moment you close the tab.
+- [Assist](https://assistapp.dev) - Annotate your Mac screen with voice, capture full-screen screenshots, and keep copied text ready to reuse from the notch.
+- [Tucky](https://tucky.io) - Tucky is a native macOS notes app that sleeps as a thin stripe on the screen edge.
+- [Evidence Desk](https://evidencedesk.io) - Evidence Desk is a legal document management platform built for law firms and litigation teams who demand precision.
+- [Type.com](https://type.com) - Type is a shared workspace that compounds your team's best AI work.
+- [Speechmark](https://www.speechmark.co) - Speechmark is a private macOS meeting-notes app.
+- [Thousand](https://usethousand.com) - Git-backed docs with real access control, in one markdown repo with folder-level access where teammates, outsiders and AI agents each see exactly their folders.
+- [Formesign - Signature for Google Forms](https://formesign.com/esign) - Google Forms is great at collecting data from your users, but doesn't have the option to collect signatures.
+- [Loqua](https://www.theloqua.ai) - Your thoughts shouldn’t have to slow down for a keyboard.
+- [LinkFlick](https://linkflick.com) - I built this because I got sick of re-pairing my Magic Keyboard and Mouse every time I moved between my MacBook and my work MacBook — different Apple IDs, so Universal Control was never going to….
+- [Captain Kill Switch](https://captainkillswitch.com) - A quiet menu-bar button that closes every running app the moment you need a clean slate.
+- [Relic](https://relic.space) - Relic remembers everything you copy, understands it on-device, and syncs it across your phones and computers, sealed so only you can read it.
+- [Work Life Panda](https://worklifepanda.com) - Your week lives in a calendar, your to-dos in a list, your plans in a group chat.
+- [DockFix](https://www.dockfix.app) - DockFix is a powerful macOS Dock replacement that transforms your native dock into an ultra-customizable command center.
+- [Kirokune](https://kirokune.com/en/) - Keep work incident notes, recordings and photos in an iPhone timeline.
+- [Resurf](https://resurf.so) - Resurf is a personal context app for things you like, care about, and work on.
+- [OzBrain](https://ozbrain.com) - Your Dropbox for agent knowledge (it works without you having to "work" it or maintain it.) Every agent you use reads and writes to the same brain, and so do your teammates and theirs. Start a new….
+- [Oats](https://ariso.ai/oats) - Oats is an AI meeting note-taking tool that is completely open, local, and free.
+- [PeekPaste](https://lucidbit.app/PeekPaste/peekpaste.html) - PeekPaste is a native clipboard manager for Mac that stays out of your way until you need it.
+- [PhraseVault](https://phrasevault.app) - PhraseVault 3.0 is a local snippet manager for the replies, SQL, and templates you type every day. Search, expand with variables, insert into any app. New in 3.0: lock bank details and other….
+- [Project Feed](https://projectfeed.app) - Project Feed is a workspace for game developers, design teams and agencies.
+- [Jottoo](https://jottoo.com) - Jottoo turns meetings and notes into organised, deadline-tracked tasks — automatically.
+- [Ariso](https://ariso.ai/PH2026) - Everything you do at work needs "managing": projects, tasks, priorities, customers, meetings, teams, strategy.
+- [BiBimba](https://bibimba.mamama.company) - Clipboard history and screenshots, searchable together.
+- [Punch](https://itspunch.app) - You’re on vacation with your friends and you need to know the AirBnB address, the door code, the rendezvous spot, etc.
+- [VoiceCap](https://voicecap.ai) - Most AI notetakers are strong in English and mediocre in everything else.
+- [SmartPause](https://smartpause.yasinozmeen.me) - macOS routes the media key to whatever it last remembers, so YouTube keeps playing and Apple Music opens.
+- [Launchie](https://www.launchie.app) - Apple removed Launchpad in macOS 26 and kept it out of 27.
+- [Harbor](https://harbor.my) - A private second brain: notes, scans, PDFs and recordings, searchable with OCR, handwriting included.
+- [Turfs](https://bloosoftware.com/turfs) - Use the desktop to keep content from across your Mac accessible and organized in defined areas — or simply keep it clutter-free.
+- [Plane](https://plane.so) - Plane is the work infrastructure for humans and agents.
+- [WZRD](https://wzrd.to) - WZRD is for teams and creators working with documents, slides, forms and sheets.
+- [Outcome Distribution Kit](https://outcome-distribution-kit.surge.sh) - Outcome Distribution Kit models timelines, revenue, and hiring as distributions — not false certainty.
+- [Field Ownership & Leverage Kit](https://field-ownership-leverage.surge.sh) - Estimate crowd share vs success odds — stance workbook for product, hiring, marketplace (not sports/betting).
+- [Breaking News Desk Playbook](https://breaking-news-desk.surge.sh) - Structured real-time briefs for ops/product — source check, confidence labels, rerun flags.
+- [Role & Opportunity Kit](https://role-opportunity-kit.surge.sh) - Score hires, vendors, and opportunities before you commit.
+- [Decision Script Kit](https://decision-script-kit.surge.sh) - Map mutually exclusive decision futures before you commit.
+- [Scorecard + Builder Under Hard Caps](https://constraint-portfolio-kit.surge.sh) - Free worked scorecard for allocating a fixed budget under hard caps.
+- [NotchPop](https://notchpop.com) - NotchPop turns your MacBook notch into a Dynamic Island: music, a file shelf, clipboard history, focus timer, calendar, weather, AI coding stats and revenue.
+- [Kaiku](https://kaiku.tech/en) - A task tracker and wiki built for teams whose work is increasingly done by AI agents.
+- [Donna](https://donna.shape.new) - Donna lets you combine a sequence of meetings into a single booking link.
+- [Paragraph Notes](https://paragraphnotes.md) - Paragraph Notes is a privacy-focused Markdown notes app for Mac.
+- [Hemory](https://www.hemory.com) - Hemory comes from Hear + Memory.
+- [Mochi](https://nickmorefun.itch.io/mochi) - Mochi is a little pink blob who lives on your Mac.
+- [MuM](https://mum.jiker.ai) - Your Markdown lives in a dozen folders.
+- [Ryu Journal](https://www.tryryu.com) - Ryu means "flow" in Japanese.
+- [Stash](https://stashformac.com) - Stash gives your Mac hidden controls that feel like they’ve always belonged there.
+- [Vitals ](https://vitalsmac.com) - Activity Monitor lists a thousand processes, a hundred of them called Google Chrome Helper.
+- [Semos.ai Manager Agents](https://semos.ai) - Manager Agents learn from your meetings, then point you to what needs your attention next: the feedback that is overdue, the recognition you missed, the conflict you are avoiding, the growth talk….
+- [LUCI Desktop](https://luci.memories.ai) - Luci saves your screen history and meeting transcripts locally, so agents like Claude Code, Cursor and Codex can help you find a page you forgot to bookmark or recall a decision from a call.
+- [NotchMind](https://notchmind.com) - NotchMind turns your MacBook notch into a home for music, files, clipboard history, timers, downloads and 28 everyday tools.
+- [Bracket](https://www.use-bracket.com) - Bracket connects to the tools your business already runs on — Gmail, Slack, Figma and GitHub — and turns conversations, updates and meeting notes into a living business memory.
+- [FileOnTap](https://fileontap.com) - FileOnTap — free browser-local File Converter for images and PDFs in the tab; no upload, no account.
+- [Crowny!](https://crowny.lol) - Crowny is the best dynamic notch app for MacBook: manag Ai Agents, music, timers, your calendar, reminders, clipboard, files, games and water reminders live in the notch, one glance up.
+- [WattMate](https://wattmateapp.com) - WattMate sits in the Mac menu bar and shows which app is draining the battery right now, in watts, and how many minutes you get back if you quit it.
+- [una mano](https://unamanokeyboard.com) - una mano moves a familiar QWERTY keyboard left, centre, or right when a hand is busy.
+- [Notchware](https://ballmac.com/notchware) - That notch at the top of your MacBook does nothing.
+- [Calnio](https://calnio.myroslavrepin.com) - Calnio syncs Notion tasks and Apple Calendar both ways, real iCloud events with alerts, not a read-only webcal feed.
+- [WikiFix for Confluence](https://wikifix.ai) - WikiFix monitors your KB for issues like contradicting pages, duplicates and orphans, and fixes them in one click once you approve, so your team can trust what it reads or hears from AI.
+- [crosswalk](https://mcp.crosswalk.to) - Catch up on everything.
+- [Marv](https://meetmarv.org) - Meet Marv, your cursor’s new plus-one.
+- [GearDex](https://geardex.app) - GearDex is a camera gear inventory for photographers, videographers, and studios, on the web and now as a native macOS app.
+- [Doco](https://getdoco.app) - Meet Doco - an expressive Android companion for focus, music and everyday moments, with an optional Windows desktop visitor.
+- [Chunk](https://www.chunkapp.net) - Chunk is a time blocking app for Mac.
+- [NoteWorthy](https://noteworthy.wtf) - Yet another notes app with AI?.
+- [Incredible](https://incredible.one) - Incredible is a desktop AI for Mac and Windows that does your busywork for you.
+- [Rool](https://rool.dev/?rv_topic=producthunt) - Rool is your private AI workspace.
+- [IrisGo](https://irisgo.ai/solopreneur) - IrisGo is an AI operating system for Windows and Mac that helps automate everyday work across applications.
+- [Velozity](https://getvelozity.com) - Your team chats in one app, meets in another, and every AI works alone.
+- [Hark](https://hark.com) - Hark Pro is a personal AI designed to take things off your plate, not add another chatbot to your day.
+- [Novastart - The Infinite Canvas OS](https://novastart.com) - Novastart puts every app you use (Chrome, ChatGPT, Claude, Word, Excel, your files) on one infinite, zoomable canvas.
+- [HeyPi](https://heypi.xyz) - Most AI meeting tools capture what happened and send you notes.
 
 ## 🔎 Search & Discovery
 
@@ -1093,6 +1655,25 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [SF Apartment Finder](https://cribs.context.dev) - Criblist turns SF apartment hunting into a swipeable deck.
 - [Webhound](https://webhound.ai) - Webhound builds long-running AI research agents that scale quality with time and budget.
 - [NextDoor.Company](https://www.nextdoor.company) - Find startups hiring near you, on a map.
+- [Click](https://useclick.ai) - Click is an MCP that provides extensive research connectors to give external context that the built-in web search misses.
+- [WebBrain](https://webbrain.one) - Your browser, your models, your data.
+- [Zetik](https://www.zetik.com) - Presidents and CEOs get strategy teams.
+- [Deepmark](https://usedeepmark.com) - Your browser bookmarks, X bookmarks, Instagram saves and YouTube Watch Later, in one private library you can search in plain language.
+- [Qurify | AI-Powered Website Search](https://www.qurify.io) - Transform your website into an AI-powered knowledge engine with instant, context-aware answers.
+- [Contrive](https://contrive.app) - Contrive is a unified search and action layer for company knowledge.
+- [Memoria](https://memoria.anasouh.fr) - Tired of endless scrolling?.
+- [IdeaHunter](https://ideahunter.today) - IdeaHunter helps solo founders, indie hackers, and AI-assisted builders discover demand-backed app and micro-SaaS ideas from public market signals before they build.
+- [Pluto](https://talentpluto.com) - Pluto is an AI voice agent that learns your story in 10 minutes and makes you discoverable to the right people and AI agents.
+- [Lenz](https://lenz.io) - Lenz is an AI fact-checking API for products that cannot afford to hallucinate.
+- [PageIndex](https://pageindex.ai) - PageIndex gives you accurate, trustworthy answers across long, professional documents your work depends on.
+- [Particle News](https://particle.news) - It should be easier to understand what’s happening, so why does keeping up with the news feel like work?.
+- [Notify.domains](https://notify.domains) - Most people who want a specific domain name have no way to know when a real opportunity to acquire it appears.
+- [chat-recall](https://chatrecall.dev) - Your team has done months of work with AI assistants.
+- [AI Tool Finder](https://aitoolfinder.org) - AI Tool Finder helps users discover and compare free AI tools across writing, image, video, coding, and productivity use cases.
+- [Web Search Agents by Nimble](https://nimbleway.com/web-search-agents) - Web Search Agents are expert web crawling and research agents for your specific domain (company enrichment, regulations research, etc.). They self-learn your use case to go deeper into the sources….
+- [Opyt](https://useopyt.com) - Opyt turns the people and topics you already follow into a knowledge base.
+- [America.gov](https://america.gov) - America.gov is the simplest, fastest way to get information from the U.S. government. Instead of hunting across agency websites, just ask a question in plain language and get a clear answer. Built….
+- [Rental Car Ready](https://rentalcarready.com) - Rental Car Ready helps travelers check rental-car requirements by airport and company before pickup.
 
 ## 🎓 Education & Learning
 
@@ -1123,6 +1704,30 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Yokoso](https://yokosoapp.com) - Free Japanese learning for real life in Japan.
 - [Wondering](https://wondering.app) - Wondering is the most delightful way to break down complex topics into knowledge you can remember and apply.
 - [AstraPixels](https://astrapixels.com) - An animated pixel-art map of the solar system with every body at its real current position, computed from published orbital elements rather than copied from a list.
+- [Prompt Golf](https://jugalmistry.com/promptgolf/index.php) - Prompt Golf turns prompt engineering into a competitive puzzle game.
+- [Scrimba](https://scrimba.com/?via=producthunt) - Whether you're just starting out or levelling up your coding skills, we're here to help you shine.
+- [Skriptr](https://skriptr.ai) - Skriptr is a collaborative workbench where students can learn, research and write with an agent that keeps them in the process and in the drivers seat.
+- [KanaSensei](https://kanasensei.dev) - KanaSensei is a web app for learning to read Japanese.
+- [Termy](https://termy.ai) - Termy turns the games, videos, and websites you love into language practice.
+- [Yomi](https://www.helloyomi.com) - Yomi is a little cat who gets fed when kids read stories aloud.
+- [God’s Eye View](https://maptheworld.ai) - Mapped the world at Google.
+- [Orato](https://orato.tepoyan.com) - Pick a drill, speak for 30 to 90 seconds, and get scored on pacing, fluency, vocabulary and coherence.
+- [Readr](https://readr-ai.github.io) - Readr is an ebook reader you can talk to.
+- [myAIcademy](https://www.myaicademy.com) - myAIcademy builds personalized AI training around your role, goals, and the tools you actually use.
+- [Workshopy.io](https://workshopy.io) - Write a workshop as one plain Markdown file and run it live.
+- [WhaleRead](https://whaleread-astra.kunyu575.chatgpt.site) - WhaleRead is a local-first macOS reader that translates TXT, Markdown, and EPUB with on-device 7B or self-hosted 30B private models, preserves bilingual reading, and adds human-confirmed review….
+- [Keysake](https://keysake.ai) - Learn English as you type Chinese.
+- [AINA](https://aina-tech.io/candidate) - AINA is an AI career coach that helps you see what's holding your job search back, strengthen your profile, and practice for interviews — through conversations with a video avatar.
+- [YABAI](https://yabai-app.pages.dev) - Textbooks teach Japanese that stops at the classroom door.
+- [Keet](https://trykeet.com) - Learn anything with interactive video courses on any topic.
+- [Storytailor®](https://www.storytailor.com) - Storytailor helps families, educators and care teams turn children’s ideas and original drawings into recurring characters and illustrated stories.
+- [Curie](https://www.curieai.tech) - Curie is an AI research assistant built for real scientific work, not a generalist chatbot.
+- [Teachoo](https://teachoo.ai) - Teachoo helps students work through homework one question at a time.
+- [Gauth](https://www.gauth.com) - Gauth is an all-in-one AI study platform, purpose-built for education.
+- [SubmitSense](https://aiturnitinchecker.com) - SubmitSense helps students and researchers check AI writing and similarity before submission.
+- [Coddy](https://coddy.tech/partner/ProductHunt) - Coddy teaches you to code with short, interactive lessons you actually finish.
+- [ParakeetAI](https://www.parakeet-ai.com) - Your real-time AI interview help.
+- [ChickyTutor.com](https://chickytutor.com) - AI voice tutor for speaking practice.
 
 ## 🩺 Health, Fitness & Wellness
 
@@ -1152,6 +1757,24 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [TouchGrass](https://touchgrass.land) - TouchGrass is a context-aware break reminder built for macOS.
 - [ClinicFrame](https://clinicframe.com) - An ambient AI scribe that writes clinical notes in real time so you can focus on your patient.
 - [Kyrifix Practice](https://kyrifix.com/practice/) - Kyrifix Practice helps lucid dreamers wake gently with private Apple Watch cues, preserve dream recall, attempt still-body re-entry, and review each practice session on iPhone.
+- [Papaya](https://papaya.tepoyan.com) - Papaya listens to you having sex and draws a cartoon about it.
+- [SoloUno](https://solouno.io) - SoloUno helps people take control over body-focused repetitive behaviors (BFRBs) such as hair pulling (trichotillomania), skin picking (dermatillomania), and nail biting.
+- [Vidaya](https://vidaya.ai) - Vidaya turns your wearable data, labs, and habits into a real Healthspan score and a personalized longevity plan.
+- [NS1](https://nsmastery.com/assessment) - The NS1 Assessment is a personalized assessment tool that will give you a breakdown of how your system responds to stress, what this means for your specific situation & what you can do to improve.
+- [Screen Break](https://screen-break-mac.netlify.app) - Screen Break is a free macOS menu bar app that helps people take real breaks instead of dismissing another tiny timer.
+- [Finch](https://finchhealth.co) - Finch is a patient-side health companion built for all — an expecting parent, or just someone navigating the health system.
+- [Hubble](https://hubble.ai) - Medical records still live behind fax lines, phone trees, and portal logins nobody remembers.
+- [Peptide Tracker](https://glp1.app) - Peptide Tracker is an iOS app for people managing a GLP-1 or peptide regimen.
+- [Plask](https://plask.info) - Plask turns your Apple Watch into a tiny aquatic theatre: pixel-art rubber ducks that dive when you do, your real depth on screen, and a duck or ten.
+- [Lubb](https://thelubb.com) - Lubb turns an iPhone into a slow, realistic heartbeat you can place under the edge of your pillow.
+- [Mossy](https://heymossy.com) - Mossy is a small plant that lives on your Mac desktop.
+- [Maaa](https://www.maaa.app) - Meet Maaa, a familiar face in your Mac’s notch.
+- [Lull](https://lullme.app) - Lull doesn't play recordings.
+- [Mantra Timer](https://mantratimer.app) - Mantra Meditation Timer rejects the bloated tracking of modern wellness apps.
+- [ADHD Reading](https://adhdreading.org) - ADHD Reading keeps things simple with transparent pricing and no hidden costs.
+- [Rhem Labs](https://rhem.ai) - Aging at home has a visibility problem.
+- [hairforge](https://beardstyles.co) - hairforge helps users compare beard styles, understand face-shape fit, and preview grooming directions before committing to a new look.
+- [LoreTypes](https://loretypes.com) - Free self-discovery quizzes: aura color, archetype, moral alignment, color season, spirit animal and past life.
 
 ## 💰 Finance, Crypto & Payments
 
@@ -1190,6 +1813,25 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Finamie](https://finamie.com) - Finamie turns your voice into detailed financial insights, automatically.
 - [Driven](https://driven.ai) - Driven is an AI investment agent that turns market insight into action, not just answers.
 - [X Money](https://money.x.com) - One app, everything money can do: earn industry-leading APY, get cashback with the X Card, and send money instantly on X.
+- [Portfolio Lab](https://portfoliolab.ai) - AI made building investment strategies easy.
+- [Equitybee](https://equitybee.com) - Equitybee enables startup employees own their equity by providing capital to exercise their stock options.
+- [tash](https://www.tash.cards) - tash gives investors access to professionally curated portfolios of high-end graded trading cards.
+- [Talvo](https://talvo.eu) - The European money tracker & budgeting app.
+- [PaymentKit](https://www.paymentkit.com) - PaymentKit is a multi-processor billing platform for SaaS and e-commerce.
+- [akta.pro](https://akta.pro) - Private company data with 4x the depth and 2x the coverage of PitchBook, plus 100+ event signals and news across companies, industries, and topics.
+- [HEVN U.S.](https://gethevn.com/apply) - HEVN U.S. Accounts give eligible companies in 100+ countries access to USD banking through U.S. sponsor banks. Receive USD via Fedwire, hold USD, pay U.S. counterparties locally, and settle….
+- [1752vc Pitch Deck Analyzer](https://1752.ai) - The Pitch Deck Analyzer gives you investor-grade feedback in minutes — trained on 25,000+ real decks and the investor decisions that followed.
+- [Nina by Antalpha](https://www.antalpha.com/en-us/) - Nina is a non-custodial AI trading assistant by Antalpha (NASDAQ: ANTA).
+- [SODAX SDK](https://www.sodax.com) - SODAX provides a highly customizable execution system to build stablecoin, crypto and real world asset transactions.
+- [Wealthfolio](https://wealthfolio.app) - Wealthfolio is an open-source, local-first app for tracking investments, net worth, spending and financial goals.
+- [Accordio AI](https://accordio.ai) - Track time, draft invoices, sign contracts, get paid.
+- [Pitchfire for Startups](https://pitchfire.com/startups) - Pitchfire for Startups is a new channel to reach investors.
+- [Creem](https://www.creem.io) - CREEM is the money platform for the AI building era: sell software and digital products globally, with payments, taxes, payouts, affiliates and usage billing handled for you.
+- [ApplySeed](https://applyseed.com) - Raise money from accelerators and programs that give you a clear Yes or NO, instead of another “let’s keep in touch.” Bring what you already have: a deck, your notes, or use our prompt with….
+- [Bleetz Network](https://bleetz.network) - Fundraising is broken.
+- [Supertake](https://supertake.com) - Supertake transforms your unique takes on the world into real, shareable investment portfolios using frontier AI and trading agents.
+- [Chargebee](http://chargebee.com) - Adopt new pricing models — tiered, volume, stairstep, usage-based, flat-fee, or any custom model, without outgrowing your billing system.
+- [FirstPass Memo](https://firstpassmemo.com) - FirstPass Memo is a free red-flag checker for people buying a small online business: SaaS, content sites, ecommerce, apps.
 
 ## 🛠 APIs, SDKs & Infrastructure
 
@@ -1305,6 +1947,74 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Progress AI Observability](https://www.telerik.com/ai-observability-platform) - Debug and monitor AI agent failures in minutes.
 - [Toolport](https://toolport.app) - Your agent got slower the more MCP servers you added, and it's not the model.
 - [Bevel](https://www.bevel.software) - We're building the infrastructure for deploying AI agents in enterprises.
+- [Proxy Tester by ScrapeOps](https://scrapeops.io/proxy-providers/tester/) - ScrapeOps Proxy Tester is a technical benchmarking platform for developers, scraping teams, data providers, SaaS companies, and AI agents selecting proxy infrastructure.
+- [Prime Intellect](https://www.primeintellect.ai) - We're excited to announce our compute platform for aggregating and orchestrating global GPU resources.
+- [Cohesor](https://www.cohesor.com) - Cohesor is the neutral control plane for AI agents.
+- [Unsloth](https://unsloth.ai) - Open-source running and training of AI models and LLMs.
+- [Execlave](https://www.execlave.com) - Execlave is an AI Agent Governance and Enforcement platform (runtime AMP) that sits between autonomous agents and your real systems, enforcing policy before every action instead of after incidents.
+- [Nuphos](https://nuphos.ai) - Nuphos gives engineering teams a shared environment where AI agents can learn your infrastructure, investigate issues, and operate production systems.
+- [TinyFish](https://www.tinyfish.ai) - TinyFish is a unified web operations platform built for AI agents and AI applications.
+- [Recall.ai](https://recall.ai) - The universal API for meeting recording.
+- [Treg](https://treg.to) - Agents don't care about vendors - they want the best API for the task.
+- [Vendo](https://vendo.run) - Vendo is the embedded layer that sits inside your SaaS product and lets your end users add the features they need, just by describing what they want.
+- [WorkOS](https://www.workos.com) - WorkOS provides APIs to make your app Enterprise Ready, with pre-built features and integrations required by IT admins.
+- [Hermai Brand API](https://hermai.ai/brand) - A customer signs up with a work email or domain.
+- [Meetstream.ai](https://www.meetstream.ai) - meetstream.ai is an unified API & infrastructure platform that provides a single API for meeting bots to join, record, analyze & push meeting data to CRMs, PMSs - helping your team focus on the….
+- [Actx0](https://actx0.com) - Your agents forget everything the moment a session ends.
+- [Router by Ramp](https://router.com) - Stop overpaying for LLM inference and juggling multiple API integrations.
+- [KerasFormers](https://imvision12.github.io/KerasFormers/) - Pretrained transformer models in pure Keras 3, runnable on JAX, PyTorch and TensorFlow.
+- [Cortex by SKYNETLAB](https://skynetlab-cortex.com) - Hosted semantic memory your AI connects to over MCP.
+- [MCP-Builder.ai](https://mcp-builder.ai) - Build a hosted and secured MCP Server in minutes.
+- [Traccia](https://traccia.ai) - Traccia is a vendor-neutral AI Agent Control Plane built for teams running autonomous agents in production.
+- [Aramb](https://aramb.ai) - Aramb is the operating system for AI agents.
+- [Tencent Hy](https://hy.tencent.ai) - Tencent Hy (formerly Hunyuan) is Tencent’s multimodal AI model family, covering text, image, video, 3D generation, and understanding.
+- [Maritime](https://maritime.sh) - Maritime is a deployment platform for AI agents that lets you run OpenClaw, ZeroClaw, and custom agents in the cloud without managing infrastructure.
+- [oMLX](https://omlx.ai) - oMLX turns your Mac into a full LLM inference server, run from the menu bar.
+- [deepidv](https://www.deepidv.com) - deepidv is the new standard for Human + AI verification — a cryptographically secured verification engine and agentic compliance suite for risk, fraud, and continuous monitoring.
+- [Dial](https://getdial.ai) - Your agent can deploy in seconds but cannot get a phone number.
+- [ARBR](https://projectarbr.org) - AI stacks are getting more complex with more models, providers, costs, and decisions.
+- [Fillo](https://fillo.so) - Build forms into your product with your coding agent.
+- [Experiential Labs](https://www.experientiallabs.ai) - Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models.
+- [Reflexio](https://www.reflexio.ai) - Reflexio makes AI agents better with every interaction.
+- [Speakeasy](https://www.speakeasy.com) - The AI control plane to understand how AI is used, define what it can access, and enforce security policy across every agent, MCP server, and Skill in your enterprise.
+- [Fal.ai](https://fal.ai) - Easiest & most cost-effective way to use Gen AI.
+- [GoModel](https://gomodel.enterpilot.io) - Open-source AI gateway in Go.
+- [Desert Ant Labs](https://desertant.com) - Desert Ant Labs builds small AI models that run on your phone or browser, no internet, no per-use cost.
+- [Cadenya](https://www.cadenya.com) - Cadenya is not a framework you bolt into your application stack.
+- [Pascal’s Pager](https://www.pascelspages.com) - Stop writing a parser for every service.
+- [Cortex](https://cortexdocs.dev) - Cortex is an open source API knowledge layer that turns OpenAPI, AsyncAPI, GraphQL, gRPC, and OpenRPC specs into interactive documentation, typed SDKs in 11 languages, and MCP servers for AI agents.
+- [Deplo](https://deplo.build) - Same push-to-deploy you already know, running on a machine you already pay for.
+- [Elva](https://getelva.ai) - Developers use your APIs.
+- [Buddy Works](https://buddy.works) - Host apps and websites, spin up Sandboxes, manage domains, run tests, deploy to any cloud, and automate delivery with pipelines, all in one platform.
+- [tiun.](https://tiun.io) - One system for auth, payments, customer data, and analytics.
+- [Twigg](https://twigg.ai) - Twigg is a stateful API for interacting with LLMs with no lock-in.
+- [Appwrite](https://appwrite.io) - Appwrite is an open-source cloud development platform designed for developers who want to get things done.
+- [Cronhq](https://www.cronhq.xyz) - Cron jobs fail in silence.
+- [Arcjet](https://arcjet.com) - Arcjet is the runtime security platform that ships in your AI code.
+- [Jev](https://console.typesafe.ai) - Jev is TypeSafe AI's System One frontier model: unstructured state in, typed probabilistic decisions out.
+- [Pulsetic](https://pulsetic.com) - Pulsetic is an all-in-one monitoring platform for websites, APIs and online services.
+- [SereneDB](https://serenedb.com) - SereneDB is the result of 12 years of development - an open-source database that does ultra-fast full-text and fast analytics in one engine.
+- [Koreshield](https://koreshield.ai) - Every AI support agent takes input from someone it should not trust: the customer message, the documents it retrieves, and the tool calls it proposes.
+- [GBrain](https://gbrain.io/gratis/product-hunt) - GBrain gives you a memory and a set of connected accounts that every AI can reach.
+- [Opencontroller by lyzr](https://www.lyzr.ai/opencontroller/) - AI agents are sprawling across clouds, SaaS tools, Kubernetes, and devices, with no common layer to govern them.
+- [Maximem Synap](https://maximem.ai/synap/) - Maximem Synap is memory and context infrastructure for AI agents, so every conversation does not start from zero.
+- [Eclatira](https://eclatira.com) - Plug real-time conversational video AI into any application.
+- [Hopscotch AI](https://www.hopscotchlabs.ai) - Access 500+ AI models from OpenAI, Anthropic, Google, and more through one API.
+- [iFixAi](https://www.ifixai.ai) - iFixAi is an independent auditor helping companies assess whether they can trust their AI agents.
+- [Directus](https://directus.io) - The Modern Data Stack 🐰 Monospace is the governed API layer for every app, person, and agent.
+- [JarvisCore](https://jarviscore.developers.prescottdata.io) - JarvisCore is a runtime where AI agents operate as a fleet of equal peers.
+- [Octri.dev](https://octri.dev) - Upload an OpenAPI spec and Octri generates a fully customizable documentation site, high-quality client SDKs in ten languages (TypeScript, Python, Go, Rust, Ruby, PHP, Java, Kotlin, Swift, Dart)….
+- [opensend.cc](https://opensend.cc) - opensend.cc is an open source email platform that runs on your server. It sends through your own AWS account, so your domain, your data and your sender reputation stay yours. You get a REST API….
+- [CoreSpeed](https://corespeed.io) - CoreSpeed is an operating system for agents.
+- [Invofox](https://www.invofox.com) - Invofox is a document parsing API for software teams that turns complex, real-world documents into accurate, structured data.
+- [Opengeni](https://opengeni.ai) - Ship AI agents to production in hours.
+- [FastRouter.ai](https://fastrouter.ai) - FastRouter is a unified AI gateway and control plane for developers and enterprise teams building with LLMs.
+- [Liquid Inference](https://liquidinference.ai) - * Fully compatible with agentic coding tools: Claude Code, Codex, OpenCode, Cursor, Pi, Cline, and many more.
+- [KloudMate](https://www.kloudmate.com) - KloudMate combines full-stack Observability with AI-powered Monitoring and Agentic SRE-Ops, enabling engineering teams to monitor applications, network and infrastructure systems, while….
+- [Opposable](https://getopposable.com) - Opposable lets Claude Code, Codex or any MCP agent see, tap and type on a real iPhone or Android phone, in every app you're signed into.
+- [Pine Computer](https://pinecomputer.io) - Pine Computer is a cloud computer built for AI to use.
+- [Busabase](https://busabase.com) - Different agents.
+- [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 
 ## 💬 Chatbots & Conversational
@@ -1335,6 +2045,22 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Cekura](https://www.cekura.ai) - Cekura enables Conversational AI teams to automate QA across the entire agent lifecycle—from pre-production simulation and evaluation to monitoring of production calls.
 - [Bolcho AI](https://bolchoai.in) - Bolcho AI is an AI voice platform that helps businesses build, deploy and scale multilingual AI phone and web agents.
 - [Ticketdesk AI](https://ticketdesk.ai) - Transform your customer support with AI-powered automation.
+- [Conecto](https://conecto.chat) - Conecto brings live chat, (voice) AI, a shared inbox, CRM, bots, automation, knowledge, and analytics into one workspace.
+- [Peach Co-Pilot](https://trypeach.ai/co-pilot) - The hosted WhatsApp MCP server for standard WhatsApp Business App users.
+- [ify](https://useify.ai) - Most AI support tools ask you to rip out your helpdesk first.
+- [Ojin](https://ojin.ai) - Human AI Agents have a real face and a real voice, and run live conversation rather than turn-based exchange.
+- [Inline](https://inline.chat) - Inline is a thread-based chat app for all work, with your team and agents.
+- [Switch](https://www.flintai.dev/products/switch) - Switch brings AI agents into the collaboration tools your team already uses.
+- [ChatHop](https://chathop.tech) - Move your AI conversation to another assistant mid-thought, context included.
+- [ProductBridge](https://productbridge.io) - Most teams run a helpdesk, a feedback board and a survey tool, then copy between them all week.
+- [IntellAgents.io](https://intellagents.io) - Most businesses juggle a different tool for every channel — one for phone support, another for WhatsApp, another for the website chatbot.
+- [JevGPT](https://curata.com/jevgpt) - For years we've used LLMs built to write text to make choices.
+- [Chat.sh](https://chat.sh) - 🎉 Launch day only: $200 off any lifetime deal with code PHLAUNCH ($399 → $199, $799 → $599).
+- [Communicate](https://communicate.so) - Build AI support agents from your help docs, files, and past replies.
+- [Deskcord.chat](https://deskcord.chat) - Turn Discord into your support desk and chat with your customers.
+- [miso.com](https://www.miso.com) - Stop opening 20 tabs to book a trip.
+- [Sellio](https://sellio.chat) - AI customer support in one shared inbox: live chat, WhatsApp, Instagram, Telegram, and email.
+- [Kimi K2 Chat](https://kimi-k2.net) - kimi-k2.net is an independent browser-based chat service for Kimi models, using the Moonshot AI API for AI processing. Sign in with Google and new accounts get 2 free conversations for questions,….
 
 ## 👥 Social & Community
 
@@ -1353,6 +2079,24 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [YourSitee](https://yoursit.ee) - YourSitee turns your scattered online presence into one visual page that feels like you, not another list of buttons.
 - [Snipplet](https://snipplet.com) - Most travel tools help you plan trips.
 - [hey postcard - digital postcards](https://heypostcard.com) - Hey Postcard is a slow messaging app for people who matter.
+- [Destiny Rings](https://yourdestinyrings.com) - Destiny Rings replaces endless swiping with real-world proximity.
+- [WorldMap.lol](https://worldmap.lol) - A public map where startups stake countries.
+- [Postaway.space](https://www.postaway.space) - Postaway brings the charm of vintage postcards to the digital world.
+- [8PM SOCIAL](https://www.8pm.social) - 8PM Social is a new social network from Europe built to bring social media back to real connections with real friends.
+- [publicdesktop.lol](https://publicdesktop.lol) - Buy a permanent $10 icon location on the internet's public computer, or bid to control its public song.
+- [RIP MY BUILD](https://www.ripmybuild.com) - RIP MY BUILD is a side project cemetery for honest public postmortems.
+- [cmmnts](https://cmmnts.in) - Adding comments to your website shouldn’t require building a comment system from scratch.
+- [PostBox](https://postbox.sh) - PostBox turns the MacBook notch into a drag and drop poster for the work you make.
+- [Nametag](https://nametagai.com) - People love you when you remember their name.
+- [Whip](https://whip.run) - Whip is a feed for the interactive expeirences.
+- [flat.social](https://flat.social) - Flat.social is a playful virtual space for remote teams, classes and communities. Walk up to people and talk naturally with spatial audio, share your screen, present slides or sketch on a….
+- [Die With Me](https://diewithme.co) - An AIM buddy list for your AI usage.
+- [Nepotism Network](https://nepotism.network) - Someone you know knows someone you wish you knew.
+- [PostSider](https://postsider.com) - PostSider is a social media publishing platform built for humans and AI agents.
+- [MakerMap](https://www.makermap.lol) - MakerMap is a living map of the maker world.
+- [Capybara Court](https://capybara-court.web.app) - Two people answer the same four questions about a small dispute.
+- [HUMANKIND V MACHINES — Apocalypse Island](https://playhvm.com) - HUMANKIND VS MACHINES is a live participatory battle for Apocalypse Island.
+- [Knuff App](https://knuff.me) - Knuff is a family check-in app that makes it easy to see how your loved ones are doing, even when life gets busy.
 
 ## 🛒 E-commerce & Retail
 
@@ -1370,6 +2114,14 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Basement Browser](https://basementbrowser.com/app) - Basement is a browser whose job is shopping.
 - [HonorBox](https://honorboxx.github.io/honorbox/) - Your storefront is a static site on GitHub Pages.
 - [Athena by Shoplazza](https://www.shoplaza.ai) - Athena helps you build a polished, launch-ready store with complete pages, products, and localized copy.
+- [Ask My Wardrobe](https://askmywardrobe.com) - Ask My Wardrobe is an AI outfit generator and outfit planner that makes it easier to get dressed, plan better looks, and shop with more confidence.
+- [OpenMarket](https://openmarket.m11.ai) - What if marketplaces rewarded the best product instead of the best marketing?.
+- [Minicart](https://minicart.com/?promo=PH2026) - Minicart helps makers, creators, and resellers launch and run an online store without learning ecommerce software.
+- [Fit Receipt](https://nude-virtual-showroom.vercel.app/fitting-room) - Try on lingerie virtually; every pick has an AI judgment receipt.
+- [Psst](https://getpsst.app) - Psst is a shared shopping list.
+- [ProductShot AI](https://productshotai.app) - Retailers managing storefronts on Amazon, Etsy, and Shopify can deploy ProductShot AI to generate multiple listing images from a single upload.
+- [Keepp](https://keepp.link) - Keepp gives you one page at keepp.link/yourname with your links, a shop with Stripe checkout, a booking calendar and forms. Free to start, and the money from a sale goes to your own Stripe….
+- [Vendabo](https://vendabo.com) - Vendabo is e-commerce software built for the Dominican Republic.
 
 ## ✨ Everything Else
 
@@ -1477,6 +2229,43 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Dover](https://dover.com) - Dover is the all-in-one recruiting solution for startups — combining a marketplace of top fractional recruiters with a free ATS and sourcing toolkit built for early-stage teams.
 - [Rippling](http://www.rippling.com) - HR, IT, and Finance data all on one platform, so AI can answer questions, automate work, and help teams get more done.
 - [DataBlur](https://datablur.app) - DataBlur blurs sensitive data on your screen in real time — during live calls, demos and recordings.
+- [Big Mike](https://www.bigmike.ai) - Big Mike reads MLB, NFL/CFB, and NBA/WNBA all day and texts you the play in iMessage: what to bet, at what number, and which book has it.
+- [AgentR](https://agentr.global) - AgentR is a verified candidate evaluation system built for one outcome: the confidence to make the call.
+- [Fairphone](https://fairphone.com) - Fairphone is a social enterprise that is building a movement for fairer electronics.
+- [OpenLogi](https://openlogi.org) - A native, local-first alternative to Logitech Options+, written in Rust.
+- [Electronic Materials Office®](https://electronicmaterialsoffice.com) - Beginning with Altar I, and now with Altar II, Electronic Materials Office® makes premium computer hardware.
+- [The Million Sad Ducks](https://makeaduckhappy.com) - Pan and zoom the whole world for free.
+- [Referent](https://referent.law) - Referent is AI-native legal practice management software for lawyers and law firms.
+- [Tether](https://www.playtether.app) - A ball hangs from your Mac menu bar on an elastic tether.
+- [Queuebrick](https://www.queuebrick.com) - Fast, elegant movie tracking.
+- [BZG](http://bzgapps.com) - BZG create great apps for Apple devices, including Unite, Coherence, and Aerate.
+- [Frigade](https://frigade.com) - Frigade builds AI-native tools for product onboarding and in-app guidance.
+- [WorkID.ai](https://workid.ai) - We've rebuilt the way hiring works.
+- [DuckFightClub](https://duckfight.club) - Imagine WWE SmackDown, but with cute, AI-trained robots.
+- [Kabza](https://www.playkabza.com) - Turn Noida, Delhi, Gurugram or Bengaluru into a battle with friends.
+- [Afterglow](https://morphing.cloud/afterglow/) - Afterglow runs classic After Dark screen saver modules — Flying Toasters, Fish!, Starry Skyline, and more — natively on macOS, with no ROMs required.
+- [AppZapper](https://www.appzapper.com) - AppZapper is an application for Apple's macOS developed by Austin Sarner and Brian Ball.
+- [Mac Duo](https://macduo.co.uk) - A macOS app that turns your display into frosted glass as you close the lid.
+- [DynamicLake](https://www.dynamiclake.com) - DynamicLake brings the Dynamic Island to Mac, featuring music, weather, calendar, Calls notifications, message notifications and custom plugins and live activities It also supports drag and drop….
+- [PeakHour](https://peakhour.app) - PeakHour 6 is a real-time network monitor for your Mac.
+- [MacSentinel](https://sentinel.digital/download) - MacSentinel brings Mac monitoring, diagnosis, storage analysis, and cleanup into one native workflow.
+- [Blanc](https://blancbrowser.com) - Blanc is a free desktop browser for macOS, Windows and Linux.
+- [citizen404](https://www.citizen404.com) - One citizen has escaped the Supreme AGI.
+- [Robot Recipes](https://robotrecipes.co) - Robot Recipes has thousands of real food recipes for humans, created by AI.
+- [Lightmeter](https://shotonlightmeter.com) - A real light meter when you carry film, and a film camera when you don't.
+- [Moxo AI - Hardware & Software Innovation](https://moxoai.com) - AI-powered workflow automation platform for teams using Moxo AI.
+- [10xJoy](https://10xjoy.com) - Meet Joy, your free AI business matchmaker.
+- [Kleanly](https://haidernawaz8.gumroad.com/l/tiyffv) - Kleanly lives in your MacBook's notch.
+- [Gladys Assistant](http://gladysassistant.com) - A privacy-first, open-source home assistant powered by a #RaspberryPi.
+- [Pokébinder](https://pokebinder.xyz) - A free binder planner for Pokémon TCG collectors.
+- [Phare C1®](https://www.pharelabs.com) - Phare C1 is a smoke alarm that sounds for actual emergencies and nothing else.
+- [Bambu Lab R1](https://bambulab.com/en-us/r1) - Bambu Lab R1 is a 55W CO2 laser cutter built around automation.
+- [FeelMyMac](https://feelmymac.thehighjack.it) - FeelMyMac brings haptic textures to cursor movement and scrolling on Mac trackpads.
+- [Ghostifier](https://www.ghostifier.com) - Instead of one form per company, Ghostifier starts from your inbox.
+- [Vedic Astrology Chart](https://vedicastrologychart.net) - Generate a free sidereal Vedic birth chart and explore houses, nakshatras, D9/Navamsa, dashas, and divisional charts.
+- [tide](https://tide.convex.works) - tide is a simple, self‑hostable video conference service, alternative to Jitsi.
+- [Paw-Paw](https://paw-paw.pet) - A small illustrated animal sits in the corner of your Mac's screen, reacts as you type and click, and naps when you pause.
+- [Equipment Rental Software](https://www.equipmentrentalsoftware.io) - Equipment Rental Software helps rental businesses manage equipment, inventory, bookings, payments, customers, and maintenance in one place.
 
 ## Contributing
 

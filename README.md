@@ -214,6 +214,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AgentSDR](https://agentsdr.ai) - The open-source AI SDR workspace that replaces Clay, Smartlead, HubSpot, and many more.
 - [OneLence](https://onelence.com) - OneLence helps small marketing teams find growth opportunities across SEO, GEO, paid social and affiliate marketing, understand what to do next, and improve marketing efficiency without increasing….
 - [Growth Bounties](https://growthbounties.com) - Growth Bounties is a marketplace for outcome-based growth.
+- [Citemark](https://citemark.io) - Checks whether ChatGPT and Claude recommend your product, and finds who runs the pages AI cites so you can get listed.
 - [Vaneform](https://vaneform.com) - Free website traffic estimates, traffic sources, and growth leaderboards for any public domain.
 
 ## 🤖 AI Agents & Assistants
@@ -423,6 +424,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [OpenBot](https://openbot.run) - OpenBot is an open-source workspace for AI teammates.
 - [OpenSwarm](https://openswarm.info) - Stop bolting AI onto your computer.
 - [OpenCharm](https://opencharm.dev) - OpenCharm is an open-source body for the AI agent you already run, right by your Mac's notch.
+- [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
 
 ## 💻 Coding & Developer Tools
 
@@ -790,6 +792,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [OpenPilot](https://openpilot.in) - OpenPilot is a free, MIT-licensed desktop AI agent.
 - [Staffcoder](https://www.staffcoder.com) - Staffcoder is a hands-on coding platform where developers practice real engineering work instead of algorithm puzzles.
 - [Together Link](https://www.together.ai/link) - Together Link connects coding agents to open models on Together AI, letting developers keep their existing tools and workflows while reducing model costs.
+- [Orbi](https://orbi.build) - AI pull-request agent for GitHub that reviews PRs and pushes fixes for CI failures and review comments.
 
 ## 🎙 Audio, Voice & Music
 
@@ -897,6 +900,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [FoundrRadio](https://foundrradio.live) - FoundrRadio is an internet radio platform where founders could own their own radio stations and go on air.
 - [AISongsGenerator](https://aisongsgenerator.com) - AISongsGenerator is a browser-based AI music toolkit for creators and musicians.
 - [Off the Record](https://weirdmachines.ai/off-the-record) - Off the Record reshapes your voice in real time so people can understand you while AI notetakers and hidden interview copilots struggle to transcribe it.
+- [echo99](https://www.echo99.app/) - Private Mac call recorder with on-device transcription and speaker labeling.
 
 ## 🎬 Video & Animation
 
@@ -2010,6 +2014,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Opposable](https://getopposable.com) - Opposable lets Claude Code, Codex or any MCP agent see, tap and type on a real iPhone or Android phone, in every app you're signed into.
 - [Pine Computer](https://pinecomputer.io) - Pine Computer is a cloud computer built for AI to use.
 - [Busabase](https://busabase.com) - Different agents.
+- [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
 
 ## 💬 Chatbots & Conversational
 

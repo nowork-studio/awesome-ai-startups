@@ -217,6 +217,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Citemark](https://citemark.io) - Checks whether ChatGPT and Claude recommend your product, and finds who runs the pages AI cites so you can get listed.
 - [Hermoso](https://hermoso.ai) - Marketing tools for AI agents: make ads, post to social channels and run ad campaigns from ChatGPT, Claude or any agent.
 - [BulkPublish](https://www.bulkpublish.com) - Schedule, cross-post, and analyze social media posts across 15 platforms, with a hosted MCP server for AI agents.
+- [More Good Reviews](https://moregoodreviews.com) - Automated review requests, Google review sync, and AI-drafted replies for local businesses.
 - [Vaneform](https://vaneform.com) - Free website traffic estimates, traffic sources, and growth leaderboards for any public domain.
 
 ## 🤖 AI Agents & Assistants
@@ -1321,6 +1322,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [CirclePanel](https://circlepanel.com) - Circle Panel is An End To End AI-native UX Research platform for Plan, Recruit, Analyze User research Studies.
 - [DailyHelm](https://dailyhelm.com) - DailyHelm is an AI business reviewer for founders and growth teams.
 - [Databench by Alkera](https://alkera.ai) - Databench by Alkera is the open-source, multiplayer workspace for data science, analytics, and engineering.
+- [CorpusIQ](https://www.corpusiq.io) - A read-only MCP endpoint over 40+ business systems that answers one question across billing, web analytics and the CRM, with each record cited.
 
 ## 🗂 Productivity & Notes
 

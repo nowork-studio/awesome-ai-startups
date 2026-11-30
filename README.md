@@ -2015,6 +2015,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Pine Computer](https://pinecomputer.io) - Pine Computer is a cloud computer built for AI to use.
 - [Busabase](https://busabase.com) - Different agents.
 - [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
+- [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 
 ## 💬 Chatbots & Conversational
 

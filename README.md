@@ -2015,6 +2015,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Pine Computer](https://pinecomputer.io) - Pine Computer is a cloud computer built for AI to use.
 - [Busabase](https://busabase.com) - Different agents.
 - [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
+- [Nitro Translate](https://nitrotranslate.com) - A human translation API that AI agents can call and pay for autonomously via the Machine Payments Protocol (MPP), bringing human-quality localization into agentic workflows.
 
 ## 💬 Chatbots & Conversational
 

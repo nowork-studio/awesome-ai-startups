@@ -216,6 +216,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Growth Bounties](https://growthbounties.com) - Growth Bounties is a marketplace for outcome-based growth.
 - [Citemark](https://citemark.io) - Checks whether ChatGPT and Claude recommend your product, and finds who runs the pages AI cites so you can get listed.
 - [Hermoso](https://hermoso.ai) - Marketing tools for AI agents: make ads, post to social channels and run ad campaigns from ChatGPT, Claude or any agent.
+- [BulkPublish](https://www.bulkpublish.com) - Schedule, cross-post, and analyze social media posts across 15 platforms, with a hosted MCP server for AI agents.
 - [Vaneform](https://vaneform.com) - Free website traffic estimates, traffic sources, and growth leaderboards for any public domain.
 
 ## 🤖 AI Agents & Assistants
@@ -1833,6 +1834,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Supertake](https://supertake.com) - Supertake transforms your unique takes on the world into real, shareable investment portfolios using frontier AI and trading agents.
 - [Chargebee](http://chargebee.com) - Adopt new pricing models — tiered, volume, stairstep, usage-based, flat-fee, or any custom model, without outgrowing your billing system.
 - [FirstPass Memo](https://firstpassmemo.com) - FirstPass Memo is a free red-flag checker for people buying a small online business: SaaS, content sites, ecommerce, apps.
+- [AgentaOS](https://agentaos.ai) - Merchant of record for AI agents: sell SaaS, digital products and services globally, with tax, invoices and payouts to 85+ countries handled, set up from the dashboard or by Claude, ChatGPT or Cursor over MCP.
 
 ## 🛠 APIs, SDKs & Infrastructure
 
@@ -2016,6 +2018,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Pine Computer](https://pinecomputer.io) - Pine Computer is a cloud computer built for AI to use.
 - [Busabase](https://busabase.com) - Different agents.
 - [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
+- [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 
 ## 💬 Chatbots & Conversational
 

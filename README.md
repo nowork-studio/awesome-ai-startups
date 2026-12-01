@@ -1837,6 +1837,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Chargebee](http://chargebee.com) - Adopt new pricing models — tiered, volume, stairstep, usage-based, flat-fee, or any custom model, without outgrowing your billing system.
 - [FirstPass Memo](https://firstpassmemo.com) - FirstPass Memo is a free red-flag checker for people buying a small online business: SaaS, content sites, ecommerce, apps.
 - [AgentaOS](https://agentaos.ai) - Merchant of record for AI agents: sell SaaS, digital products and services globally, with tax, invoices and payouts to 85+ countries handled, set up from the dashboard or by Claude, ChatGPT or Cursor over MCP.
+- [SeedForge](https://seedforge.com) - Fundraising data room where AI turns decks into startup profiles founders share by link and investors follow for updates.
 
 ## 🛠 APIs, SDKs & Infrastructure
 

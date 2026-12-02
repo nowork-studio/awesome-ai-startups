@@ -218,6 +218,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Hermoso](https://hermoso.ai) - Marketing tools for AI agents: make ads, post to social channels and run ad campaigns from ChatGPT, Claude or any agent.
 - [BulkPublish](https://www.bulkpublish.com) - Schedule, cross-post, and analyze social media posts across 15 platforms, with a hosted MCP server for AI agents.
 - [More Good Reviews](https://moregoodreviews.com) - Automated review requests, Google review sync, and AI-drafted replies for local businesses.
+- [Get AI Vizible](https://getvizible.online) - Tracks how often ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek and Google AI Mode recommend your brand versus competitors.
 
 ## 🤖 AI Agents & Assistants
 

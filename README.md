@@ -796,6 +796,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Together Link](https://www.together.ai/link) - Together Link connects coding agents to open models on Together AI, letting developers keep their existing tools and workflows while reducing model costs.
 - [Orbi](https://orbi.build) - AI pull-request agent for GitHub that reviews PRs and pushes fixes for CI failures and review comments.
 - [Nibify](https://nibify.app) - Your AI agents send forms, lists and choices to your phone.
+- [Greta.sh](https://greta.sh) - Greta.sh builds a full-stack web app from a plain-English prompt and deploys it to a live URL you can keep editing by chat.
 
 ## 🎙 Audio, Voice & Music
 

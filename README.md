@@ -214,7 +214,12 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AgentSDR](https://agentsdr.ai) - The open-source AI SDR workspace that replaces Clay, Smartlead, HubSpot, and many more.
 - [OneLence](https://onelence.com) - OneLence helps small marketing teams find growth opportunities across SEO, GEO, paid social and affiliate marketing, understand what to do next, and improve marketing efficiency without increasing….
 - [Growth Bounties](https://growthbounties.com) - Growth Bounties is a marketplace for outcome-based growth.
-- [Leadsets](https://www.leadsets.ai) - Unlimited B2B Contact Data for AI agents, with search, enrichment and email verification over MCP or REST.
+- [Citemark](https://citemark.io) - Checks whether ChatGPT and Claude recommend your product, and finds who runs the pages AI cites so you can get listed.
+- [Hermoso](https://hermoso.ai) - Marketing tools for AI agents: make ads, post to social channels and run ad campaigns from ChatGPT, Claude or any agent.
+- [BulkPublish](https://www.bulkpublish.com) - Schedule, cross-post, and analyze social media posts across 15 platforms, with a hosted MCP server for AI agents.
+- [More Good Reviews](https://moregoodreviews.com) - Automated review requests, Google review sync, and AI-drafted replies for local businesses.
+- [Get AI Vizible](https://getvizible.online) - Tracks how often ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek and Google AI Mode recommend your brand versus competitors.
+- [Leadsets](https://www.leadsets.ai) - Unlimited B2B contact data for AI agents, with search, enrichment and email verification over MCP or REST.
 
 ## 🤖 AI Agents & Assistants
 
@@ -423,6 +428,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [OpenBot](https://openbot.run) - OpenBot is an open-source workspace for AI teammates.
 - [OpenSwarm](https://openswarm.info) - Stop bolting AI onto your computer.
 - [OpenCharm](https://opencharm.dev) - OpenCharm is an open-source body for the AI agent you already run, right by your Mac's notch.
+- [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
 
 ## 💻 Coding & Developer Tools
 
@@ -790,6 +796,9 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [OpenPilot](https://openpilot.in) - OpenPilot is a free, MIT-licensed desktop AI agent.
 - [Staffcoder](https://www.staffcoder.com) - Staffcoder is a hands-on coding platform where developers practice real engineering work instead of algorithm puzzles.
 - [Together Link](https://www.together.ai/link) - Together Link connects coding agents to open models on Together AI, letting developers keep their existing tools and workflows while reducing model costs.
+- [Orbi](https://orbi.build) - AI pull-request agent for GitHub that reviews PRs and pushes fixes for CI failures and review comments.
+- [Nibify](https://nibify.app) - Your AI agents send forms, lists and choices to your phone.
+- [Greta.sh](https://greta.sh) - Greta.sh builds a full-stack web app from a plain-English prompt and deploys it to a live URL you can keep editing by chat.
 
 ## 🎙 Audio, Voice & Music
 
@@ -897,6 +906,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [FoundrRadio](https://foundrradio.live) - FoundrRadio is an internet radio platform where founders could own their own radio stations and go on air.
 - [AISongsGenerator](https://aisongsgenerator.com) - AISongsGenerator is a browser-based AI music toolkit for creators and musicians.
 - [Off the Record](https://weirdmachines.ai/off-the-record) - Off the Record reshapes your voice in real time so people can understand you while AI notetakers and hidden interview copilots struggle to transcribe it.
+- [echo99](https://www.echo99.app/) - Private Mac call recorder with on-device transcription and speaker labeling.
 
 ## 🎬 Video & Animation
 
@@ -1007,6 +1017,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Refs](https://refs.video) - Refs is a library of 3000+ films that moved people, each measured cut by cut and written up as a 15-plate blueprint with a recipe prompt.
 - [Visemix](https://lipsync.vip) - Visemix creates AI lip sync videos and talking photos using authorized audio, recording or text.
 - [AI Zombie](https://ai-zombie.com) - AI Zombie (ai-zombie.com) makes the viral zombie trend video, the "zombie hug" love story, from two photos. Add one photo of each person or pet and choose who turns. You get a 15-second MP4 with….
+- [VibeRoll](https://viberoll.richexplorer.com) - Turn raw talking-head footage into captioned vertical reels with AI-picked b-roll, rendered on your own computer.
 
 ## 🎨 Image, Design & 3D
 
@@ -1315,6 +1326,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [CirclePanel](https://circlepanel.com) - Circle Panel is An End To End AI-native UX Research platform for Plan, Recruit, Analyze User research Studies.
 - [DailyHelm](https://dailyhelm.com) - DailyHelm is an AI business reviewer for founders and growth teams.
 - [Databench by Alkera](https://alkera.ai) - Databench by Alkera is the open-source, multiplayer workspace for data science, analytics, and engineering.
+- [CorpusIQ](https://www.corpusiq.io) - A read-only MCP endpoint over 40+ business systems that answers one question across billing, web analytics and the CRM, with each record cited.
 
 ## 🗂 Productivity & Notes
 
@@ -1828,6 +1840,8 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Supertake](https://supertake.com) - Supertake transforms your unique takes on the world into real, shareable investment portfolios using frontier AI and trading agents.
 - [Chargebee](http://chargebee.com) - Adopt new pricing models — tiered, volume, stairstep, usage-based, flat-fee, or any custom model, without outgrowing your billing system.
 - [FirstPass Memo](https://firstpassmemo.com) - FirstPass Memo is a free red-flag checker for people buying a small online business: SaaS, content sites, ecommerce, apps.
+- [AgentaOS](https://agentaos.ai) - Merchant of record for AI agents: sell SaaS, digital products and services globally, with tax, invoices and payouts to 85+ countries handled, set up from the dashboard or by Claude, ChatGPT or Cursor over MCP.
+- [SeedForge](https://seedforge.com) - Fundraising data room where AI turns decks into startup profiles founders share by link and investors follow for updates.
 
 ## 🛠 APIs, SDKs & Infrastructure
 
@@ -2010,6 +2024,8 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Opposable](https://getopposable.com) - Opposable lets Claude Code, Codex or any MCP agent see, tap and type on a real iPhone or Android phone, in every app you're signed into.
 - [Pine Computer](https://pinecomputer.io) - Pine Computer is a cloud computer built for AI to use.
 - [Busabase](https://busabase.com) - Different agents.
+- [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
+- [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 
 ## 💬 Chatbots & Conversational
 

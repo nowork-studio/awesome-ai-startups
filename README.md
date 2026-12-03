@@ -1326,6 +1326,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [DailyHelm](https://dailyhelm.com) - DailyHelm is an AI business reviewer for founders and growth teams.
 - [Databench by Alkera](https://alkera.ai) - Databench by Alkera is the open-source, multiplayer workspace for data science, analytics, and engineering.
 - [CorpusIQ](https://www.corpusiq.io) - A read-only MCP endpoint over 40+ business systems that answers one question across billing, web analytics and the CRM, with each record cited.
+- [Indexa](https://indexa.richexplorer.com) - Desktop sitemap checker that shows which URLs Google and Bing really indexed and pushes fixed pages via IndexNow.
 
 ## 🗂 Productivity & Notes
 

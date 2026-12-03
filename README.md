@@ -8,7 +8,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 
 ## Contents
 - [📣 Marketing, SEO & Sales](#marketing-seo-sales) (186)
-- [🤖 AI Agents & Assistants](#ai-agents-assistants) (205)
+- [🤖 AI Agents & Assistants](#ai-agents-assistants) (206)
 - [💻 Coding & Developer Tools](#coding-developer-tools) (363)
 - [🎙 Audio, Voice & Music](#audio-voice-music) (104)
 - [🎬 Video & Animation](#video-animation) (107)
@@ -428,6 +428,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [OpenSwarm](https://openswarm.info) - Stop bolting AI onto your computer.
 - [OpenCharm](https://opencharm.dev) - OpenCharm is an open-source body for the AI agent you already run, right by your Mac's notch.
 - [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
+- [Taskade](https://www.taskade.com) - Taskade Genesis turns one prompt into a working hosted app—a CRM, client portal, invoice tracker, inventory board, or booking page—and you can clone a ready app from the App Factory and change it. Taskade EVE is the workspace agent that remembers the work, asks when it needs a fact, and runs the next step; automations connect the tools you already use, with Workspace DNA keeping Memory, Intelligence, and Execution in one place. Publish the app, put it on your own domain, and let clients sign in. New subscribers: code CYBER takes 30% off the first year on a yearly plan through December 31, 2026—type CYBER at checkout on the pricing page.
 
 ## 💻 Coding & Developer Tools
 

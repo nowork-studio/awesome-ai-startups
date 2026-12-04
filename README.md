@@ -2019,7 +2019,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Invofox](https://www.invofox.com) - Invofox is a document parsing API for software teams that turns complex, real-world documents into accurate, structured data.
 - [Opengeni](https://opengeni.ai) - Ship AI agents to production in hours.
 - [FastRouter.ai](https://fastrouter.ai) - FastRouter is a unified AI gateway and control plane for developers and enterprise teams building with LLMs.
-- [Liquid Inference](https://liquidinference.ai) - * Fully compatible with agentic coding tools: Claude Code, Codex, OpenCode, Cursor, Pi, Cline, and many more.
+- [Architect Inference](https://liquidinference.ai) - An auction exchange for LLM inference: providers compete on price for each request through one OpenAI- and Anthropic-compatible API.
 - [KloudMate](https://www.kloudmate.com) - KloudMate combines full-stack Observability with AI-powered Monitoring and Agentic SRE-Ops, enabling engineering teams to monitor applications, network and infrastructure systems, while….
 - [Opposable](https://getopposable.com) - Opposable lets Claude Code, Codex or any MCP agent see, tap and type on a real iPhone or Android phone, in every app you're signed into.
 - [Pine Computer](https://pinecomputer.io) - Pine Computer is a cloud computer built for AI to use.

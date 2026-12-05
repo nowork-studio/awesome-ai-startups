@@ -430,6 +430,8 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [OpenSwarm](https://openswarm.info) - Stop bolting AI onto your computer.
 - [OpenCharm](https://opencharm.dev) - OpenCharm is an open-source body for the AI agent you already run, right by your Mac's notch.
 - [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
+- [Tivrin](https://tivrin.com) - AI-first global job search and hiring platform indexing 600,000+ direct career-site roles across 33,000+ employers with 1-click ATS autofill, stated-pay benchmarks, and a public MCP server.
+
 
 ## 💻 Coding & Developer Tools
 

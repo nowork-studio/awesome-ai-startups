@@ -2027,6 +2027,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Busabase](https://busabase.com) - Different agents.
 - [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
+- [CraftCamp Apify MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/) - Hosted remote Streamable HTTP MCP servers for ATS career jobs, B2B domain enrichment, Shopify store intelligence, technical SEO/llms.txt audits, and mobile app store data.
 
 ## 💬 Chatbots & Conversational
 

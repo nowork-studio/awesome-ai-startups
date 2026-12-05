@@ -1153,6 +1153,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 
 ## ✍️ Writing & Content
 
+- [HumanPen](https://humanpen.net) - Cloud-based academic document rewriting, translation, citation formatting, and condensation via a credit-based service.
 - [Orange Slice](https://orangeslice.ai) - Build any Go-To-Market workflow you can think of through natural language.
 - [Devaito](https://www.devaito.com) - Describe your business and Devaito launches the essentials for you: website, store, mobile app, SEO, blog, social media, customer support,.
 - [SNEWPapers](https://snewpapers.com) - I taught machines to read newspapers, gave them 250 years of data, extracted everything (6 million+ stories so far), separated the ads.

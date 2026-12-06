@@ -1150,6 +1150,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Odyssey 3](https://odyssey.systems/meet-odyssey-3) - Odyssey-3 is a foundation world model that generates interactive environments from a prompt and predicts in real time how they change as you or an agent act in them.
 - [3dlogoai](https://3dlogoai.com) - Generate 3D or 2D logos from your company name or slogan.
 - [Carousel Studio](https://carousel-studio.richexplorer.com) - Type a topic and get a researched, on-brand Instagram carousel and matching reel, designed on your own computer.
+- [UnblurImage](https://unblurimage.io) - AI tool that sharpens blurry photos in the browser.
 
 ## ✍️ Writing & Content
 

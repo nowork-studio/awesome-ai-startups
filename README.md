@@ -2137,6 +2137,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ProductShot AI](https://productshotai.app) - Retailers managing storefronts on Amazon, Etsy, and Shopify can deploy ProductShot AI to generate multiple listing images from a single upload.
 - [Keepp](https://keepp.link) - Keepp gives you one page at keepp.link/yourname with your links, a shop with Stripe checkout, a booking calendar and forms. Free to start, and the money from a sale goes to your own Stripe….
 - [Vendabo](https://vendabo.com) - Vendabo is e-commerce software built for the Dominican Republic.
+- [Flatzer](https://flatzer.com/en) - Flatzer is ecommerce software.
 
 ## ✨ Everything Else
 

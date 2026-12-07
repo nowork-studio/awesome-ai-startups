@@ -1020,6 +1020,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Visemix](https://lipsync.vip) - Visemix creates AI lip sync videos and talking photos using authorized audio, recording or text.
 - [AI Zombie](https://ai-zombie.com) - AI Zombie (ai-zombie.com) makes the viral zombie trend video, the "zombie hug" love story, from two photos. Add one photo of each person or pet and choose who turns. You get a 15-second MP4 with….
 - [VibeRoll](https://viberoll.richexplorer.com) - Turn raw talking-head footage into captioned vertical reels with AI-picked b-roll, rendered on your own computer.
+- [LiveFaceSwap Pro](https://livefaceswap.pro) - Real-time webcam face swap in the browser with no local GPU or install; use with OBS Virtual Camera for Twitch, Zoom, Meet, or Teams.
 
 ## 🎨 Image, Design & 3D
 

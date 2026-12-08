@@ -1230,6 +1230,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Cosmic](https://www.cosmicjs.com) - Cosmic is an AI-native managed headless CMS for content teams.
 - [Markdoc](https://markdoc.app) - Write Markdown with the source and an editable preview side by side, live for everyone in the document.
 - [Prompt Generator](https://trypromptgenerator.com) - Free prompt generator that writes prompts in the syntax of the AI tool you pick: ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more.
+- [HumanPen](https://humanpen.net) - Cloud-based academic document rewriting, translation, citation formatting, and condensation via a credit-based service.
 
 ## 📊 Analytics & Data
 

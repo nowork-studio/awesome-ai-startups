@@ -221,6 +221,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Get AI Vizible](https://getvizible.online) - Tracks how often ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek and Google AI Mode recommend your brand versus competitors.
 - [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds B2B prospects, sends personalized invitations and follow-ups, and books meetings.
 - [Spreadcast](https://spreadcast.app) - Designs, writes and schedules branded social media posts to 11 networks from one calendar, with a hosted MCP server for Claude and ChatGPT.
+- [Odile After Hours](https://odilelabs.com/afterhours) - AI phone receptionist that answers a small business's calls 24/7 in 32 languages and texts the owner every message.
 
 ## 🤖 AI Agents & Assistants
 

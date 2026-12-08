@@ -1021,6 +1021,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AI Zombie](https://ai-zombie.com) - AI Zombie (ai-zombie.com) makes the viral zombie trend video, the "zombie hug" love story, from two photos. Add one photo of each person or pet and choose who turns. You get a 15-second MP4 with….
 - [VibeRoll](https://viberoll.richexplorer.com) - Turn raw talking-head footage into captioned vertical reels with AI-picked b-roll, rendered on your own computer.
 - [LiveFaceSwap Pro](https://livefaceswap.pro) - Real-time webcam face swap in the browser with no local GPU or install; use with OBS Virtual Camera for Twitch, Zoom, Meet, or Teams.
+- [JenVid](https://jenvid.com) - AI video and image generator where each video has a small fixed price shown before you generate, paid with prepaid credits, with an HTTP API.
 
 ## 🎨 Image, Design & 3D
 
@@ -2032,6 +2033,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Busabase](https://busabase.com) - Different agents.
 - [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
+- [APIClaw](https://apiclaw.biz) - Flat-rate, OpenAI-compatible API gateway for Claude, GPT, Gemini and other models, with plans from $19 a month.
 
 ## 💬 Chatbots & Conversational
 

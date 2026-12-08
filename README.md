@@ -2035,6 +2035,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 
+- [Brello](https://brello.app) - Cost tracking by end user and feature for OpenAI, Anthropic, Google AI Studio and Vertex AI, so you can see which customers and features drive your bill and whether each user still pays for themselves.
 ## 💬 Chatbots & Conversational
 
 - [MultiChat](https://multichat.me) - The average person manages 5+ messaging apps daily.

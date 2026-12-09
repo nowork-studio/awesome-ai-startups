@@ -2287,6 +2287,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [tide](https://tide.convex.works) - tide is a simple, self‑hostable video conference service, alternative to Jitsi.
 - [Paw-Paw](https://paw-paw.pet) - A small illustrated animal sits in the corner of your Mac's screen, reacts as you type and click, and naps when you pause.
 - [Equipment Rental Software](https://www.equipmentrentalsoftware.io) - Equipment Rental Software helps rental businesses manage equipment, inventory, bookings, payments, customers, and maintenance in one place.
+- [Tivrin](https://tivrin.com) - AI job search and hiring platform with 1-click application autofill.
 
 ## Contributing
 

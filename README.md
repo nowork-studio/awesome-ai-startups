@@ -1026,6 +1026,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 ## 🎨 Image, Design & 3D
 
 - [Embedful](https://embedful.io) - Embedful turns analytics into a feature your customers can see and interact with.
+- [Mint Modeler](https://mint.gg/) - AI 3D model generator with hosted remote MCP server (`https://mcp.mint.gg/mcp`), REST API, Blender add-on, and 8,573+ free CC0 3D models.
 - [Roll](https://getroll.app) - Roll is a mobile camera app that works like a disposable: you get 12 shots per roll, and when you’re done you choose when your photos.
 - [Bitgrain](https://bitgrain.diptanshumahish.in/?utm=producthunt) - The first Beta version of Bitgrain & Bitgrain Studio is here!
 - [Magic Patterns](https://www.magicpatterns.com) - Magic Patterns is an AI design tool for software product teams.

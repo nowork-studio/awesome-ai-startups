@@ -909,7 +909,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AISongsGenerator](https://aisongsgenerator.com) - AISongsGenerator is a browser-based AI music toolkit for creators and musicians.
 - [Off the Record](https://weirdmachines.ai/off-the-record) - Off the Record reshapes your voice in real time so people can understand you while AI notetakers and hidden interview copilots struggle to transcribe it.
 - [echo99](https://www.echo99.app/) - Private Mac call recorder with on-device transcription and speaker labeling.
-- [Plainsay](https://plainsay.app) - MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit and NVIDIA Parakeet TDT v3 speech-to-text, plus optional BYOK or hosted Cloud polishing.
+- [Plainsay](https://plainsay.app) - Free, open-source Mac dictation app with on-device Whisper and Parakeet speech-to-text.
 
 ## 🎬 Video & Animation
 

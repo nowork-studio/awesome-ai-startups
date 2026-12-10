@@ -1746,6 +1746,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Coddy](https://coddy.tech/partner/ProductHunt) - Coddy teaches you to code with short, interactive lessons you actually finish.
 - [ParakeetAI](https://www.parakeet-ai.com) - Your real-time AI interview help.
 - [ChickyTutor.com](https://chickytutor.com) - AI voice tutor for speaking practice.
+- [JLPT Read](https://jlptread.com) - JLPT N5–N1 Japanese graded reading with audio, context-aware morphological furigana, KanjiVG stroke order, and free study tools in six languages.
 
 ## 🩺 Health, Fitness & Wellness
 

@@ -1639,6 +1639,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Hark](https://hark.com) - Hark Pro is a personal AI designed to take things off your plate, not add another chatbot to your day.
 - [Novastart - The Infinite Canvas OS](https://novastart.com) - Novastart puts every app you use (Chrome, ChatGPT, Claude, Word, Excel, your files) on one infinite, zoomable canvas.
 - [HeyPi](https://heypi.xyz) - Most AI meeting tools capture what happened and send you notes.
+- [Offhand](https://offhandapp.com) - A free to-do list your AI agents share.
 
 ## 🔎 Search & Discovery
 

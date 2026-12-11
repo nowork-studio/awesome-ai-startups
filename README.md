@@ -1157,6 +1157,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Carousel Studio](https://carousel-studio.richexplorer.com) - Type a topic and get a researched, on-brand Instagram carousel and matching reel, designed on your own computer.
 - [UnblurImage](https://unblurimage.io) - AI tool that sharpens blurry photos in the browser.
 - [Maquete.ai](https://maquete.ai) - AI rendering for architects that turns SketchUp, Revit, and Rhino screenshots into photorealistic interior and exterior renders.
+- [TrueDraft CAD](https://www.truedraftcad.com) - Open-source browser 2D/3D architectural floor plan CAD editor with AI sketch-to-CAD tracing, AutoCAD DXF import/export, scaled blueprint PDFs, and watertight 3D-print STL output.
 
 ## ✍️ Writing & Content
 

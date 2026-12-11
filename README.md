@@ -1748,6 +1748,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Coddy](https://coddy.tech/partner/ProductHunt) - Coddy teaches you to code with short, interactive lessons you actually finish.
 - [ParakeetAI](https://www.parakeet-ai.com) - Your real-time AI interview help.
 - [ChickyTutor.com](https://chickytutor.com) - AI voice tutor for speaking practice.
+- [Unive AI](https://unive.ai) - AI admissions tutor for US college applicants that reviews the whole application, grades essays, estimates admission chances and finds scholarships.
 
 ## 🩺 Health, Fitness & Wellness
 

@@ -2084,6 +2084,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [miso.com](https://www.miso.com) - Stop opening 20 tabs to book a trip.
 - [Sellio](https://sellio.chat) - AI customer support in one shared inbox: live chat, WhatsApp, Instagram, Telegram, and email.
 - [Kimi K2 Chat](https://kimi-k2.net) - kimi-k2.net is an independent browser-based chat service for Kimi models, using the Moonshot AI API for AI processing. Sign in with Google and new accounts get 2 free conversations for questions,….
+- [FeedLog](https://feedlog.ai) - An AI customer support platform for SaaS teams that combines an in-app AI agent, shared inbox, and customer feedback workflows.
 
 ## 👥 Social & Community
 

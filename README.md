@@ -805,6 +805,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 
 ## 🎙 Audio, Voice & Music
 
+- [Dicta](https://actnow.dev/dicta) - Native macOS local AI audio transcription app that converts recordings and meetings into text offline with one-time pricing.
 - [ProdShort](https://prodshort.com) - Founders fail at content because it's time consuming and AI just still feels fake.
 - [Wispr Flow](https://wisprflow.ai) - Wispr Flow turns your voice into perfectly formatted text across every app on your device.
 - [Granola](https://www.granola.so) - Granola is an AI-powered notepad that makes taking & using meeting notes a breeze.

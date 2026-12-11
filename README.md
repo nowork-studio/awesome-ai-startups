@@ -2146,6 +2146,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Keepp](https://keepp.link) - Keepp gives you one page at keepp.link/yourname with your links, a shop with Stripe checkout, a booking calendar and forms. Free to start, and the money from a sale goes to your own Stripe….
 - [Vendabo](https://vendabo.com) - Vendabo is e-commerce software built for the Dominican Republic.
 - [Flatzer](https://flatzer.com/en) - Flatzer is ecommerce software.
+- [NineE](https://ninee.ai/) - NineE is an agentic commerce platform where you create your own AI shopping agent to discover, compare and decide across fashion, beauty, electronics and home, then buy directly from each brand's own store.
 
 ## ✨ Everything Else
 

@@ -20,7 +20,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [🎓 Education & Learning](#education-learning) (50)
 - [🩺 Health, Fitness & Wellness](#health-fitness-wellness) (44)
 - [💰 Finance, Crypto & Payments](#finance-crypto-payments) (54)
-- [🛠 APIs, SDKs & Infrastructure](#apis-sdks-infrastructure) (179)
+- [🛠 APIs, SDKs & Infrastructure](#apis-sdks-infrastructure) (180)
 - [💬 Chatbots & Conversational](#chatbots-conversational) (42)
 - [👥 Social & Community](#social-community) (33)
 - [🛒 E-commerce & Retail](#e-commerce-retail) (22)
@@ -2039,6 +2039,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 - [helping.io](https://helping.io) - AI gateway that remembers each of your app's users across conversations.
 - [Brello](https://brello.app) - Tracks AI API costs by end user and feature across OpenAI, Anthropic, Google AI Studio, and Vertex AI.
+- [XiuAI](https://xiu.ai/) - Managed native multi-protocol LLM API gateway (OpenAI, Anthropic, Gemini) across closed, open-weight, uncensored, and multimodal models with public catalog discounts, $0 platform fees, and default Zero Data Retention.
 
 ## 💬 Chatbots & Conversational
 

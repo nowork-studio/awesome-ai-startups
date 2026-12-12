@@ -1025,6 +1025,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [LiveFaceSwap Pro](https://livefaceswap.pro) - Real-time webcam face swap in the browser with no local GPU or install; use with OBS Virtual Camera for Twitch, Zoom, Meet, or Teams.
 - [ClipReap](https://freeaiclipper.com) - Browser AI clipper that turns YouTube and Twitch videos into captioned vertical shorts.
 - [Bonega](https://bonega.ai) - Multi-model AI video studio supporting text/photo/clip-to-video, unlimited scene extensions, and 18 languages.
+- [Santa Says](https://personalizedsantavideo.io) - AI Santa videos that say a child's name, with a script parents read and edit before paying.
 
 ## 🎨 Image, Design & 3D
 

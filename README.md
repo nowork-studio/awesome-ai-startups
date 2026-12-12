@@ -1157,6 +1157,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Carousel Studio](https://carousel-studio.richexplorer.com) - Type a topic and get a researched, on-brand Instagram carousel and matching reel, designed on your own computer.
 - [UnblurImage](https://unblurimage.io) - AI tool that sharpens blurry photos in the browser.
 - [Maquete.ai](https://maquete.ai) - AI rendering for architects that turns SketchUp, Revit, and Rhino screenshots into photorealistic interior and exterior renders.
+- [LookPose AI](https://lookposeai.com/) - Virtual try-on workspace for fashion lookbooks and product shots, with pose, garment and model reference slots and a Chrome side panel that adds try-on to shopping pages.
 
 ## ✍️ Writing & Content
 

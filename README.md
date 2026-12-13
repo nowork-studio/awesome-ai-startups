@@ -1698,6 +1698,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Opyt](https://useopyt.com) - Opyt turns the people and topics you already follow into a knowledge base.
 - [America.gov](https://america.gov) - America.gov is the simplest, fastest way to get information from the U.S. government. Instead of hunting across agency websites, just ask a question in plain language and get a clear answer. Built….
 - [Rental Car Ready](https://rentalcarready.com) - Rental Car Ready helps travelers check rental-car requirements by airport and company before pickup.
+- [Proofile](https://proofile.ai/diligence) - AI-assisted public-records and business due diligence dossiers in 60 seconds with free Risk Grade previews and no subscription.
 
 ## 🎓 Education & Learning
 

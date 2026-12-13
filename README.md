@@ -222,6 +222,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds B2B prospects, sends personalized invitations and follow-ups, and books meetings.
 - [Spreadcast](https://spreadcast.app) - Designs, writes and schedules branded social media posts to 11 networks from one calendar, with a hosted MCP server for Claude and ChatGPT.
 - [Odile After Hours](https://odilelabs.com/afterhours) - AI phone receptionist that answers a small business's calls 24/7 in 32 languages and texts the owner every message.
+- [SEOCheck-AI](https://seocheck-ai.com/free-seo-check) - Free online audit scanner inspecting robots.txt AI bot directives, Core Web Vitals, and structured data schemas.
 
 ## 🤖 AI Agents & Assistants
 

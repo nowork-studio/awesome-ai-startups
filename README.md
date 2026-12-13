@@ -221,6 +221,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Get AI Vizible](https://getvizible.online) - Tracks how often ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek and Google AI Mode recommend your brand versus competitors.
 - [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds B2B prospects, sends personalized invitations and follow-ups, and books meetings.
 - [Spreadcast](https://spreadcast.app) - Designs, writes and schedules branded social media posts to 11 networks from one calendar, with a hosted MCP server for Claude and ChatGPT.
+- [Odile After Hours](https://odilelabs.com/afterhours) - AI phone receptionist that answers a small business's calls 24/7 in 32 languages and texts the owner every message.
 
 ## 🤖 AI Agents & Assistants
 
@@ -430,6 +431,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [OpenSwarm](https://openswarm.info) - Stop bolting AI onto your computer.
 - [OpenCharm](https://opencharm.dev) - OpenCharm is an open-source body for the AI agent you already run, right by your Mac's notch.
 - [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
+- [Super Agent](https://super-agent.team) - One always-on agent for all your computers: send tasks from the web, WeChat or Telegram and it runs on your Mac or Windows machines.
 
 ## 💻 Coding & Developer Tools
 
@@ -801,6 +803,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Nibify](https://nibify.app) - Your AI agents send forms, lists and choices to your phone.
 - [Greta.sh](https://greta.sh) - Greta.sh builds a full-stack web app from a plain-English prompt and deploys it to a live URL you can keep editing by chat.
 - [Lidnight](https://lidnight.app/en/) - Native Mac menu bar app that monitors AI coding agents and keeps a MacBook awake with the lid closed while they work, with phone approvals and limit tracking.
+- [Meldom](https://meldom.com) - Run your AI coding agents as one team, side by side in isolated workspaces, and stay in control from your phone.
 
 ## 🎙 Audio, Voice & Music
 
@@ -909,6 +912,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AISongsGenerator](https://aisongsgenerator.com) - AISongsGenerator is a browser-based AI music toolkit for creators and musicians.
 - [Off the Record](https://weirdmachines.ai/off-the-record) - Off the Record reshapes your voice in real time so people can understand you while AI notetakers and hidden interview copilots struggle to transcribe it.
 - [echo99](https://www.echo99.app/) - Private Mac call recorder with on-device transcription and speaker labeling.
+- [Plainsay](https://plainsay.app) - Free, open-source Mac dictation app with on-device Whisper and Parakeet speech-to-text.
 
 ## 🎬 Video & Animation
 
@@ -1021,6 +1025,9 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AI Zombie](https://ai-zombie.com) - AI Zombie (ai-zombie.com) makes the viral zombie trend video, the "zombie hug" love story, from two photos. Add one photo of each person or pet and choose who turns. You get a 15-second MP4 with….
 - [VibeRoll](https://viberoll.richexplorer.com) - Turn raw talking-head footage into captioned vertical reels with AI-picked b-roll, rendered on your own computer.
 - [LiveFaceSwap Pro](https://livefaceswap.pro) - Real-time webcam face swap in the browser with no local GPU or install; use with OBS Virtual Camera for Twitch, Zoom, Meet, or Teams.
+- [ClipReap](https://freeaiclipper.com) - Browser AI clipper that turns YouTube and Twitch videos into captioned vertical shorts.
+- [Bonega](https://bonega.ai) - Multi-model AI video studio supporting text/photo/clip-to-video, unlimited scene extensions, and 18 languages.
+- [Santa Says](https://personalizedsantavideo.io) - AI Santa videos that say a child's name, with a script parents read and edit before paying.
 - [JenVid](https://jenvid.com) - AI video and image generator where each video has a small fixed price shown before you generate, paid with prepaid credits, with an HTTP API.
 
 ## 🎨 Image, Design & 3D
@@ -1154,6 +1161,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Carousel Studio](https://carousel-studio.richexplorer.com) - Type a topic and get a researched, on-brand Instagram carousel and matching reel, designed on your own computer.
 - [UnblurImage](https://unblurimage.io) - AI tool that sharpens blurry photos in the browser.
 - [Maquete.ai](https://maquete.ai) - AI rendering for architects that turns SketchUp, Revit, and Rhino screenshots into photorealistic interior and exterior renders.
+- [LookPose AI](https://lookposeai.com/) - Virtual try-on workspace for fashion lookbooks and product shots, with pose, garment and model reference slots and a Chrome side panel that adds try-on to shopping pages.
 
 ## ✍️ Writing & Content
 
@@ -1637,6 +1645,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Hark](https://hark.com) - Hark Pro is a personal AI designed to take things off your plate, not add another chatbot to your day.
 - [Novastart - The Infinite Canvas OS](https://novastart.com) - Novastart puts every app you use (Chrome, ChatGPT, Claude, Word, Excel, your files) on one infinite, zoomable canvas.
 - [HeyPi](https://heypi.xyz) - Most AI meeting tools capture what happened and send you notes.
+- [Offhand](https://offhandapp.com) - A free to-do list your AI agents share.
 
 ## 🔎 Search & Discovery
 
@@ -2033,6 +2042,8 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Busabase](https://busabase.com) - Different agents.
 - [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
+- [helping.io](https://helping.io) - AI gateway that remembers each of your app's users across conversations.
+- [Brello](https://brello.app) - Tracks AI API costs by end user and feature across OpenAI, Anthropic, Google AI Studio, and Vertex AI.
 - [APIClaw](https://apiclaw.biz) - Flat-rate, OpenAI-compatible API gateway for Claude, GPT, Gemini and other models, with plans from $19 a month.
 
 ## 💬 Chatbots & Conversational
@@ -2079,6 +2090,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [miso.com](https://www.miso.com) - Stop opening 20 tabs to book a trip.
 - [Sellio](https://sellio.chat) - AI customer support in one shared inbox: live chat, WhatsApp, Instagram, Telegram, and email.
 - [Kimi K2 Chat](https://kimi-k2.net) - kimi-k2.net is an independent browser-based chat service for Kimi models, using the Moonshot AI API for AI processing. Sign in with Google and new accounts get 2 free conversations for questions,….
+- [FeedLog](https://feedlog.ai) - An AI customer support platform for SaaS teams that combines an in-app AI agent, shared inbox, and customer feedback workflows.
 
 ## 👥 Social & Community
 
@@ -2285,6 +2297,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [tide](https://tide.convex.works) - tide is a simple, self‑hostable video conference service, alternative to Jitsi.
 - [Paw-Paw](https://paw-paw.pet) - A small illustrated animal sits in the corner of your Mac's screen, reacts as you type and click, and naps when you pause.
 - [Equipment Rental Software](https://www.equipmentrentalsoftware.io) - Equipment Rental Software helps rental businesses manage equipment, inventory, bookings, payments, customers, and maintenance in one place.
+- [Tivrin](https://tivrin.com) - AI job search and hiring platform with 1-click application autofill.
 
 ## Contributing
 

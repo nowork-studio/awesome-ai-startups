@@ -2157,6 +2157,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Vendabo](https://vendabo.com) - Vendabo is e-commerce software built for the Dominican Republic.
 - [Flatzer](https://flatzer.com/en) - Flatzer is ecommerce software.
 - [NineE](https://ninee.ai/) - Agentic commerce platform: create your own AI shopping agent to discover, compare and decide across brands.
+- [Hang a Masterpiece](https://hangamasterpiece.com/) - AI wall-art assistant: upload a photo of your room and it maps the wall, then suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, printed and framed to order.
 
 ## ✨ Everything Else
 

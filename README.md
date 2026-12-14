@@ -1028,6 +1028,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ClipReap](https://freeaiclipper.com) - Browser AI clipper that turns YouTube and Twitch videos into captioned vertical shorts.
 - [Bonega](https://bonega.ai) - Multi-model AI video studio supporting text/photo/clip-to-video, unlimited scene extensions, and 18 languages.
 - [Santa Says](https://personalizedsantavideo.io) - AI Santa videos that say a child's name, with a script parents read and edit before paying.
+- [JenVid](https://jenvid.com) - AI video and image generator where each video has a small fixed price shown before you generate, paid with prepaid credits, with an HTTP API.
 
 ## 🎨 Image, Design & 3D
 
@@ -2044,6 +2045,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 - [helping.io](https://helping.io) - AI gateway that remembers each of your app's users across conversations.
 - [Brello](https://brello.app) - Tracks AI API costs by end user and feature across OpenAI, Anthropic, Google AI Studio, and Vertex AI.
+- [APIClaw](https://apiclaw.biz) - Flat-rate, OpenAI-compatible API gateway for Claude, GPT, Gemini and other models, with plans from $19 a month.
 
 ## 💬 Chatbots & Conversational
 

@@ -1030,6 +1030,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Bonega](https://bonega.ai) - Multi-model AI video studio supporting text/photo/clip-to-video, unlimited scene extensions, and 18 languages.
 - [Santa Says](https://personalizedsantavideo.io) - AI Santa videos that say a child's name, with a script parents read and edit before paying.
 - [KreatorFlow](https://kreatorflow.ai) - AI video, image and voice studio with reusable characters, an API and an MCP server.
+- [Shortsy](https://shortsyflow.com) - AI video clipping and creation platform that turns long-form videos into reframed, word-captioned Shorts and builds original animated videos in Creative Studio.
 
 ## 🎨 Image, Design & 3D
 

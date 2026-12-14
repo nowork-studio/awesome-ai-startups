@@ -1028,6 +1028,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ClipReap](https://freeaiclipper.com) - Browser AI clipper that turns YouTube and Twitch videos into captioned vertical shorts.
 - [Bonega](https://bonega.ai) - Multi-model AI video studio supporting text/photo/clip-to-video, unlimited scene extensions, and 18 languages.
 - [Santa Says](https://personalizedsantavideo.io) - AI Santa videos that say a child's name, with a script parents read and edit before paying.
+- [KreatorFlow](https://kreatorflow.ai) - AI video, image and voice studio with reusable characters, an API and an MCP server.
 
 ## 🎨 Image, Design & 3D
 

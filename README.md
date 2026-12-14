@@ -1162,6 +1162,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [UnblurImage](https://unblurimage.io) - AI tool that sharpens blurry photos in the browser.
 - [Maquete.ai](https://maquete.ai) - AI rendering for architects that turns SketchUp, Revit, and Rhino screenshots into photorealistic interior and exterior renders.
 - [LookPose AI](https://lookposeai.com/) - Virtual try-on workspace for fashion lookbooks and product shots, with pose, garment and model reference slots and a Chrome side panel that adds try-on to shopping pages.
+- [PalaPili](https://palapili.com/) - Generate and edit images and video across multiple AI models on an infinite canvas, with precision photo tools and image-to-video with camera control.
 
 ## ✍️ Writing & Content
 

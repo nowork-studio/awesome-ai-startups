@@ -223,6 +223,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Spreadcast](https://spreadcast.app) - Designs, writes and schedules branded social media posts to 11 networks from one calendar, with a hosted MCP server for Claude and ChatGPT.
 - [Odile After Hours](https://odilelabs.com/afterhours) - AI phone receptionist that answers a small business's calls 24/7 in 32 languages and texts the owner every message.
 - [Chime Scheduler](https://schedule.getchime.co) - Free social media scheduler that lets ChatGPT, Claude, or any MCP-enabled AI schedule and publish posts to 15 networks (posts to X are paid).
+- [LLM Pulse](https://llmpulse.ai) - Tracks your brand's mentions and citations in ChatGPT, Perplexity, Gemini and Google AI Overviews.
 
 ## 🤖 AI Agents & Assistants
 

@@ -2160,6 +2160,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Vendabo](https://vendabo.com) - Vendabo is e-commerce software built for the Dominican Republic.
 - [Flatzer](https://flatzer.com/en) - Flatzer is ecommerce software.
 - [NineE](https://ninee.ai/) - Agentic commerce platform: create your own AI shopping agent to discover, compare and decide across brands.
+- [PackOpt](https://packopt.xyz) - Pure-Rust 3D cartonization, 2027 UPS/FedEx DIM-weight rating, EU PPWR Art. 24 empty-space compliance, and 8-tool Remote MCP server for e-commerce fulfillment and AI agents.
 
 ## ✨ Everything Else
 

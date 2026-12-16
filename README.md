@@ -2051,6 +2051,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 - [helping.io](https://helping.io) - AI gateway that remembers each of your app's users across conversations.
 - [Brello](https://brello.app) - Tracks AI API costs by end user and feature across OpenAI, Anthropic, Google AI Studio, and Vertex AI.
+- [USPS Mail MCP](https://mcpmails.com/physical) - Zero-API-key hosted MCP server (`https://mcpmails.com/mcp/physical`, 19 tools) and MIT skill for sending real USPS letters ($2.49), Handwritten Letters with real Forever stamps ($5.99), Certified Mail + Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via Stripe Checkout or HTTP x402 Base USDC.
 
 ## 💬 Chatbots & Conversational
 

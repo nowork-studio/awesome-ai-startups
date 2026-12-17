@@ -2099,6 +2099,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Sellio](https://sellio.chat) - AI customer support in one shared inbox: live chat, WhatsApp, Instagram, Telegram, and email.
 - [Kimi K2 Chat](https://kimi-k2.net) - kimi-k2.net is an independent browser-based chat service for Kimi models, using the Moonshot AI API for AI processing. Sign in with Google and new accounts get 2 free conversations for questions,….
 - [FeedLog](https://feedlog.ai) - An AI customer support platform for SaaS teams that combines an in-app AI agent, shared inbox, and customer feedback workflows.
+- [Ouba](https://www.ouba.art) - Interactive AI fiction, branching visual novels, and character-driven romance stories on web, iOS, and Android.
 
 ## 👥 Social & Community
 

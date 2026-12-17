@@ -224,6 +224,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Odile After Hours](https://odilelabs.com/afterhours) - AI phone receptionist that answers a small business's calls 24/7 in 32 languages and texts the owner every message.
 - [Chime Scheduler](https://schedule.getchime.co) - Free social media scheduler that lets ChatGPT, Claude, or any MCP-enabled AI schedule and publish posts to 15 networks (posts to X are paid).
 - [LLM Pulse](https://llmpulse.ai) - Tracks your brand's mentions and citations in ChatGPT, Perplexity, Gemini and Google AI Overviews.
+- [ReBrandOS](https://www.rebrandos.com) - Social media tool for agencies that write client posts in ChatGPT or Claude, with a brand book for each client and approval by link.
 
 ## 🤖 AI Agents & Assistants
 

@@ -225,6 +225,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Chime Scheduler](https://schedule.getchime.co) - Free social media scheduler that lets ChatGPT, Claude, or any MCP-enabled AI schedule and publish posts to 15 networks (posts to X are paid).
 - [LLM Pulse](https://llmpulse.ai) - Tracks your brand's mentions and citations in ChatGPT, Perplexity, Gemini and Google AI Overviews.
 - [ReBrandOS](https://www.rebrandos.com) - Social media tool for agencies that write client posts in ChatGPT or Claude, with a brand book for each client and approval by link.
+- [FirstSales](https://firstsales.io) - AI cold email platform that finds and verifies B2B leads, drafts one email per prospect for review, and sends from warmed mailboxes.
 
 ## 🤖 AI Agents & Assistants
 

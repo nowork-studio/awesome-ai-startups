@@ -1870,6 +1870,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [FirstPass Memo](https://firstpassmemo.com) - FirstPass Memo is a free red-flag checker for people buying a small online business: SaaS, content sites, ecommerce, apps.
 - [AgentaOS](https://agentaos.ai) - Merchant of record for AI agents: sell SaaS, digital products and services globally, with tax, invoices and payouts to 85+ countries handled, set up from the dashboard or by Claude, ChatGPT or Cursor over MCP.
 - [SeedForge](https://seedforge.com) - Fundraising data room where AI turns decks into startup profiles founders share by link and investors follow for updates.
+- [LLCformation.cc](https://llcformation.cc) - Verified 2027 50-state US LLC & C-corp cost calculator, Jan 1 delayed effective date tracker, free embeddable widget, and zero-auth fee API for US and non-US founders.
 
 ## 🛠 APIs, SDKs & Infrastructure
 

@@ -435,6 +435,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [OpenCharm](https://opencharm.dev) - OpenCharm is an open-source body for the AI agent you already run, right by your Mac's notch.
 - [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
 - [Super Agent](https://super-agent.team) - One always-on agent for all your computers: send tasks from the web, WeChat or Telegram and it runs on your Mac or Windows machines.
+- [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for phones, inbox, meeting follow-through, reports, site watch, and lab-tested AI DBA health checks with human approval gates.
 
 ## 💻 Coding & Developer Tools
 

@@ -1656,6 +1656,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Novastart - The Infinite Canvas OS](https://novastart.com) - Novastart puts every app you use (Chrome, ChatGPT, Claude, Word, Excel, your files) on one infinite, zoomable canvas.
 - [HeyPi](https://heypi.xyz) - Most AI meeting tools capture what happened and send you notes.
 - [Offhand](https://offhandapp.com) - Offhand MCP is multi-agent orchestration: run your AI agents like a team on one to-do list, where one agent hands another a task and gets the result back.
+- [ReMynd](https://remyndai.com) - Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
 
 ## 🔎 Search & Discovery
 

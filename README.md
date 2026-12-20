@@ -222,7 +222,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds B2B prospects, sends personalized invitations and follow-ups, and books meetings.
 - [Spreadcast](https://spreadcast.app) - Designs, writes and schedules branded social media posts to 11 networks from one calendar, with a hosted MCP server for Claude and ChatGPT.
 - [Odile After Hours](https://odilelabs.com/afterhours) - AI phone receptionist that answers a small business's calls 24/7 in 32 languages and texts the owner every message.
-- [Chime Scheduler](https://schedule.getchime.co) - Free social media scheduler that lets ChatGPT, Claude, or any MCP-enabled AI schedule and publish posts to 15 networks (posts to X are paid).
+- [Chime Scheduler](https://schedule.getchime.co) - Free social media scheduler that lets ChatGPT, Claude, or any MCP-enabled AI schedule and publish posts to 18 networks, including Facebook Pages, Instagram and Threads (posts to X cost 5 cents).
 - [LLM Pulse](https://llmpulse.ai) - Tracks your brand's mentions and citations in ChatGPT, Perplexity, Gemini and Google AI Overviews.
 - [ReBrandOS](https://www.rebrandos.com) - Social media tool for agencies that write client posts in ChatGPT or Claude, with a brand book for each client and approval by link.
 - [FirstSales](https://firstsales.io) - AI cold email platform that finds and verifies B2B leads, drafts one email per prospect for review, and sends from warmed mailboxes.

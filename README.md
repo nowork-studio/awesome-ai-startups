@@ -2168,6 +2168,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Vendabo](https://vendabo.com) - Vendabo is e-commerce software built for the Dominican Republic.
 - [Flatzer](https://flatzer.com/en) - Flatzer is ecommerce software.
 - [NineE](https://ninee.ai/) - Agentic commerce platform: create your own AI shopping agent to discover, compare and decide across brands.
+- [iKawn Mirror](https://ikawn.com/mirror/) - Real-time live-camera virtual try-on for garments, a Decart / AnyWear.studio alternative, with Web, iOS and Android SDKs and a photo try-on API.
 
 ## ✨ Everything Else
 

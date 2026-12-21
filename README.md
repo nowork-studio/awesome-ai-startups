@@ -222,8 +222,11 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds B2B prospects, sends personalized invitations and follow-ups, and books meetings.
 - [Spreadcast](https://spreadcast.app) - Designs, writes and schedules branded social media posts to 11 networks from one calendar, with a hosted MCP server for Claude and ChatGPT.
 - [Odile After Hours](https://odilelabs.com/afterhours) - AI phone receptionist that answers a small business's calls 24/7 in 32 languages and texts the owner every message.
-- [Chime Scheduler](https://schedule.getchime.co) - Free social media scheduler that lets ChatGPT, Claude, or any MCP-enabled AI schedule and publish posts to 15 networks (posts to X are paid).
+- [Chime Scheduler](https://schedule.getchime.co) - Free social media scheduler that lets ChatGPT, Claude, or any MCP-enabled AI schedule and publish posts to 18 networks, including Facebook Pages, Instagram and Threads (posts to X cost 5 cents).
 - [LLM Pulse](https://llmpulse.ai) - Tracks your brand's mentions and citations in ChatGPT, Perplexity, Gemini and Google AI Overviews.
+- [ReBrandOS](https://www.rebrandos.com) - Social media tool for agencies that write client posts in ChatGPT or Claude, with a brand book for each client and approval by link.
+- [FirstSales](https://firstsales.io) - AI cold email platform that finds and verifies B2B leads, drafts one email per prospect for review, and sends from warmed mailboxes.
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound with optional user approval and an MCP server.
 
 ## 🤖 AI Agents & Assistants
 
@@ -917,6 +920,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Off the Record](https://weirdmachines.ai/off-the-record) - Off the Record reshapes your voice in real time so people can understand you while AI notetakers and hidden interview copilots struggle to transcribe it.
 - [echo99](https://www.echo99.app/) - Private Mac call recorder with on-device transcription and speaker labeling.
 - [Plainsay](https://plainsay.app) - Free, open-source Mac dictation app with on-device Whisper and Parakeet speech-to-text.
+- [60db](https://60db.ai) - 60db is a voice AI API for text to speech in 30 languages, real-time speech to text and voice cloning, built for voice agents.
 
 ## 🎬 Video & Animation
 
@@ -1034,6 +1038,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Santa Says](https://personalizedsantavideo.io) - AI Santa videos that say a child's name, with a script parents read and edit before paying.
 - [KreatorFlow](https://kreatorflow.ai) - AI video, image and voice studio with reusable characters, an API and an MCP server.
 - [TextRemover.video](https://textremover.video/) - Remove text and subtitles from videos with AI, right in your browser.
+- [VideoTranslator.org](https://videotranslator.org/) - Browser-based AI video translator for subtitles, burned-in MP4s, and dubbing in 30+ languages.
 - [Marly Studio](https://marly.studio/) - Turn Twitch, Kick and TikTok streams or uploaded videos into captioned vertical clips with AI.
 
 ## 🎨 Image, Design & 3D
@@ -1653,7 +1658,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Hark](https://hark.com) - Hark Pro is a personal AI designed to take things off your plate, not add another chatbot to your day.
 - [Novastart - The Infinite Canvas OS](https://novastart.com) - Novastart puts every app you use (Chrome, ChatGPT, Claude, Word, Excel, your files) on one infinite, zoomable canvas.
 - [HeyPi](https://heypi.xyz) - Most AI meeting tools capture what happened and send you notes.
-- [Offhand](https://offhandapp.com) - A free to-do list your AI agents share.
+- [Offhand](https://offhandapp.com) - Offhand MCP is multi-agent orchestration: run your AI agents like a team on one to-do list, where one agent hands another a task and gets the result back.
 
 ## 🔎 Search & Discovery
 
@@ -2099,6 +2104,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Sellio](https://sellio.chat) - AI customer support in one shared inbox: live chat, WhatsApp, Instagram, Telegram, and email.
 - [Kimi K2 Chat](https://kimi-k2.net) - kimi-k2.net is an independent browser-based chat service for Kimi models, using the Moonshot AI API for AI processing. Sign in with Google and new accounts get 2 free conversations for questions,….
 - [FeedLog](https://feedlog.ai) - An AI customer support platform for SaaS teams that combines an in-app AI agent, shared inbox, and customer feedback workflows.
+- [Evidova](https://evidova.com) - Evidova grades live voice and chat AI agent conversations against your own rules and documents, and shows what fell short and why.
 
 ## 👥 Social & Community
 

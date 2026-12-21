@@ -1034,7 +1034,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Santa Says](https://personalizedsantavideo.io) - AI Santa videos that say a child's name, with a script parents read and edit before paying.
 - [KreatorFlow](https://kreatorflow.ai) - AI video, image and voice studio with reusable characters, an API and an MCP server.
 - [TextRemover.video](https://textremover.video/) - Remove text and subtitles from videos with AI, right in your browser.
-- [Marly Studio](https://marly.studio/) - Free, no-signup AI clipper that turns long Twitch, Kick, or TikTok VODs and local videos into captioned 60fps vertical Shorts with a plain-language reason for every pick.
+- [Marly Studio](https://marly.studio/) - Turn Twitch, Kick and TikTok streams or uploaded videos into captioned vertical clips with AI.
 
 ## 🎨 Image, Design & 3D
 

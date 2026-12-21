@@ -619,6 +619,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Backgrind](https://backgrind.com) - Your AI agent shouldn't chain you to a terminal.
 - [MD+HTML Reader](https://indieseek.co/apps/md-html-reader) - AI coding tools produce useful docs, but reviewing them can get messy.
 - [Selector Forge](https://selectorforge.ai) - Browser extension to create reliable CSS and XPath selectors using AI.
+- [Supastack](https://supastack.dev) - AI SaaS starter kit for Next.js / TanStack Start web, Expo iOS/Android mobile, Tauri desktop, and browser extension with auth, 8 billing providers, and AI usage budgets.
 - [Skybridge](https://www.skybridge.tech) - MCP apps are the new website: they're real, interactive apps that run right inside AI assistants like ChatGPT and Claude.
 - [StaleMate PR](https://www.stalematepr.com) - StaleMate is a tiny macOS menu-bar app that watches your GitHub & GitLab pull requests.
 - [GitKraken](https://www.gitkraken.com) - Developers can generate code faster than ever, but reviews, merge conflicts, and coordination often slow software delivery.

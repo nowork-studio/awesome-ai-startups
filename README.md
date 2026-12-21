@@ -1040,6 +1040,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [KreatorFlow](https://kreatorflow.ai) - AI video, image and voice studio with reusable characters, an API and an MCP server.
 - [TextRemover.video](https://textremover.video/) - Remove text and subtitles from videos with AI, right in your browser.
 - [VideoTranslator.org](https://videotranslator.org/) - Browser-based AI video translator for subtitles, burned-in MP4s, and dubbing in 30+ languages.
+- [Everygen](https://everygen.ai) - AI video and image generator with Seedance, Kling, Gemini Omni and Wan, also usable from Claude and ChatGPT over MCP (paid plans).
 
 ## 🎨 Image, Design & 3D
 

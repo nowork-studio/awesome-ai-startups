@@ -2170,6 +2170,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Flatzer](https://flatzer.com/en) - Flatzer is ecommerce software.
 - [NineE](https://ninee.ai/) - Agentic commerce platform: create your own AI shopping agent to discover, compare and decide across brands.
 - [iKawn Mirror](https://ikawn.com/mirror/) - Real-time live-camera virtual try-on for garments, a Decart / AnyWear.studio alternative, with Web, iOS and Android SDKs and a photo try-on API.
+- [PixGT](https://www.pixgt.cn) - AI visual studio for e-commerce sellers: turns product photos into commercial scenes, virtual clothing try-on, model swaps, accessory try-on, and showcase videos.
 
 ## ✨ Everything Else
 

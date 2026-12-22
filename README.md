@@ -438,6 +438,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
 - [Super Agent](https://super-agent.team) - One always-on agent for all your computers: send tasks from the web, WeChat or Telegram and it runs on your Mac or Windows machines.
 - [Lobu](https://lobu.ai) - Open-source context layer and ontology that gives ChatGPT, Claude, and Codex shared memory, connected tools, and durable Automations.
+- [Inducive](https://inducive.ai/) - Company run by AI agents; ships done-for-you AI agents that answer and book missed-call leads for trades and SMBs.
 
 ## 💻 Coding & Developer Tools
 

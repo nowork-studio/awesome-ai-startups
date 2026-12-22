@@ -246,6 +246,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ZooClaw](https://zooclaw.ai) - ZooClaw is a single entry point to a team of AI specialists.
 - [Offsite](https://teamoffsite.ai) - Offsite is a new paradigm for work: bring your humans and agents into one team.
 - [Crono](https://www.crono.one) - The Agentic Sales Engine Where sales teams and AI agents work side by side.
+- [CRMforAgents.ai](https://crmforagents.ai) - AI-native CRM built for AI agents with per-agent keys and permissions, approval workflows, MCP server, REST API, and full change rollback.
 - [Lamatic.ai](https://lamatic.ai) - Lamatic is the AI middleware to build Agents visually, Deploy on Serverless, and let your team Optimize continuously while we handle the.
 - [Deploy Hermes](https://deploy-hermes.com) - DeployHermes lets you launch your own private, always-on Hermes agent for Telegram without touching Docker, servers, or Fly.io.
 - [Handle](https://gethandle.ai) - Point and fix. Refine UI directly in your browser instead of endlessly re-prompting your agent. Works with Claude Code, Codex, Cursor and.

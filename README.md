@@ -1253,6 +1253,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Markdoc](https://markdoc.app) - Write Markdown with the source and an editable preview side by side, live for everyone in the document.
 - [Prompt Generator](https://trypromptgenerator.com) - Free prompt generator that writes prompts in the syntax of the AI tool you pick: ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more.
 - [ImagineYourBook](https://www.imagineyourbook.com) - AI book studio that plans and drafts fiction or nonfiction books chapter by chapter, adds a title and cover, and exports to Word or EPUB.
+- [Pagora](https://trypagora.com) - Turns PDFs, Word docs, rough PPTX decks, notes, and numbers into polished slide decks you can present live on pagora.page or export as native editable PowerPoint.
 
 ## 📊 Analytics & Data
 

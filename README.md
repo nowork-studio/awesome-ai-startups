@@ -437,6 +437,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [OpenCharm](https://opencharm.dev) - OpenCharm is an open-source body for the AI agent you already run, right by your Mac's notch.
 - [Enhanciar](https://enhanciar.in) - A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
 - [Super Agent](https://super-agent.team) - One always-on agent for all your computers: send tasks from the web, WeChat or Telegram and it runs on your Mac or Windows machines.
+- [Lobu](https://lobu.ai) - Open-source context layer and ontology that gives ChatGPT, Claude, and Codex shared memory, connected tools, and durable Automations.
 
 ## 💻 Coding & Developer Tools
 
@@ -1039,6 +1040,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [KreatorFlow](https://kreatorflow.ai) - AI video, image and voice studio with reusable characters, an API and an MCP server.
 - [TextRemover.video](https://textremover.video/) - Remove text and subtitles from videos with AI, right in your browser.
 - [VideoTranslator.org](https://videotranslator.org/) - Browser-based AI video translator for subtitles, burned-in MP4s, and dubbing in 30+ languages.
+- [Everygen](https://everygen.ai) - AI video and image generator with Seedance, Kling, Gemini Omni and Wan, also usable from Claude and ChatGPT over MCP (paid plans).
 - [Marly Studio](https://marly.studio/) - Turn Twitch, Kick and TikTok streams or uploaded videos into captioned vertical clips with AI.
 
 ## 🎨 Image, Design & 3D
@@ -1252,6 +1254,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Markdoc](https://markdoc.app) - Write Markdown with the source and an editable preview side by side, live for everyone in the document.
 - [Prompt Generator](https://trypromptgenerator.com) - Free prompt generator that writes prompts in the syntax of the AI tool you pick: ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more.
 - [ImagineYourBook](https://www.imagineyourbook.com) - AI book studio that plans and drafts fiction or nonfiction books chapter by chapter, adds a title and cover, and exports to Word or EPUB.
+- [Pagora](https://trypagora.com) - Turns PDFs, Word docs, rough PPTX decks, notes, and numbers into polished slide decks you can present live on pagora.page or export as native editable PowerPoint.
 
 ## 📊 Analytics & Data
 
@@ -2168,6 +2171,8 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Vendabo](https://vendabo.com) - Vendabo is e-commerce software built for the Dominican Republic.
 - [Flatzer](https://flatzer.com/en) - Flatzer is ecommerce software.
 - [NineE](https://ninee.ai/) - Agentic commerce platform: create your own AI shopping agent to discover, compare and decide across brands.
+- [iKawn Mirror](https://ikawn.com/mirror/) - Real-time live-camera virtual try-on for garments, a Decart / AnyWear.studio alternative, with Web, iOS and Android SDKs and a photo try-on API.
+- [PixGT](https://www.pixgt.cn) - AI visual studio for e-commerce sellers: turns product photos into commercial scenes, virtual clothing try-on, model swaps, accessory try-on, and showcase videos.
 
 ## ✨ Everything Else
 

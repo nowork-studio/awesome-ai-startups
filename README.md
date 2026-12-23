@@ -1816,6 +1816,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Rhem Labs](https://rhem.ai) - Aging at home has a visibility problem.
 - [hairforge](https://beardstyles.co) - hairforge helps users compare beard styles, understand face-shape fit, and preview grooming directions before committing to a new look.
 - [LoreTypes](https://loretypes.com) - Free self-discovery quizzes: aura color, archetype, moral alignment, color season, spirit animal and past life.
+- [Health Vietnam](https://healthvietnam.com) - Browser-private clinical platform, 60 deterministic health calculators, 52 specialty quizzes, 5 agent skills, and a zero-auth remote medical MCP server (educational reference only, Zero-PHI).
 
 ## 💰 Finance, Crypto & Payments
 

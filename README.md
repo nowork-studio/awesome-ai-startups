@@ -1044,6 +1044,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [VideoTranslator.org](https://videotranslator.org/) - Browser-based AI video translator for subtitles, burned-in MP4s, and dubbing in 30+ languages.
 - [Everygen](https://everygen.ai) - AI video and image generator with Seedance, Kling, Gemini Omni and Wan, also usable from Claude and ChatGPT over MCP (paid plans).
 - [Marly Studio](https://marly.studio/) - Turn Twitch, Kick and TikTok streams or uploaded videos into captioned vertical clips with AI.
+- [LiveGen](https://livegen.ai) - Browser-based real-time AI video studio for live face swap, outfit swap, style morph, and viewer-triggered live stream transformations via OBS.
 
 ## 🎨 Image, Design & 3D
 

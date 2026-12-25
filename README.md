@@ -11,7 +11,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [🤖 AI Agents & Assistants](#ai-agents-assistants) (205)
 - [💻 Coding & Developer Tools](#coding-developer-tools) (363)
 - [🎙 Audio, Voice & Music](#audio-voice-music) (104)
-- [🎬 Video & Animation](#video-animation) (107)
+- [🎬 Video & Animation](#video-animation) (108)
 - [🎨 Image, Design & 3D](#image-design-3d) (125)
 - [✍️ Writing & Content](#writing-content) (73)
 - [📊 Analytics & Data](#analytics-data) (99)
@@ -1045,6 +1045,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Everygen](https://everygen.ai) - AI video and image generator with Seedance, Kling, Gemini Omni and Wan, also usable from Claude and ChatGPT over MCP (paid plans).
 - [Marly Studio](https://marly.studio/) - Turn Twitch, Kick and TikTok streams or uploaded videos into captioned vertical clips with AI.
 - [LiveGen](https://livegen.ai) - Browser-based real-time AI video studio for live face swap, outfit swap, style morph, and viewer-triggered live stream transformations via OBS.
+- [FaceBlur.org](https://faceblur.org) - Browser-local video face blur, timed area redaction, and batch license plate blur with automatic tracking and zero server uploads.
 
 ## 🎨 Image, Design & 3D
 

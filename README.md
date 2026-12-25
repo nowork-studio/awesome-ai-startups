@@ -2066,6 +2066,8 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [helping.io](https://helping.io) - AI gateway that remembers each of your app's users across conversations.
 - [Brello](https://brello.app) - Tracks AI API costs by end user and feature across OpenAI, Anthropic, Google AI Studio, and Vertex AI.
 
+- [SuperToken](https://std.ai.id) - OpenAI- and Anthropic-compatible prepaid AI API marketplace with 50+ models and permanent free tiers for developers.
+
 ## 💬 Chatbots & Conversational
 
 - [MultiChat](https://multichat.me) - The average person manages 5+ messaging apps daily.

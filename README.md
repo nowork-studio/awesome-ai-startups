@@ -227,6 +227,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ReBrandOS](https://www.rebrandos.com) - Social media tool for agencies that write client posts in ChatGPT or Claude, with a brand book for each client and approval by link.
 - [FirstSales](https://firstsales.io) - AI cold email platform that finds and verifies B2B leads, drafts one email per prospect for review, and sends from warmed mailboxes.
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound with optional user approval and an MCP server.
+- [Verpeak](https://verpeak.com) - Tracks brand visibility and citations across 10 AI search engines, with free no-login SEO/GEO utilities and a hosted MCP server.
 
 ## 🤖 AI Agents & Assistants
 

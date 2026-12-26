@@ -925,6 +925,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Plainsay](https://plainsay.app) - Free, open-source Mac dictation app with on-device Whisper and Parakeet speech-to-text.
 - [60db](https://60db.ai) - 60db is a voice AI API for text to speech in 30 languages, real-time speech to text and voice cloning, built for voice agents.
 - [ShipVoice Pro](https://shipvoice.dev) - White-label AI voice agents agencies run for each client on their own accounts.
+- [Dicta](https://actnow.dev/dicta) - Mac app that transcribes and summarizes meetings and recordings offline.
 
 ## 🎬 Video & Animation
 

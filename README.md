@@ -920,6 +920,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Famulor](https://www.famulor.io) - Deploy AI voice agents that answer every inbound call, run outbound campaigns, and follow up over WhatsApp, email and SMS.
 - [FoundrRadio](https://foundrradio.live) - FoundrRadio is an internet radio platform where founders could own their own radio stations and go on air.
 - [AISongsGenerator](https://aisongsgenerator.com) - AISongsGenerator is a browser-based AI music toolkit for creators and musicians.
+- [VocalMe](https://vocalme.app) - AI Music Generator that turns a prompt or your lyrics into full songs with vocals. VocalMe
 - [Off the Record](https://weirdmachines.ai/off-the-record) - Off the Record reshapes your voice in real time so people can understand you while AI notetakers and hidden interview copilots struggle to transcribe it.
 - [echo99](https://www.echo99.app/) - Private Mac call recorder with on-device transcription and speaker labeling.
 - [Plainsay](https://plainsay.app) - Free, open-source Mac dictation app with on-device Whisper and Parakeet speech-to-text.

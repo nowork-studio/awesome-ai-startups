@@ -246,6 +246,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Plurai](https://www.plurai.ai/launch) - Vibe training for AI agent reliability.
 - [ZooClaw](https://zooclaw.ai) - ZooClaw is a single entry point to a team of AI specialists.
 - [Offsite](https://teamoffsite.ai) - Offsite is a new paradigm for work: bring your humans and agents into one team.
+- [Alook](https://alook.ai) - Free, open-source (Apache-2.0) team and community chat workspace where teammates bring local Claude Code, Codex, OpenCode, and Gemini CLI agents into shared channels with zero token markup.
 - [Crono](https://www.crono.one) - The Agentic Sales Engine Where sales teams and AI agents work side by side.
 - [Lamatic.ai](https://lamatic.ai) - Lamatic is the AI middleware to build Agents visually, Deploy on Serverless, and let your team Optimize continuously while we handle the.
 - [Deploy Hermes](https://deploy-hermes.com) - DeployHermes lets you launch your own private, always-on Hermes agent for Telegram without touching Docker, servers, or Fly.io.

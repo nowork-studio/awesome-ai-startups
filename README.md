@@ -227,6 +227,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ReBrandOS](https://www.rebrandos.com) - Social media tool for agencies that write client posts in ChatGPT or Claude, with a brand book for each client and approval by link.
 - [FirstSales](https://firstsales.io) - AI cold email platform that finds and verifies B2B leads, drafts one email per prospect for review, and sends from warmed mailboxes.
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound with optional user approval and an MCP server.
+- [Verpeak](https://verpeak.com) - Tracks brand visibility and citations across 10 AI search engines, with free no-login SEO/GEO utilities and a hosted MCP server.
 
 ## 🤖 AI Agents & Assistants
 
@@ -923,6 +924,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [echo99](https://www.echo99.app/) - Private Mac call recorder with on-device transcription and speaker labeling.
 - [Plainsay](https://plainsay.app) - Free, open-source Mac dictation app with on-device Whisper and Parakeet speech-to-text.
 - [60db](https://60db.ai) - 60db is a voice AI API for text to speech in 30 languages, real-time speech to text and voice cloning, built for voice agents.
+- [ShipVoice Pro](https://shipvoice.dev) - White-label AI voice agents agencies run for each client on their own accounts.
 - [Dicta](https://actnow.dev/dicta) - Mac app that transcribes and summarizes meetings and recordings offline.
 
 ## 🎬 Video & Animation
@@ -1044,6 +1046,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [VideoTranslator.org](https://videotranslator.org/) - Browser-based AI video translator for subtitles, burned-in MP4s, and dubbing in 30+ languages.
 - [Everygen](https://everygen.ai) - AI video and image generator with Seedance, Kling, Gemini Omni and Wan, also usable from Claude and ChatGPT over MCP (paid plans).
 - [Marly Studio](https://marly.studio/) - Turn Twitch, Kick and TikTok streams or uploaded videos into captioned vertical clips with AI.
+- [LiveGen](https://livegen.ai) - Browser-based real-time AI video studio for live face swap, outfit swap, style morph, and viewer-triggered live stream transformations via OBS.
 
 ## 🎨 Image, Design & 3D
 
@@ -1178,6 +1181,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Maquete.ai](https://maquete.ai) - AI rendering for architects that turns SketchUp, Revit, and Rhino screenshots into photorealistic interior and exterior renders.
 - [LookPose AI](https://lookposeai.com/) - Virtual try-on workspace for fashion lookbooks and product shots, with pose, garment and model reference slots and a Chrome side panel that adds try-on to shopping pages.
 - [PalaPili](https://palapili.com/) - Generate and edit images and video across multiple AI models on an infinite canvas, with precision photo tools and image-to-video with camera control.
+- [Refto](https://refto.one/) - Mac app that keeps design references in one library and finds them by what they show, with AI that runs on the Mac.
 
 ## ✍️ Writing & Content
 
@@ -1664,6 +1668,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Novastart - The Infinite Canvas OS](https://novastart.com) - Novastart puts every app you use (Chrome, ChatGPT, Claude, Word, Excel, your files) on one infinite, zoomable canvas.
 - [HeyPi](https://heypi.xyz) - Most AI meeting tools capture what happened and send you notes.
 - [Offhand](https://offhandapp.com) - Offhand MCP is multi-agent orchestration: run your AI agents like a team on one to-do list, where one agent hands another a task and gets the result back.
+- [Arbor](https://arborcurator.com/) - Names your screenshots and photos and files them into places you set up, right on your device.
 
 ## 🔎 Search & Discovery
 

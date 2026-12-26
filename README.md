@@ -2067,6 +2067,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 - [helping.io](https://helping.io) - AI gateway that remembers each of your app's users across conversations.
 - [Brello](https://brello.app) - Tracks AI API costs by end user and feature across OpenAI, Anthropic, Google AI Studio, and Vertex AI.
+- [Groundsocial](https://groundsocial.dev) - Social data API and MCP server that gives AI agents public posts, comments and profiles from 80+ platforms as JSON.
 
 ## 💬 Chatbots & Conversational
 

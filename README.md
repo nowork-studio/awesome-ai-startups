@@ -1048,6 +1048,8 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Marly Studio](https://marly.studio/) - Turn Twitch, Kick and TikTok streams or uploaded videos into captioned vertical clips with AI.
 - [LiveGen](https://livegen.ai) - Browser-based real-time AI video studio for live face swap, outfit swap, style morph, and viewer-triggered live stream transformations via OBS.
 
+- [VidTidy](https://vidtidy.cn) - AI video cleanup tools for removing subtitles and watermarks, enhancing quality, and extracting spoken text, with an API and remote MCP server.
+
 ## 🎨 Image, Design & 3D
 
 - [Embedful](https://embedful.io) - Embedful turns analytics into a feature your customers can see and interact with.

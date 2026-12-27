@@ -1966,6 +1966,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ngrok AI Gateway](https://ngrok.ai) - ngrok AI Gateway provides one hosted gateway for every model: public providers, custom endpoints, and the models you run yourself.
 - [Token Harbor](https://tokenharbor.ai) - Access GPT, Claude, Gemini, DeepSeek, Kimi and other frontier AI models through one OpenAI-compatible API.
 - [Website to Markdown API](https://exabase.io/tools/website-to-markdown) - Submit any URL, get clean Markdown back.
+- [MartLLM](https://martllm.com) - An API marketplace: one OpenAI-compatible key for text, image, video and audio models, each request billed at the seller offer that serves it.
 - [Progress AI Observability](https://www.telerik.com/ai-observability-platform) - Debug and monitor AI agent failures in minutes.
 - [Toolport](https://toolport.app) - Your agent got slower the more MCP servers you added, and it's not the model.
 - [Bevel](https://www.bevel.software) - We're building the infrastructure for deploying AI agents in enterprises.

@@ -927,6 +927,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [60db](https://60db.ai) - 60db is a voice AI API for text to speech in 30 languages, real-time speech to text and voice cloning, built for voice agents.
 - [ShipVoice Pro](https://shipvoice.dev) - White-label AI voice agents agencies run for each client on their own accounts.
 - [Dicta](https://actnow.dev/dicta) - Mac app that transcribes and summarizes meetings and recordings offline.
+- [HearYou Voice](https://gethearyou.com) - Offline dictation app for Windows that types English or Hebrew speech at the cursor in any app.
 
 ## 🎬 Video & Animation
 

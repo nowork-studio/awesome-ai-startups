@@ -928,6 +928,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ShipVoice Pro](https://shipvoice.dev) - White-label AI voice agents agencies run for each client on their own accounts.
 - [Dicta](https://actnow.dev/dicta) - Mac app that transcribes and summarizes meetings and recordings offline.
 - [HearYou Voice](https://gethearyou.com) - Offline dictation app for Windows that types English or Hebrew speech at the cursor in any app.
+- [HookReel](https://hookreel.io/) - 100% browser-local 60fps audio visualizer, synced lyric video maker, MP3-to-MP4 converter, and Spotify Canvas studio with Auto-Hook Finder and unlimited free 720p exports (zero uploads).
 
 ## 🎬 Video & Animation
 

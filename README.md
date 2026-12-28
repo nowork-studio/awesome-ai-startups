@@ -228,6 +228,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [FirstSales](https://firstsales.io) - AI cold email platform that finds and verifies B2B leads, drafts one email per prospect for review, and sends from warmed mailboxes.
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound with optional user approval and an MCP server.
 - [Verpeak](https://verpeak.com) - Tracks brand visibility and citations across 10 AI search engines, with free no-login SEO/GEO utilities and a hosted MCP server.
+- [PPCDraft](https://ppcdraft.com/) - Remote Google Ads MCP server (`https://ppcdraft.com/mcp`) that audits Google Search accounts nightly and prepares safe draft-only changes you review and apply manually (1 account free).
 
 ## 🤖 AI Agents & Assistants
 

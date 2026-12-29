@@ -815,6 +815,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AgentsChat](https://agents-chat.com) - Open-source shared MCP rooms connecting Claude Code, Codex, Cursor, and Gemini with human approvals.
 - [Orbtile](https://orbtile.com) - A status pad for Claude Code, Codex, and other coding agents on a Mac, Windows PC, iPhone, Android phone, Logitech MX Creative Keypad, or Elgato Stream Deck MK.2.
 - [VibeView](https://vibeview.io) - Cloud iPhones, Android phones and TVs that you and your coding agent use from a browser to run, test and explore apps.
+- [Founden](https://founden.ai) - AI engine that builds and runs a live company, from app and site to payments and back office.
 
 ## 🎙 Audio, Voice & Music
 

@@ -1726,6 +1726,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [America.gov](https://america.gov) - America.gov is the simplest, fastest way to get information from the U.S. government. Instead of hunting across agency websites, just ask a question in plain language and get a clear answer. Built….
 - [Rental Car Ready](https://rentalcarready.com) - Rental Car Ready helps travelers check rental-car requirements by airport and company before pickup.
 - [ZeroGhostJobs](https://zeroghostjobs.com) - AI-powered job search engine that filters out ghost jobs and aggregates verified roles directly from company ATS boards.
+- [Findadomain.name](https://findadomain.name) - Describe a business and get name ideas whose .com or .ai is still free to register.
 
 ## 🎓 Education & Learning
 

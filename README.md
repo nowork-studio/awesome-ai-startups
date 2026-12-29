@@ -1052,6 +1052,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [LiveGen](https://livegen.ai) - Browser-based real-time AI video studio for live face swap, outfit swap, style morph, and viewer-triggered live stream transformations via OBS.
 - [NENE Video](https://nene.video) - Browser-native AI motion graphics and programmatic 60fps video studio with no sign-up required to preview.
 - [AiClipping](https://aiclipping.net/) - Turns a long video into short vertical clips with captions, in your browser.
+- [FastFaceSwap](https://fastfaceswap.live/) - Real-time AI face swap, anime restyle and outfit try-on for webcams, rendered on cloud GPUs with a virtual camera for OBS, Zoom and Discord.
 
 ## 🎨 Image, Design & 3D
 

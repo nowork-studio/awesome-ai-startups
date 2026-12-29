@@ -2078,6 +2078,8 @@ The goal: make useful indie AI products easier to find, share, and support.
 
 ## 💬 Chatbots & Conversational
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with no sign-up, offering free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, premium S4 and S4.1 models, API access, tools and reasoning, trained by Seb AI Inc.
+
 - [MultiChat](https://multichat.me) - The average person manages 5+ messaging apps daily.
 - [AnyDrop](https://anydrop.org) - AnyDrop is a free, purely browser-based web app that connects your devices directly.
 - [XChat](https://apps.apple.com/us/app/xchat/id6760873038) - Chat with anyone on X in a private, focused space built for conversation.

@@ -49,6 +49,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ZapDigits](https://www.zapdigits.com) - ZapDigits is a modern marketing dashboard and White-Label client reporting platform built for agencies, freelancers, and marketing teams that want clear insights without complexity.
 - [Inrō](https://www.inro.social/ph) - Inrō handles your Instagram DMs like a human would.
 - [Scroll Launch](https://www.scrolllaunch.com) - ScrollLaunch is the best Product Hunt alternative for indie makers and SaaS founders.
+- [RankInPublic](https://rankinpublic.xyz/agents) - DR 55 SaaS & AI launch directory with keyless Agent Submission API (`POST /api/agent/submit`) and zero-auth remote MCP server (`/api/mcp`).
 - [articuler.ai](https://www.articuler.ai) - Networking is broken because keyword search is broken.
 - [EmailTemple](https://emailtemple.com) - Most AI email tools spit out generic HTML you still have to wrestle into Mailchimp.
 - [Blaze](https://blaze.ai) - Blaze 2.0 is the marketing solution for people who don't have time to do marketing. It learns your business, your audience, and your voice — then creates and manages your entire content strategy,….

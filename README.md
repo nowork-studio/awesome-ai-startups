@@ -2122,6 +2122,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Kimi K2 Chat](https://kimi-k2.net) - kimi-k2.net is an independent browser-based chat service for Kimi models, using the Moonshot AI API for AI processing. Sign in with Google and new accounts get 2 free conversations for questions,….
 - [FeedLog](https://feedlog.ai) - An AI customer support platform for SaaS teams that combines an in-app AI agent, shared inbox, and customer feedback workflows.
 - [Evidova](https://evidova.com) - Evidova grades live voice and chat AI agent conversations against your own rules and documents, and shows what fell short and why.
+- [Saavos](https://saavos.com) - Website chatbot that answers visitors from your site's own pages and links to the source page.
 
 ## 👥 Social & Community
 

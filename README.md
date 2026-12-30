@@ -228,6 +228,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [FirstSales](https://firstsales.io) - AI cold email platform that finds and verifies B2B leads, drafts one email per prospect for review, and sends from warmed mailboxes.
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound with optional user approval and an MCP server.
 - [Verpeak](https://verpeak.com) - Tracks brand visibility and citations across 10 AI search engines, with free no-login SEO/GEO utilities and a hosted MCP server.
+- [Warmr](https://warmr.pt-pro.ch/en/) - Schedules Instagram, TikTok, LinkedIn and YouTube Shorts posts, suggests captions and replies to Instagram comments with AI, with a hosted MCP server for Claude and ChatGPT.
 
 ## 🤖 AI Agents & Assistants
 

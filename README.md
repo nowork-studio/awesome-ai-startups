@@ -2184,6 +2184,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Fit Receipt](https://nude-virtual-showroom.vercel.app/fitting-room) - Try on lingerie virtually; every pick has an AI judgment receipt.
 - [Psst](https://getpsst.app) - Psst is a shared shopping list.
 - [ProductShot AI](https://productshotai.app) - Retailers managing storefronts on Amazon, Etsy, and Shopify can deploy ProductShot AI to generate multiple listing images from a single upload.
+- [WareRushAI](https://warerushai.com) - Bootstrapped all-in-one European multichannel commerce ERP with real-time inventory sync, B2B wholesale marketplace, and Official MCP server.
 - [Keepp](https://keepp.link) - Keepp gives you one page at keepp.link/yourname with your links, a shop with Stripe checkout, a booking calendar and forms. Free to start, and the money from a sale goes to your own Stripe….
 - [Vendabo](https://vendabo.com) - Vendabo is e-commerce software built for the Dominican Republic.
 - [Flatzer](https://flatzer.com/en) - Flatzer is ecommerce software.

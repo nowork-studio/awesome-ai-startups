@@ -1052,6 +1052,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [LiveGen](https://livegen.ai) - Browser-based real-time AI video studio for live face swap, outfit swap, style morph, and viewer-triggered live stream transformations via OBS.
 - [NENE Video](https://nene.video) - Browser-native AI motion graphics and programmatic 60fps video studio with no sign-up required to preview.
 - [AiClipping](https://aiclipping.net/) - Turns a long video into short vertical clips with captions, in your browser.
+- [GikyAPI](https://gikyapi.com/) - Unified pay-as-you-go API, MCP server, and n8n node for 54+ AI video, image, music, and 3D models (Google Flow AI, Seedance 2.5, Wan 3, Happy Wan, Nano Banana, Kling, Veo).
 
 ## 🎨 Image, Design & 3D
 

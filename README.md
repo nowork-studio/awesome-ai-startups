@@ -440,6 +440,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Super Agent](https://super-agent.team) - One always-on agent for all your computers: send tasks from the web, WeChat or Telegram and it runs on your Mac or Windows machines.
 - [Lobu](https://lobu.ai) - Open-source context layer and ontology that gives ChatGPT, Claude, and Codex shared memory, connected tools, and durable Automations.
 - [Alook](https://alook.ai) - Free, open-source (Apache-2.0) team and community chat workspace where teammates bring local Claude Code, Codex, OpenCode, and Gemini CLI agents into shared channels with zero token markup.
+- [Lodge](https://lodgelabs.ai) - Open-source platform where teams and AI agents build apps and act on shared company data, with permissions and approvals.
 
 ## 💻 Coding & Developer Tools
 

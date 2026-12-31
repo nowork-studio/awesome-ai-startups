@@ -1832,6 +1832,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Rhem Labs](https://rhem.ai) - Aging at home has a visibility problem.
 - [hairforge](https://beardstyles.co) - hairforge helps users compare beard styles, understand face-shape fit, and preview grooming directions before committing to a new look.
 - [LoreTypes](https://loretypes.com) - Free self-discovery quizzes: aura color, archetype, moral alignment, color season, spirit animal and past life.
+- [DailyFate](https://dahdaw213.github.io/dailyfate-site/) - Bilingual (EN/ZH) local-first mindfulness and daily reflection PWA with 4 adaptive AI companion voices, 2-minute atomic habits, 2027 intention tarot/rune/I Ching draws, and crisis-safe guardrails — free with no account required.
 
 ## 💰 Finance, Crypto & Payments
 

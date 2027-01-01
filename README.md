@@ -1894,6 +1894,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [AgentaOS](https://agentaos.ai) - Merchant of record for AI agents: sell SaaS, digital products and services globally, with tax, invoices and payouts to 85+ countries handled, set up from the dashboard or by Claude, ChatGPT or Cursor over MCP.
 - [SeedForge](https://seedforge.com) - Fundraising data room where AI turns decks into startup profiles founders share by link and investors follow for updates.
 - [Octobooks](https://octobooks.ai) - AI bookkeeping for small companies in the UK, Germany and Austria that keeps the ledger and connects to Claude over MCP.
+- [ChargebackDesk](https://thechargebackdesk.com) - Drafts Stripe chargeback and dispute responses from merchant records, sent from the ChargebackDesk website by tap or Autopilot.
 
 ## 🛠 APIs, SDKs & Infrastructure
 

@@ -53,6 +53,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [EmailTemple](https://emailtemple.com) - Most AI email tools spit out generic HTML you still have to wrestle into Mailchimp.
 - [Blaze](https://blaze.ai) - Blaze 2.0 is the marketing solution for people who don't have time to do marketing. It learns your business, your audience, and your voice — then creates and manages your entire content strategy,….
 - [Frontdesk AI](https://myaifrontdesk.com) - Enter your website and get all the AI agents you need to grow your business.
+- [Autotouch AI](https://www.autotouch.ai) - AI-first sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line AI-native parallel dialer), 2-way Attio/HubSpot CRM sync, and a hosted MCP server.
 - [OptimizeGEO.ai](https://www.optimizegeo.ai) - OptimizeGEO helps brands win visibility, accuracy, and trust in AI answers.
 - [Pressmaster.ai](https://www.pressmaster.ai) - Amplify your intelligence with the world's first AI built for cognitive amplification.
 - [ShipBoost](https://shipboost.io) - ShipBoost helps SaaS founders turn a launch into long-tail discovery with weekly launch boards and AI-ready product listings.

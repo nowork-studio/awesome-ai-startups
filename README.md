@@ -2165,6 +2165,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Capybara Court](https://capybara-court.web.app) - Two people answer the same four questions about a small dispute.
 - [HUMANKIND V MACHINES — Apocalypse Island](https://playhvm.com) - HUMANKIND VS MACHINES is a live participatory battle for Apocalypse Island.
 - [Knuff App](https://knuff.me) - Knuff is a family check-in app that makes it easy to see how your loved ones are doing, even when life gets busy.
+- [Deja](https://askdeja.ai) - AI dating reply assistant that remembers details from past chats and dates, drafts replies in your voice, and builds pre-date briefs.
 
 ## 🛒 E-commerce & Retail
 

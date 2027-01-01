@@ -810,6 +810,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Staffcoder](https://www.staffcoder.com) - Staffcoder is a hands-on coding platform where developers practice real engineering work instead of algorithm puzzles.
 - [Together Link](https://www.together.ai/link) - Together Link connects coding agents to open models on Together AI, letting developers keep their existing tools and workflows while reducing model costs.
 - [Orbi](https://orbi.build) - AI pull-request agent for GitHub that reviews PRs and pushes fixes for CI failures and review comments.
+- [Jarbird](https://jarbird.com) - OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price).
 - [Nibify](https://nibify.app) - Your AI agents send forms, lists and choices to your phone.
 - [Greta.sh](https://greta.sh) - Greta.sh builds a full-stack web app from a plain-English prompt and deploys it to a live URL you can keep editing by chat.
 - [Lidnight](https://lidnight.app/en/) - Native Mac menu bar app that monitors AI coding agents and keeps a MacBook awake with the lid closed while they work, with phone approvals and limit tracking.

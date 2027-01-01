@@ -1897,6 +1897,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 
 ## 🛠 APIs, SDKs & Infrastructure
 
+- [ChronoVM](https://chronovm.com) - Bare-metal AMD Zen 5 Linux 6.12 KVM microVM cloud for parallel AI agent swarms (~12.5 ms public TTI, 11.45 ms live CoW forks, 50 ms 3-way Merkle merges, elastic 1–32 vCPU scaling, $0/hr idle freeze, and hosted MCP).
 - [sync-3](https://sync.so/sync-3) - sync-3 is a 16B parameter AI lip sync model that doesn't just move lips, it understands performances.
 - [Recall](https://www.recall.it) - As AI levels the playing field, the advantage shifts from model access to what those models are grounded in: your knowledge.
 - [Curflow](https://curflow.app) - Right-click + drag to close a tab.

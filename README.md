@@ -2080,6 +2080,8 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
 - [helping.io](https://helping.io) - AI gateway that remembers each of your app's users across conversations.
 - [Brello](https://brello.app) - Tracks AI API costs by end user and feature across OpenAI, Anthropic, Google AI Studio, and Vertex AI.
+- [11book](https://11book.ai) - 11book is an API gateway for the Claude, GPT, Gemini and Grok model lines with one key for OpenAI- and Anthropic-compatible endpoints, billed per call.
+
 
 ## 💬 Chatbots & Conversational
 

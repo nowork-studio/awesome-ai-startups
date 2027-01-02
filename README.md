@@ -931,6 +931,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [ShipVoice Pro](https://shipvoice.dev) - White-label AI voice agents agencies run for each client on their own accounts.
 - [Dicta](https://actnow.dev/dicta) - Mac app that transcribes and summarizes meetings and recordings offline.
 - [HearYou Voice](https://gethearyou.com) - Offline dictation app for Windows that types English or Hebrew speech at the cursor in any app.
+- [PaperAloud](https://paperaloud.xiaomidi.fun) - Offline browser neural text-to-speech reader for two-column academic PDFs that runs Kokoro-82M locally via WebGPU/WASM and strips headers, footnotes, and inline citations.
 
 ## 🎬 Video & Animation
 

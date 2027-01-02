@@ -229,6 +229,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound with optional user approval and an MCP server.
 - [Verpeak](https://verpeak.com) - Tracks brand visibility and citations across 10 AI search engines, with free no-login SEO/GEO utilities and a hosted MCP server.
 - [PulseAgent](https://pulseagent.io) - Checks how well ChatGPT, Perplexity, and Google AI parse and cite a website, with an instant no-signup audit, continuous visibility tracking, and a hosted MCP server.
+- [SCOUT](https://scout.renlab.ai) - Stress-tests SaaS pricing pages, landing copy, and positioning against simulated North American buyer panels, with an instant web roast and a hosted Streamable HTTP MCP server.
 
 ## 🤖 AI Agents & Assistants
 

@@ -2128,7 +2128,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [FeedLog](https://feedlog.ai) - An AI customer support platform for SaaS teams that combines an in-app AI agent, shared inbox, and customer feedback workflows.
 - [Evidova](https://evidova.com) - Evidova grades live voice and chat AI agent conversations against your own rules and documents, and shows what fell short and why.
 - [Saavos](https://saavos.com) - Website chatbot that answers visitors from your site's own pages and links to the source page.
-- [Quock](https://www.quock.app) - Free, open-source iPhone app for chatting with Ollama Cloud models.
+- [Quock](https://www.quock.app) - Free, open-source, privacy-first Ollama app for iPhone, iPad and Mac: small models run on the device, offline and with no account, or use Ollama Cloud for bigger ones.
 
 ## 👥 Social & Community
 

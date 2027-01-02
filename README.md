@@ -1895,6 +1895,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [SeedForge](https://seedforge.com) - Fundraising data room where AI turns decks into startup profiles founders share by link and investors follow for updates.
 - [Octobooks](https://octobooks.ai) - AI bookkeeping for small companies in the UK, Germany and Austria that keeps the ledger and connects to Claude over MCP.
 - [ChargebackDesk](https://thechargebackdesk.com) - Drafts Stripe chargeback and dispute responses from merchant records, sent from the ChargebackDesk website by tap or Autopilot.
+- [Unhidea](https://unhidea.com/en/) - AI-structured institutional research commentary, multi-bank daily briefings, live market intelligence desks, and a read-only Finance MCP server.
 
 ## 🛠 APIs, SDKs & Infrastructure
 
